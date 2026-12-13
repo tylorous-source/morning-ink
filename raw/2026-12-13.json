@@ -1,9 +1,8 @@
 {
   "date": "2026-12-13",
   "fetch_notes": [
-    "Guardian key is 6389 characters long",
-    "Guardian answered HTTP 414",
-    "Guardian answered HTTP 414"
+    "Guardian key is 36 characters long",
+    "Guardian answered HTTP 401"
   ],
   "articles": [
     {
