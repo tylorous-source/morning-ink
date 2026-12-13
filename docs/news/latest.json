@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T12:28:11Z",
+  "model": "Claude (Morning Ink nightly task)",
+  "articles": [
+    {
+      "id": "bbc:c64gnyz3ryepo",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "Buckingham Palace issued warning over Andrew bankers’ North Korea links",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccd8/live/a0aaed90-f53e-11f1-a177-cdd300155b36.jpg",
+      "published_at": "2026-12-13T06:01:25Z",
+      "full_text": false,
+      "paragraphs": [
+        "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government."
+      ],
+      "core_idea": "Buckingham Palace passed information about ex-Prince Andrew's business contacts to a foreign government.",
+      "summary": "The Palace shared details about people ex-Prince Andrew did business with. The headline says it was a warning about bankers with links to North Korea. The short BBC excerpt does not say what happened next.",
+      "reading_minutes": 1,
+      "blue_words": [
+        {
+          "word": "relayed",
+          "definition": "passed on a message or information to someone else"
+        },
+        {
+          "word": "business associates",
+          "definition": "people someone works or does deals with"
+        }
+      ],
+      "yellow_parts": [
+        "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government."
+      ]
+    },
+    {
+      "id": "bbc:cm5y14z7rdp5o",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "Burnham says plan will address 'social vandalism' of austerity",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/67ed/live/fad34050-f693-11f1-a177-cdd300155b36.jpg",
+      "published_at": "2026-12-13T10:53:51Z",
+      "full_text": false,
+      "paragraphs": [
+        "Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece."
+      ],
+      "core_idea": "The prime minister is sharing early details of a 10-year plan before it is released on Thursday.",
+      "summary": "Before publishing a 10-year plan on Thursday, the prime minister wrote an opinion piece about it. The headline says Burnham claims the plan will deal with the 'social vandalism' of austerity, meaning damage done by years of spending cuts.",
+      "reading_minutes": 1,
+      "blue_words": [
+        {
+          "word": "opinion piece",
+          "definition": "an article where the writer gives their own views"
+        }
+      ],
+      "yellow_parts": [
+        "Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece."
+      ]
+    },
+    {
+      "id": "bbc:c6n839e57d0no",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "Christmas travel and last day for post: Your essential guide to the festive period",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7bcb/live/ed2e4080-f6de-11f1-8410-0dd10441ac1a.jpg",
+      "published_at": "2026-12-13T00:10:35Z",
+      "full_text": false,
+      "paragraphs": [
+        "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period."
+      ],
+      "core_idea": "A BBC guide explains what is open, closed and changing over Christmas and New Year.",
+      "summary": "The guide covers travel, last posting dates, supermarkets, GPs and dentists over the holidays. It is meant to help people plan around the festive period.",
+      "reading_minutes": 1,
+      "blue_words": [
+        {
+          "word": "GPs",
+          "definition": "general practitioners: family doctors you see first for most health problems"
+        }
+      ],
+      "yellow_parts": [
+        "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period."
+      ]
+    },
+    {
+      "id": "bbc:cky86e85y1p2o",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png",
+      "published_at": "2026-12-13T11:33:40Z",
+      "full_text": false,
+      "paragraphs": [
+        "Saturday's vote was triggered after no candidate won a majority in November's midterm elections."
+      ],
+      "core_idea": "Republicans won the last two undecided US House seats in Louisiana runoff votes.",
+      "summary": "No candidate got a majority in those two races in November's midterm elections, so Louisiana held runoff votes on Saturday. Republicans won both, settling the final House seats from the midterms.",
+      "reading_minutes": 1,
+      "blue_words": [
+        {
+          "word": "midterm elections",
+          "definition": "US elections held halfway through a president's four-year term"
+        },
+        {
+          "word": "majority",
+          "definition": "more than half of all the votes"
+        }
+      ],
+      "yellow_parts": [
+        "Saturday's vote was triggered after no candidate won a majority in November's midterm elections."
+      ]
+    }
+  ]
+}
