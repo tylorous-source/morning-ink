@@ -100,24 +100,33 @@ FETCH_NOTES: list[str] = []  # saved into raw/<date>.json to explain gaps
 
 def fetch_guardian(api_key: str, count: int) -> list[dict]:
     since = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=1)).date().isoformat()
+    params = {
+        "api-key": api_key,
+        "section": GUARDIAN_SECTIONS,
+        "type": "article",
+        "from-date": since,
+        "order-by": "newest",
+        "page-size": count * 2,  # extra, because some turn out empty
+        "show-fields": "body,byline,thumbnail,wordcount",
+    }
+    return fetch_guardian_with(params, count)
+
+
+def fetch_guardian_with(params: dict, count: int) -> list[dict]:
     resp = requests.get(
         "https://content.guardianapis.com/search",
-        params={
-            "api-key": api_key,
-            "section": GUARDIAN_SECTIONS,
-            "type": "article",
-            "from-date": since,
-            "order-by": "newest",
-            "page-size": count * 2,  # extra, because some turn out empty
-            "show-fields": "body,byline,thumbnail,wordcount",
-        },
+        params=params,
         headers=HTTP_HEADERS,
         timeout=30,
     )
     if not resp.ok:
         # Only the status code: the URL holds the API key and this note is public.
         FETCH_NOTES.append(f"Guardian answered HTTP {resp.status_code}")
-        return []
+        if resp.status_code != 414 or "section" not in params:
+            return []
+        # 414 means the request address was too long: retry with fewer options.
+        params.pop("section")
+        return fetch_guardian_with(params, count)
     results = resp.json()["response"]["results"]
     FETCH_NOTES.append(f"Guardian returned {len(results)} results")
     articles = []
@@ -329,7 +338,10 @@ def today() -> str:
 
 def cmd_fetch(date: str) -> None:
     raw_articles: list[dict] = []
-    guardian_key = os.environ.get("GUARDIAN_API_KEY")
+    guardian_key = (os.environ.get("GUARDIAN_API_KEY") or "").strip()
+    if guardian_key:
+        # Length only, never the key: a Guardian key is normally 36 characters.
+        FETCH_NOTES.append(f"Guardian key is {len(guardian_key)} characters long")
     if guardian_key:
         try:
             raw_articles += fetch_guardian(guardian_key, GUARDIAN_COUNT)
