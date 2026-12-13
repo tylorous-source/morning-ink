@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-13",
+  "articles": [
+    {
+      "id": "bbc:c64gnyz3ryepo",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "Buckingham Palace issued warning over Andrew bankers’ North Korea links",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccd8/live/a0aaed90-f53e-11f1-a177-cdd300155b36.jpg",
+      "published_at": "2026-12-13T06:01:25Z",
+      "full_text": false,
+      "paragraphs": [
+        "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government."
+      ]
+    },
+    {
+      "id": "bbc:cm5y14z7rdp5o",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "Burnham says plan will address 'social vandalism' of austerity",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/67ed/live/fad34050-f693-11f1-a177-cdd300155b36.jpg",
+      "published_at": "2026-12-13T10:53:51Z",
+      "full_text": false,
+      "paragraphs": [
+        "Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece."
+      ]
+    },
+    {
+      "id": "bbc:c6n839e57d0no",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "Christmas travel and last day for post: Your essential guide to the festive period",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7bcb/live/ed2e4080-f6de-11f1-8410-0dd10441ac1a.jpg",
+      "published_at": "2026-12-13T00:10:35Z",
+      "full_text": false,
+      "paragraphs": [
+        "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period."
+      ]
+    },
+    {
+      "id": "bbc:cky86e85y1p2o",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png",
+      "published_at": "2026-12-13T11:33:40Z",
+      "full_text": false,
+      "paragraphs": [
+        "Saturday's vote was triggered after no candidate won a majority in November's midterm elections."
+      ]
+    }
+  ]
+}
