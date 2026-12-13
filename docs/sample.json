@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T11:01:14Z",
+  "model": "Claude (Morning Ink nightly task)",
+  "articles": [
+    {
+      "id": "guardian:environment/2026/dec/13/sample-leeds-heat-pumps-council-homes",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "Environment",
+      "title": "SAMPLE: Leeds to fit heat pumps in 2,000 council homes in major trial",
+      "byline": "Sample Reporter",
+      "url": "https://www.theguardian.com/environment/2026/dec/13/sample-leeds-heat-pumps-council-homes",
+      "image_url": null,
+      "published_at": "2026-12-13T06:30:00Z",
+      "full_text": true,
+      "paragraphs": [
+        "A northern English city will fit heat pumps to 2,000 council homes over the next three years, in one of the largest trials of the technology in social housing.",
+        "Leeds city council said the £38m scheme, part-funded by a government grant, would replace ageing gas boilers in flats and terraced houses across six neighbourhoods. The first 300 homes are due to be converted by next autumn.",
+        "Heat pumps work like a fridge in reverse, drawing warmth from the outside air and concentrating it to heat radiators and water. Because they run on electricity, they produce far lower emissions than gas boilers when the grid is supplied by renewable energy.",
+        "Council officials said the main aim was to cut bills for tenants, many of whom face fuel poverty. \"If this works, families who have been choosing between heating and eating should see real savings,\" said the council's housing lead, Amira Shah.",
+        "Not everyone is convinced. Some tenants' groups warned that older homes lose heat quickly and that the pumps would be expensive to run unless walls and lofts were properly insulated first. The council said every home in the trial would get insulation upgrades before installation.",
+        "Researchers at the University of Leeds will monitor energy use in the converted homes and compare it with similar homes that keep their gas boilers. Their findings are expected to inform national decarbonisation policy.",
+        "The government has set a target of 600,000 heat pump installations a year by 2028, but the UK currently fits far fewer than that. Industry figures say a shortage of trained installers is one of the biggest obstacles.",
+        "Shah said the council would publish the trial's results openly so other local authorities could learn from them. \"We want to know what works and what doesn't before anyone spends billions on this,\" she said."
+      ],
+      "core_idea": "Leeds will replace gas boilers with heat pumps in 2,000 council homes to test whether the switch cuts tenants' bills and emissions.",
+      "summary": "Leeds city council is spending £38m to fit heat pumps in 2,000 council homes over three years, starting with 300 homes by next autumn. The main goal is lower bills for tenants struggling to afford heating, and every home will be insulated first because critics say heat pumps are costly to run in draughty houses. University researchers will compare the converted homes with ones that keep gas boilers, and the results will be shared with other councils.",
+      "reading_minutes": 1,
+      "blue_words": [
+        {
+          "word": "heat pumps",
+          "definition": "Electric machines that take warmth from the outside air and use it to heat a home and its water."
+        },
+        {
+          "word": "social housing",
+          "definition": "Homes owned by councils or charities and rented to people at lower prices."
+        },
+        {
+          "word": "fuel poverty",
+          "definition": "When a household cannot afford to keep its home warm enough."
+        },
+        {
+          "word": "emissions",
+          "definition": "Gases, such as carbon dioxide, released into the air that cause climate change."
+        },
+        {
+          "word": "insulated",
+          "definition": "Fitted with materials that stop heat escaping from walls and roofs."
+        },
+        {
+          "word": "decarbonisation",
+          "definition": "Cutting the carbon dioxide a country or system produces."
+        },
+        {
+          "word": "local authorities",
+          "definition": "Councils that run public services for a town, city or area."
+        }
+      ],
+      "yellow_parts": [
+        "A northern English city will fit heat pumps to 2,000 council homes over the next three years, in one of the largest trials of the technology in social housing.",
+        "Council officials said the main aim was to cut bills for tenants, many of whom face fuel poverty.",
+        "The council said every home in the trial would get insulation upgrades before installation.",
+        "Industry figures say a shortage of trained installers is one of the biggest obstacles."
+      ]
+    },
+    {
+      "id": "bbc:sample0001",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "SAMPLE: Rare orchid found growing on motorway verge",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/sample0001",
+      "image_url": "https://ichef.bbci.co.uk/sample.jpg",
+      "published_at": "2026-12-13T07:30:00Z",
+      "full_text": false,
+      "paragraphs": [
+        "Botanists say the discovery of the endangered lizard orchid near a busy junction shows how verges can act as wildlife corridors."
+      ],
+      "core_idea": "An endangered orchid has been found on a motorway verge, showing roadside grass can help wildlife move and survive.",
+      "summary": "Botanists found a rare lizard orchid growing beside a busy motorway junction. They say it shows that roadside verges can work as wildlife corridors.",
+      "reading_minutes": 1,
+      "blue_words": [
+        {
+          "word": "botanists",
+          "definition": "Scientists who study plants."
+        },
+        {
+          "word": "verges",
+          "definition": "Strips of grass and plants along the edge of a road."
+        },
+        {
+          "word": "wildlife corridors",
+          "definition": "Strips of natural land that let animals and plants spread between habitats."
+        }
+      ],
+      "yellow_parts": [
+        "Botanists say the discovery of the endangered lizard orchid near a busy junction shows how verges can act as wildlife corridors."
+      ]
+    }
+  ]
+}

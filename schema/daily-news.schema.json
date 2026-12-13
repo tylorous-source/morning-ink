@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "daily-news.schema.json",
+  "title": "Daily news file",
+  "description": "One file per day, written by news_job.py and read by the iPhone app. Version 1.",
+  "type": "object",
+  "required": ["schema_version", "date", "generated_at", "articles"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": 1, "description": "Bumped only if a field is renamed or removed, so the app can tell." },
+    "date": { "type": "string", "format": "date", "description": "The day this edition is for, e.g. 2026-12-13 (UTC)." },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "model": { "type": "string", "description": "Which Claude model wrote the summaries." },
+    "articles": { "type": "array", "items": { "$ref": "#/$defs/article" } }
+  },
+  "$defs": {
+    "article": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id", "source", "source_name", "title", "url", "published_at",
+        "full_text", "paragraphs", "core_idea", "summary",
+        "reading_minutes", "blue_words", "yellow_parts"
+      ],
+      "properties": {
+        "id": { "type": "string", "description": "Stable id, e.g. guardian:science/2026/dec/13/some-story. Use it for bookmarks." },
+        "source": { "enum": ["guardian", "bbc"] },
+        "source_name": { "type": "string", "description": "Shown to the reader, e.g. The Guardian." },
+        "section": { "type": ["string", "null"], "description": "e.g. Science, World news." },
+        "title": { "type": "string" },
+        "byline": { "type": ["string", "null"] },
+        "url": { "type": "string", "format": "uri", "description": "The original article. Always show a link to it." },
+        "image_url": { "type": ["string", "null"], "format": "uri" },
+        "published_at": { "type": "string", "format": "date-time" },
+        "full_text": {
+          "type": "boolean",
+          "description": "true: paragraphs is the whole article (Guardian). false: paragraphs is only a short excerpt (BBC), so the app shows a 'Read the full article' button that opens url."
+        },
+        "paragraphs": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Plain text, one string per paragraph. No HTML."
+        },
+        "core_idea": { "type": "string", "description": "One sentence: the single main point." },
+        "summary": { "type": "string", "description": "2 to 4 plain sentences for a reader in a rush." },
+        "reading_minutes": { "type": "integer", "minimum": 1, "description": "Time to read the paragraphs, at about 230 words a minute." },
+        "blue_words": {
+          "type": "array",
+          "description": "Hard words. The app colours every match of 'word' blue (ignoring case) in the paragraphs and summary, and shows 'definition' on tap.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["word", "definition"],
+            "properties": {
+              "word": { "type": "string", "description": "Exactly as it appears in the text." },
+              "definition": { "type": "string", "description": "Short and simple, for this article's meaning of the word." }
+            }
+          }
+        },
+        "yellow_parts": {
+          "type": "array",
+          "description": "Key sentences. Each one is copied exactly from one paragraph, so the app can find it and colour it yellow. The job removes any that do not match exactly.",
+          "items": { "type": "string" }
+        }
+      }
+    }
+  }
+}
