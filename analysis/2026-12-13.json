@@ -1,0 +1,62 @@
+{
+  "bbc:c64gnyz3ryepo": {
+    "core_idea": "Buckingham Palace passed information about ex-Prince Andrew's business contacts to a foreign government.",
+    "summary": "The Palace shared details about people ex-Prince Andrew did business with. The headline says it was a warning about bankers with links to North Korea. The short BBC excerpt does not say what happened next.",
+    "blue_words": [
+      {
+        "word": "relayed",
+        "definition": "passed on a message or information to someone else"
+      },
+      {
+        "word": "business associates",
+        "definition": "people someone works or does deals with"
+      }
+    ],
+    "yellow_parts": [
+      "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government."
+    ]
+  },
+  "bbc:cm5y14z7rdp5o": {
+    "core_idea": "The prime minister is sharing early details of a 10-year plan before it is released on Thursday.",
+    "summary": "Before publishing a 10-year plan on Thursday, the prime minister wrote an opinion piece about it. The headline says Burnham claims the plan will deal with the 'social vandalism' of austerity, meaning damage done by years of spending cuts.",
+    "blue_words": [
+      {
+        "word": "opinion piece",
+        "definition": "an article where the writer gives their own views"
+      }
+    ],
+    "yellow_parts": [
+      "Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece."
+    ]
+  },
+  "bbc:c6n839e57d0no": {
+    "core_idea": "A BBC guide explains what is open, closed and changing over Christmas and New Year.",
+    "summary": "The guide covers travel, last posting dates, supermarkets, GPs and dentists over the holidays. It is meant to help people plan around the festive period.",
+    "blue_words": [
+      {
+        "word": "GPs",
+        "definition": "general practitioners: family doctors you see first for most health problems"
+      }
+    ],
+    "yellow_parts": [
+      "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period."
+    ]
+  },
+  "bbc:cky86e85y1p2o": {
+    "core_idea": "Republicans won the last two undecided US House seats in Louisiana runoff votes.",
+    "summary": "No candidate got a majority in those two races in November's midterm elections, so Louisiana held runoff votes on Saturday. Republicans won both, settling the final House seats from the midterms.",
+    "blue_words": [
+      {
+        "word": "midterm elections",
+        "definition": "US elections held halfway through a president's four-year term"
+      },
+      {
+        "word": "majority",
+        "definition": "more than half of all the votes"
+      }
+    ],
+    "yellow_parts": [
+      "Saturday's vote was triggered after no candidate won a majority in November's midterm elections."
+    ]
+  }
+}
