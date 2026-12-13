@@ -58,5 +58,195 @@
     "yellow_parts": [
       "Saturday's vote was triggered after no candidate won a majority in November's midterm elections."
     ]
+  },
+  "guardian:world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest": {
+    "core_idea": "A violent, racist protest broke out in Tel Aviv against Israel's new government, days after Benjamin Netanyahu was replaced as prime minister.",
+    "summary": "Thousands of protesters chanted \"death to Arabs\", injured police, attacked journalists and damaged cars driven by Palestinian citizens of Israel; 16 people were arrested. Netanyahu praised the crowd, while a larger rally backing the new leader, Gadi Eisenkot, stayed peaceful. Eisenkot's government is already reversing some Netanyahu policies and will open an inquiry into the security failures of 7 October 2023.",
+    "blue_words": [
+      {
+        "word": "Knesset",
+        "definition": "Israel's parliament"
+      },
+      {
+        "word": "incitement",
+        "definition": "encouraging people to be violent or to hate others"
+      },
+      {
+        "word": "confidence vote",
+        "definition": "a parliament vote on whether it supports the government"
+      },
+      {
+        "word": "minority government",
+        "definition": "a government without more than half the seats in parliament"
+      },
+      {
+        "word": "judicial independence",
+        "definition": "courts being free from control by politicians"
+      }
+    ],
+    "yellow_parts": [
+      "Thousands of Israelis joined a violent, racist protest against their new government on Saturday night, shouting “death to Arabs” and threatening an elected Knesset member.",
+      "Benjamin Netanyahu, who was replaced as prime minister late on Thursday, applauded the crowd.",
+      "Eisenkot’s minority government, which passed a confidence vote with outside support from a Palestinian-led party, is already moving to reverse some of Netanyahu’s policies, including laws that undermined judicial independence."
+    ]
+  },
+  "guardian:technology/2026/dec/13/one-day-little-viking-ai-video": {
+    "core_idea": "An AI-made music video about a Viking father and son has gone viral, and experts say it shows how 'AI slop' grabs attention and can carry worrying messages.",
+    "summary": "One Day, Little Viking has been watched millions of times on YouTube, TikTok and Facebook, even though critics call the song bad and corny. Experts say AI slop is built to stir up any emotion so people engage with it, and older people may find it harder to spot. Some scholars warn that Viking imagery is popular with the far right, although the video itself shows no far-right symbols.",
+    "blue_words": [
+      {
+        "word": "slop",
+        "definition": "low-quality content mass-produced with AI"
+      },
+      {
+        "word": "rage bait",
+        "definition": "content made to annoy people so they react and share it"
+      },
+      {
+        "word": "dogwhistle",
+        "definition": "a hidden message that only a certain group is meant to notice"
+      },
+      {
+        "word": "jingoistic",
+        "definition": "showing aggressive, boastful pride in one's own group or country"
+      },
+      {
+        "word": "schmaltizness",
+        "definition": "the writer's word for being too sweet and sentimental"
+      },
+      {
+        "word": "LLMs",
+        "definition": "large language models: AI systems trained on huge amounts of text"
+      }
+    ],
+    "yellow_parts": [
+      "Since its release just over a month ago, One Day, Little Viking has been viewed millions of times across platforms including YouTube, TikTok and Facebook.",
+      "AI slop is meant to incite emotions – positive or negative, doesn’t matter – and reach as large of an audience as possible.",
+      "No far-right symbols are present in One Day, Little Viking, and the majority of its fans are probably not tuning in in hopes of seeing them."
+    ]
+  },
+  "guardian:world/2026/dec/13/public-inquiry-orders-analysis-images-of-afghans-killed-in-sas-raids": {
+    "core_idea": "A UK public inquiry will have experts examine about 10,000 photos of Afghans killed in SAS night raids, to test claims that some were shot in cold blood.",
+    "summary": "Between January and April, pathologists and other experts will study the images in public hearings, and Afghan families will give evidence. Some photos appear to show people shot in the head while in bed, and a former military police investigator admitted they were never sent for expert checks. The inquiry has run for over three years and cost £25m, and some politicians and SAS veterans want it ended.",
+    "blue_words": [
+      {
+        "word": "forensically",
+        "definition": "using scientific methods to find evidence, as police do"
+      },
+      {
+        "word": "corroborates",
+        "definition": "supports or confirms that something is true"
+      },
+      {
+        "word": "pathologists",
+        "definition": "doctors who study bodies to find out how someone died"
+      },
+      {
+        "word": "self-incrimination",
+        "definition": "saying something that could show you are guilty of a crime"
+      },
+      {
+        "word": "interim report",
+        "definition": "a report released partway through, before the final one"
+      }
+    ],
+    "yellow_parts": [
+      "Graphic images of Afghans killed by SAS soldiers over a decade ago are to be forensically examined for the first time early next year by a public inquiry, intensifying accusations of cold-blooded killing by the elite British unit.",
+      "The analysis will seek to establish whether the evidence from the images corroborates the allegation that the Afghans were shot in cold blood.",
+      "In reply, John Harvey, who led Operation Northmoor between 2016 and 2019, a disbanded military police investigation into whether SAS units had committed war crimes, acknowledged that the photographs “did not look right” but admitted they had never been sent by his unit for expert examination."
+    ]
+  },
+  "guardian:world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory": {
+    "core_idea": "Serbia is in three days of mourning after an explosion at an explosives factory near Belgrade killed 13 people and injured almost 1,800.",
+    "summary": "The blast flattened the Prva Iskra plant and the centre of the town of Barič, and was strong enough to register as a small earthquake. The government has not ruled out sabotage, and organised-crime prosecutors are investigating, though there is no evidence of any Russian role. The disaster has renewed concerns about safety in Serbia's large, mostly state-owned arms industry.",
+    "blue_words": [
+      {
+        "word": "sabotage",
+        "definition": "deliberately damaging something to cause harm"
+      },
+      {
+        "word": "caretaker government",
+        "definition": "a temporary government that runs things until a new one is approved"
+      },
+      {
+        "word": "magnitude",
+        "definition": "a number that measures how strong an earthquake is"
+      },
+      {
+        "word": "detonations",
+        "definition": "explosions"
+      },
+      {
+        "word": "intermediaries",
+        "definition": "go-betweens who pass things from one side to another"
+      }
+    ],
+    "yellow_parts": [
+      "Serbia has begun three days of national mourning after a blast at an explosives factory near Belgrade killed 13 people and injured almost 1,800 others.",
+      "The caretaker government said it had not ruled out the “possibility of sabotage”, and the prosecutor’s office for organised crime has taken over the investigation.",
+      "The explosion has put the spotlight on Serbia’s arms industry, the largest in the western Balkans."
+    ]
+  },
+  "guardian:world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump": {
+    "core_idea": "Donald Trump is hosting a G20 summit in Miami, but few real deals are expected and Putin will only join by video.",
+    "summary": "Leaders or officials from about 35 countries are gathering at Trump's Doral resort, with a dinner at his Mar-a-Lago club. Ukraine's Zelenskyy was not invited and South Africa was snubbed, while Trump reportedly had a heated call with Zelenskyy about a holiday ceasefire. Officials say no trade deals with China, Mexico or Canada are expected, though Trump will sign one with Vietnam.",
+    "blue_words": [
+      {
+        "word": "G20",
+        "definition": "a group of 20 of the world's biggest economies whose leaders meet each year"
+      },
+      {
+        "word": "bilateral",
+        "definition": "between two countries"
+      },
+      {
+        "word": "deregulation",
+        "definition": "removing government rules on businesses"
+      },
+      {
+        "word": "ceasefire",
+        "definition": "an agreement to stop fighting"
+      },
+      {
+        "word": "fete",
+        "definition": "to welcome and honour someone with a celebration"
+      }
+    ],
+    "yellow_parts": [
+      "Vladimir Putin will attend the G20 summit by video link, the Kremlin has confirmed, as Donald Trump prepares to host a gathering in Florida overshadowed by a lack of concrete trade deals and the prospect of a Democrat-controlled Congress.",
+      "His Ukrainian counterpart, Volodymyr Zelenskyy, was not invited.",
+      "Few concrete agreements are expected to emerge from the summit."
+    ]
+  },
+  "guardian:uk-news/2026/dec/13/unions-clash-business-lobby-talks-zero-hours-contract-ban": {
+    "core_idea": "Business leaders want talks with unions and the government over Labour's planned ban on zero-hours contracts, but unions are against it.",
+    "summary": "The CBI says it is ready to compromise on giving workers guaranteed-hours contracts, and asks for three-way talks to break the deadlock. Unions say bosses are just trying to delay and weaken workers' rights. The main fight is over the 'hours threshold': business wants it as low as eight hours a week, while unions want no limit or a much higher one.",
+    "blue_words": [
+      {
+        "word": "zero-hours contracts",
+        "definition": "job contracts that do not promise any set number of working hours"
+      },
+      {
+        "word": "tripartite",
+        "definition": "involving three groups, here government, employers and unions"
+      },
+      {
+        "word": "manifesto",
+        "definition": "a party's written list of promises before an election"
+      },
+      {
+        "word": "threshold",
+        "definition": "the level that must be reached before something applies"
+      },
+      {
+        "word": "totemic",
+        "definition": "seen as a powerful symbol of a cause"
+      }
+    ],
+    "yellow_parts": [
+      "Britain’s foremost business lobby group is urging the government to broker a deal between bosses and trade unions over Labour’s forthcoming ban on zero-hours contracts.",
+      "Bosses argue planned new rules giving workers the right to a guaranteed-hours contract would put jobs and growth at risk.",
+      "Business leaders are pushing for a low threshold of eight hours a week, which would limit the number of workers the legislation would cover."
+    ]
   }
 }
