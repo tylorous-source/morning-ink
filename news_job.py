@@ -95,6 +95,9 @@ def html_to_paragraphs(body_html: str) -> list[str]:
     return parser.paragraphs
 
 
+FETCH_NOTES: list[str] = []  # saved into raw/<date>.json to explain gaps
+
+
 def fetch_guardian(api_key: str, count: int) -> list[dict]:
     since = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=1)).date().isoformat()
     resp = requests.get(
@@ -111,9 +114,14 @@ def fetch_guardian(api_key: str, count: int) -> list[dict]:
         headers=HTTP_HEADERS,
         timeout=30,
     )
-    resp.raise_for_status()
+    if not resp.ok:
+        # Only the status code: the URL holds the API key and this note is public.
+        FETCH_NOTES.append(f"Guardian answered HTTP {resp.status_code}")
+        return []
+    results = resp.json()["response"]["results"]
+    FETCH_NOTES.append(f"Guardian returned {len(results)} results")
     articles = []
-    for item in resp.json()["response"]["results"]:
+    for item in results:
         fields = item.get("fields", {})
         paragraphs = html_to_paragraphs(fields.get("body", ""))
         if len(paragraphs) < 3:
@@ -327,8 +335,10 @@ def cmd_fetch(date: str) -> None:
             raw_articles += fetch_guardian(guardian_key, GUARDIAN_COUNT)
         except requests.RequestException as e:
             print(f"Guardian fetch failed: {e}", file=sys.stderr)
+            FETCH_NOTES.append(f"Guardian fetch failed: {type(e).__name__}")
     else:
         print("Guardian skipped: GUARDIAN_API_KEY is not set.")
+        FETCH_NOTES.append("Guardian skipped: GUARDIAN_API_KEY is not set")
     try:
         raw_articles += fetch_bbc(BBC_COUNT)
     except (requests.RequestException, ET.ParseError) as e:
@@ -339,7 +349,7 @@ def cmd_fetch(date: str) -> None:
     RAW_DIR.mkdir(exist_ok=True)
     path = RAW_DIR / f"{date}.json"
     path.write_text(
-        json.dumps({"date": date, "articles": raw_articles}, ensure_ascii=False, indent=2) + "\n",
+        json.dumps({"date": date, "fetch_notes": FETCH_NOTES, "articles": raw_articles}, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
     print(f"Saved {len(raw_articles)} articles to {path}")
