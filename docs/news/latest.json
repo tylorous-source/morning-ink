@@ -1,518 +1,500 @@
 {
   "schema_version": 1,
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T13:23:07Z",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T22:45:29Z",
   "model": "Claude (Morning Ink nightly task)",
   "articles": [
     {
-      "id": "guardian:world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
+      "id": "guardian:world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
       "source": "guardian",
       "source_name": "The Guardian",
       "section": "World news",
-      "title": "Violence and chants of ‘death to Arabs’ break out at Israeli anti-government protest",
-      "byline": "Emma Graham-Harrison in Jerusalem and agencies",
-      "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
-      "image_url": "https://media.guim.co.uk/f2bc2bffc8ab3d5bce8aa9b62dd9b5b440b437bf/520_0_5200_4160/500.jpg",
-      "published_at": "2026-12-13T13:11:07Z",
+      "title": "Violent political gangs in Kenya use TikTok to advertise their services",
+      "byline": "Carlos Mureithi in Nairobi",
+      "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+      "image_url": "https://media.guim.co.uk/941097716aec0d13622772ab9fe5f7488c8d9c6e/417_0_4167_3333/500.jpg",
+      "published_at": "2026-12-14T06:00:27Z",
       "full_text": true,
       "paragraphs": [
-        "Thousands of Israelis joined a violent, racist protest against their new government on Saturday night, shouting “death to Arabs” and threatening an elected Knesset member. They injured police, attacked journalists and vandalised cars driven by Palestinian citizens of Israel.",
-        "Benjamin Netanyahu, who was replaced as prime minister late on Thursday, applauded the crowd. “We have only just begun. Proud of the masses from the people of Israel who came today,” he said in a post on X.",
-        "A nearby rally in support of Gadi Eisenkot, Israel’s new leader, attracted a larger crowd and ended without violence. Hours later, the country’s incoming foreign minister, Yair Lapid, promised that Eisenkot would oversee a “normal government” and pledged to overturn the “catastrophic” handling of Israel’s international relations under Netanyahu.",
-        "Meanwhile in Gaza a baby boy was delivered alive through an emergency C-section after his parents were killed in an Israeli airstrike, health officials said. Staff at Nasser hospital said he was in critical condition, with a piece of shrapnel close to his heart.",
-        "The early morning strike killed Tawfiq Abu Musa, 38, and his wife, Rawya Abu Musa, 35, when their tent was hit in the Mawasi area of Gaza’s southern city of Khan Younis. Rawya Abu Musa was in the final month of her pregnancy.",
-        "In Tel Aviv, Israeli police said they had arrested 16 anti-government protesters “following violent disturbances, stone-throwing and attacks on police officers on the Ayalon highway”. Four officers were injured.",
-        "It was the most violent protest in years, a senior police source told Haaretz newspaper. “Teenagers beat police officers. People came here for a fight,” he said.",
-        "The group attacked drivers, smashing the windscreen of a car driven by Palestinian citizens of Israel, before others pushed them away and helped the couple inside.",
-        "They also attacked journalists and shouted “Ahmad Tibi is dead”, threatening a prominent Palestinian-Israeli Knesset member who has been a particular target of racist incitement by Netanyahu and his allies.",
-        "Related: Israel’s new leadership leaves Palestinians caught between hope and resignation",
-        "The new national security minister in Eisenkot’s government, the left-leaning Yair Golan, defended the right to protest on Saturday, but condemned the violent racism.",
-        "“Freedom of protest is not a licence to incite violence. Calls such as ‘death to Arabs’ and threats against elected officials are a red line,” he said.",
-        "The mood was very different at the pro-government rally. “Most of the people that are here are praying for peace,” said one demonstrator, Dobi Roman.",
-        "Eisenkot’s minority government, which passed a confidence vote with outside support from a Palestinian-led party, is already moving to reverse some of Netanyahu’s policies, including laws that undermined judicial independence.",
-        "Eisenkot’s office said on Sunday that the new government will launch an inquiry on Monday into security failures around the Hamas-led attack on southern Israel on 7 October 2023 – a step long opposed by Netanyahu.",
-        "In another symbolic reversal of Netanyahu’s policies, Lapid said that he planned to reopen the country’s embassy in Ireland and send an ambassador back to Spain – two countries that had led criticism of Israel in the EU.",
-        "However, he cautioned that: “A Palestinian state will not be established in the coming years. It is not feasible from a security standpoint, and following October 7, it also lacks majority support within Israel.”"
+        "Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research organisation.",
+        "Organised groups known locally as “goons” have unleashed chaos at political rallies and anti-government protests across the country in recent years. Disruption is expected to increase in the run-up to elections in August.",
+        "Odipo Dev’s report, Goonland Part 2, examines how part of the trade in hired intimidation has moved online and into public view. It is a follow-up to research published earlier this year examining how and why young Kenyans become involved in political violence work.",
+        "The authors searched for TikTok accounts featuring people exhibiting four behaviours: threats and intimidation, political connection, self-identification as goons or a variant of the word, and organised mobilisation.",
+        "They found eight public TikTok accounts that met the criteria and reviewed 693 videos and 62 photo posts. The researchers also interviewed 10 goons to corroborate their findings.",
+        "The accounts, the researchers said, revealed how the groups build a public identity, mobilise supporters and seek political connections and work. “Kenya’s market for violence for hire was once conducted almost entirely in private,” the report says. “Part of it now runs in public – set to music and measured in views.”",
+        "The researchers say the TikTok accounts served to establish group identity, issue warnings, seek work, and signal proximity to political power. The accounts address three audiences: political rivals who receive threats and warnings, politicians who receive requests for cash, and followers who are offered a chance to join the groups or to support a politician.",
+        "Sample videos reviewed included posts about requests for work and resources, declarations of political support, and warnings directed at politicians. In one, viewed by the Guardian, a man, sitting next to others, addresses a rival on camera. Making a cutthroat gesture, he says, in Swahili: “We will slaughter you.” In another, an individual stands in front of a group of men, pointing a spear at the camera and warning a political aspirant for a senatorial seat. “You know Nairobi is a no-go zone. Nairobi has its owners,” he says. “We will deal with you.”",
+        "Kenyan politics has long been marred by violence.",
+        "In 1992, supporters of the ruling Kanu party formed the Youth for Kanu ’92 (YK’92) lobby group to rally support for the authoritarian president Daniel arap Moi in the country’s first multiparty elections since independence. The group, whose organisers included the current president, William Ruto, was accused of fuelling intimidation and instigating violence against the opposition and its supporters.",
+        "Political violence planning was clandestine for decades but has begun to move out into the open in recent years.",
+        "In June 2025, in what observers consider one of the first instances of open planning, a Nairobi-based youth mobiliser threatened people via TikTok with consequences if they demonstrated in honour of those killed during the previous year’s anti-government protests. He later apologised.",
+        "Last month, Kenya’s chief justice, Martha Koome, said police should pursue the financiers of gangs engaging in political violence for prosecution at the international criminal court.",
+        "The previous Odipo Dev study found that pay for goons ranged between KSh500 (£3) and KSh2,000 (£12) depending on the task. It also found youth unemployment and underemployment to be drivers of the goon economy. According to the World Bank, about 800,000 enter the labour market each year for just 100,000 jobs in the formal sector.",
+        "A Nairobi-based goon who spoke with the Guardian on condition of anonymity said he started the work nine years ago after failing to secure employment after college.",
+        "As part of a group of 46, he said, he has been hired over the years by politicians, mostly from the government side, to disrupt opponents’ gatherings. His team is now using TikTok to get more attention, he said.",
+        "“There’s influence on TikTok because many people are there. When we cause chaos, a governor or MP will pay attention,” said the 30-year-old. He added: “TikTok is also where we proclaim our kingdom.”",
+        "Okolla Darius, a political economy researcher at Odipo Dev, who worked on both of its studies, said the presence of “goonism” in the digital landscape muddied the electoral information environment, built polarisation and extremism, and created apathy among the public.",
+        "“You get into electoral season, the space gets very noisy, crowded, and waspy. And the average person who’s not built into that high-octane politics begins to check out from political and civic processes,” he said.",
+        "With more than 10 million users in Kenya, TikTok is among the country’s most popular social media platforms, especially among young people. The platform has faced scrutiny elsewhere over reports of being exploited for illegal activities, including human smuggling and child sexual exploitation.",
+        "According to TikTok’s community guidelines, the platform does not allow “threats, encouragement or glorification of violence”, or “people or groups that promote violence or hate”.",
+        "The Guardian has contacted TikTok for comment.",
+        "Odipo Dev said it shared its findings with the platform and it took down some of the posts and accounts."
       ],
-      "core_idea": "A violent, racist protest broke out in Tel Aviv against Israel's new government, days after Benjamin Netanyahu was replaced as prime minister.",
-      "summary": "Thousands of protesters chanted \"death to Arabs\", injured police, attacked journalists and damaged cars driven by Palestinian citizens of Israel; 16 people were arrested. Netanyahu praised the crowd, while a larger rally backing the new leader, Gadi Eisenkot, stayed peaceful. Eisenkot's government is already reversing some Netanyahu policies and will open an inquiry into the security failures of 7 October 2023.",
+      "core_idea": "Gangs that Kenyan politicians hire to scare rivals are now openly advertising their services on TikTok.",
+      "summary": "A Nairobi research group studied eight public TikTok accounts and found hired gangs, called “goons”, using them to threaten rivals, ask politicians for work and recruit followers. This kind of violence for hire used to be arranged in secret. Researchers say it pushes ordinary people away from politics, and they expect more disruption before Kenya’s elections in August. TikTok removed some posts and accounts after seeing the findings.",
+      "reading_minutes": 4,
+      "blue_words": [
+        {
+          "word": "goons",
+          "definition": "Hired thugs paid to scare or attack people."
+        },
+        {
+          "word": "intimidation",
+          "definition": "Frightening people so they do what you want or stay away."
+        },
+        {
+          "word": "clandestine",
+          "definition": "Kept secret and hidden."
+        },
+        {
+          "word": "corroborate",
+          "definition": "Check and confirm that something is true."
+        },
+        {
+          "word": "polarisation",
+          "definition": "People splitting into strongly opposed groups."
+        },
+        {
+          "word": "apathy",
+          "definition": "Not caring or no longer paying attention."
+        },
+        {
+          "word": "financiers",
+          "definition": "The people who pay for something."
+        }
+      ],
+      "yellow_parts": [
+        "Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research organisation.",
+        "“Kenya’s market for violence for hire was once conducted almost entirely in private,” the report says.",
+        "It also found youth unemployment and underemployment to be drivers of the goon economy.",
+        "Odipo Dev said it shared its findings with the platform and it took down some of the posts and accounts."
+      ]
+    },
+    {
+      "id": "guardian:world/2026/dec/14/rome-film-cinema-kids-battle-save-historic-venue",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "World news",
+      "title": "Rome’s ‘cinema kids’ battle to save historic venue from developers ",
+      "byline": "Angela Giuffrida in Rome",
+      "url": "https://www.theguardian.com/world/2026/dec/14/rome-film-cinema-kids-battle-save-historic-venue",
+      "image_url": "https://media.guim.co.uk/ca749b3172731e1d61ebbd7e3b1e8fa31136df43/504_0_5040_4032/500.jpg",
+      "published_at": "2026-12-14T06:00:26Z",
+      "full_text": true,
+      "paragraphs": [
+        "When Valerio Carocci and his fellow former squatters re-entered an abandoned, 1950s cinema in Trastevere, they found it exactly as they had left it when they were evicted, even finding underwear, socks and postcards from supporters.",
+        "The activists had occupied Cinema America between 2012 and 2014 – fighting against plans for it to be bulldozed and transformed into luxury flats. And, as young people from the poorer outskirts of Rome, they were seeking access to the historic centre and its cultural life.",
+        "The occupation ended with a police raid but now, after years of legal wrangling, the group has made a significant breakthrough with the building’s private owner to potentially buy the cinema. The move would allow them to legitimately open its doors and they have launched a fundraising campaign, backed by the Italian architect Renzo Piano, to bring the venue back to life.",
+        "“We weren’t squatters in the conventional sense – we occupied it to protect and preside over it,” said Carocci, 35. “So to enter the building again was hugely emotional. But the most extraordinary thing after all this time is that we have stayed united – united in our dream of reviving Cinema America.”",
+        "Known in Rome as i ragazzi del Cinema America, or the Cinema America kids, the group needs to raise €4.3m (£3.6m) to buy the cinema from its owner, Progetto Uno. A further €6m will be neeeded for the restoration. The agreement was made possible with mediation from the American Academy in Rome.",
+        "Carocci, who heads Piccolo America, a nonprofit initiative, said the plan was to restore one of Rome’s most symbolic cinemas, along with its original mosaics, and rekindle a sense of “real space and culture” in a neighbourhood overrun by tourists.",
+        "“Every city faces the same crises – gentrification, abandoned cultural spaces, neglected suburbs and young people locked out of city centres,” he said. “We’ve seen this fuelling social anger in cities from Paris to Milan. That anger can only be defused by redesigning cities around their abandoned spaces.”",
+        "However, the pursuit is a race against time: Piccolo America has just eight months to raise the funds or the deal collapses.",
+        "But Carocci is confident they will be successful. Soon after their eviction, the activists set up a free open-air cinema in nearby Piazza di San Cosimato that over the past 12 summers has drawn scores of international stars. They include the directors ​Wes Anderson, Ken Loach ​and Oliver Stone and the actors Robert De Niro, Isabella Rossellini, Léa Seydoux, Josh O’Connor and Edward Norton.",
+        "Piccolo America is also behind the restoration and management of the Troisi, a cinema in Trastevere that has become one of Italy’s most successful since opening in 2021.",
+        "Piano, who designed the Shard in London, gave his support to the Cinema America project in an open letter. “The ‌reopening of Cinema America means demonstrating that it is possible to build a more open and supportive city,” Piano wrote. “And if this can ​be done in Rome, it can be done anywhere.”",
+        "The activists have defended dozens of historic cinemas in the city that were threatened with demolition and their efforts have even acknowledged by Pope Leo.",
+        "“Reopening Cinema America means proving that other abandoned cultural spaces in Rome and across the world can reopen too,” said Carocci. “It’s a gamble, but we must win in order to prove that a more humane city is possible.”"
+      ],
+      "core_idea": "Young activists who once occupied an old Rome cinema now have a deal to buy it, if they can raise the money in eight months.",
+      "summary": "A group known as the Cinema America kids occupied a 1950s cinema in Rome’s Trastevere area from 2012 to 2014 to stop it being turned into luxury flats. After years of legal fights, they have agreed a possible purchase with the owner and started a fundraising campaign backed by architect Renzo Piano. They need €4.3m to buy it and another €6m to restore it. If they don’t raise the money within eight months, the deal falls apart.",
       "reading_minutes": 2,
       "blue_words": [
         {
-          "word": "Knesset",
-          "definition": "Israel's parliament"
+          "word": "squatters",
+          "definition": "People who live in or take over a building without permission."
         },
         {
-          "word": "incitement",
-          "definition": "encouraging people to be violent or to hate others"
+          "word": "evicted",
+          "definition": "Forced to leave a place."
         },
         {
-          "word": "confidence vote",
-          "definition": "a parliament vote on whether it supports the government"
+          "word": "gentrification",
+          "definition": "When a poorer area gets richer residents and businesses, pushing out the people who lived there."
         },
         {
-          "word": "minority government",
-          "definition": "a government without more than half the seats in parliament"
+          "word": "mediation",
+          "definition": "Help from an outside party to reach an agreement."
         },
         {
-          "word": "judicial independence",
-          "definition": "courts being free from control by politicians"
+          "word": "nonprofit",
+          "definition": "An organisation that does not try to make money for owners."
+        },
+        {
+          "word": "rekindle",
+          "definition": "Bring back to life."
         }
       ],
       "yellow_parts": [
-        "Thousands of Israelis joined a violent, racist protest against their new government on Saturday night, shouting “death to Arabs” and threatening an elected Knesset member.",
-        "Benjamin Netanyahu, who was replaced as prime minister late on Thursday, applauded the crowd.",
-        "Eisenkot’s minority government, which passed a confidence vote with outside support from a Palestinian-led party, is already moving to reverse some of Netanyahu’s policies, including laws that undermined judicial independence."
+        "The occupation ended with a police raid but now, after years of legal wrangling, the group has made a significant breakthrough with the building’s private owner to potentially buy the cinema.",
+        "Known in Rome as i ragazzi del Cinema America, or the Cinema America kids, the group needs to raise €4.3m (£3.6m) to buy the cinema from its owner, Progetto Uno.",
+        "However, the pursuit is a race against time: Piccolo America has just eight months to raise the funds or the deal collapses."
       ]
     },
     {
-      "id": "guardian:technology/2026/dec/13/one-day-little-viking-ai-video",
+      "id": "guardian:science/2026/dec/14/starwatch-early-risers-treat-venus-brightens-pre-dawn",
       "source": "guardian",
       "source_name": "The Guardian",
-      "section": "Technology",
-      "title": "‘It’s jingoistic butt rock’: why has this AI slop Viking video won over the internet?",
-      "byline": "Alaina Demopoulos",
-      "url": "https://www.theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video",
-      "image_url": "https://media.guim.co.uk/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/500.jpg",
-      "published_at": "2026-12-13T13:00:06Z",
+      "section": "Science",
+      "title": "Starwatch: Early risers are in for a treat as Venus brightens the pre-dawn",
+      "byline": "Stuart Clark",
+      "url": "https://www.theguardian.com/science/2026/dec/14/starwatch-early-risers-treat-venus-brightens-pre-dawn",
+      "image_url": "https://media.guim.co.uk/8fabe74e4c9668da03e107adb346cacd087f36ba/623_0_1098_878/500.jpg",
+      "published_at": "2026-12-14T06:00:25Z",
       "full_text": true,
       "paragraphs": [
-        "Susan Sontag once wrote that “real art has the capacity to make us nervous.” By that definition, One Day, Little Viking may be the definitive work of our time. The AI-generated music video, in which a Norseman sings to his son about his future as a fearless warrior, is certainly unsettling.",
-        "Knut, the boy, is dressed in what appears to be a Spirit Halloween Thor costume. His father, Ivar, in motorcycle boots and leather jacket, looks as if he is heading to a Creed show. The duo duets on a stage fit for Eurovision, as an arena-sized crowd claps along in adoration.",
-        "Their song – a confused cross of sea shanty and Pogues-esque folk, with hints of Nordic-tinged nu-metal – is not good. Their performance drips with schmaltizness. But it is so earnest in its presentation of a father-son bond that you could almost feel bad for hating the slop.",
-        "As it happens, many don’t. Since its release just over a month ago, One Day, Little Viking has been viewed millions of times across platforms including YouTube, TikTok and Facebook. It earned the meme treatment, with TikTokers Photoshopping the title into their Spotify Wrapped lists and armchair experts attempting to analyze its popularity. (Is it “Disney’s Frozen for grown incel men”, or targeted at “dads who got the custody of their child taken away”?) Spin-off videos from Iron Peak Records, the creator of One Day, Little Viking, feature the AI “family” singing together in Tel Aviv, and Knut breakdancing while Ivar claps offbeat.",
-        "Related: Freelancers are getting buried with ‘soulless’ AI slop cleanup: ‘It’s a shame we need to do it’",
-        "This deluge of Viking-related AI content is a particularly strange chapter in the bigger story of slopification. Slop, for the blissfully uninitiated, is the crude, AI-generated content that is increasingly being pumped out on social media feeds. It can be anything from the suspiciously glossy burger you see on a restaurant advertisement to a cat-themed soap opera posted to TikTok. Last year the song We Are Charlie Kirk, an AI slop tribute to the slain Turning Point founder, went viral for its megachurchy vibe, eardrum-blasting volume, and admitted catchiness.",
-        "AI slop is meant to incite emotions – positive or negative, doesn’t matter – and reach as large of an audience as possible. It often falls into the category of rage bait. “AI slop monetizes even its critics,” said Paramveer Dhillon, an associate professor at the University of Michigan who studies LLMs and creativity. “You don’t have to like it to participate in its economy. You just have to engage with it.”",
-        "Sometimes, that slop’s campiness belies more sinister interpretations.",
-        "In modern day retellings, Vikings are the original antiheroes, rebels and raiders who plunder new worlds while sporting jawlines as sharp as their spears. Most of these depictions are rooted in fiction; Vikings never wore horned helmets or drank from the skulls of their enemies.",
-        "“Pop culture grinds up ideas about Vikings and spits out weird stuff,” said Merrill Kaplan, an associate professor of folklore and Scandinavian studies at the Ohio State University. “There’s the Viking-as-outlaw, Viking-as-biker, Viking-as-barbarian that comes out of articulations of an idea of Vikingness that is all about grittiness, and grittiness as some signifier of authenticity.”",
-        "Mathias Nordvig, head of the Nordic program at the University of Colorado Boulder, called out the father and son’s Dutch braids and undercuts in One Day, Little Viking, which are more Game of Thrones fantasy than museum quality. “Obviously, those are not historically accurate and come from the [Netflix] TV show Vikings,” he said.",
-        "AI-generated work, which feeds off content already in existence, is highly susceptible to recreating such stereotypes and inaccuracies. While Ivar trains Knut for a life as the hypermacho head of household, a woman we presume to be his wife stands beside them, holding back tears. For some reason, she is dressed like Erika Kirk in a white pantsuit. It’s a color that matches the crowd, a freakish sea of all-white faces.",
-        "“Not to say there was historically a huge amount of diversity in terms of skin tone in the Viking age, but we do know that there was not a singular people that occupied the Scandinavian homeland,” said Natalie Van Deusen, a professor at the University of Alberta who studies Old Norse history. “This might seem small, but I do think that is one of these underlying currents that feeds into the most harmful assumptions and interpretations about the Vikings.”",
-        "This is not an eye-rollingly woke concern. Norse myths and iconography have long fascinated the “alt-right”. Adolf Hitler misappropriated the swastika and runes for use in Nazi iconography, believing the symbols represented an ideal Aryan identity. Extremist groups still tout the Othala Rune, which was used by the SS, and Odin’s Cross is a widely recognizable hate symbol to this day.",
-        "Jacob Chansley, also known as the “QAnon shaman”, became one of the most recognizable faces of the January 6 attack when he stormed the US Capitol with painted face, bare chest and horned hat. (Chansley went to prison for his role in the riot, but was released early in 2026).",
-        "No far-right symbols are present in One Day, Little Viking, and the majority of its fans are probably not tuning in in hopes of seeing them. But the song could still be heard as a dogwhistle. “Whenever anyone is trying to show you anything with a Viking on it, it’s worth slowing down and thinking through [the context],” Kaplan said. “Hopefully I don’t sound completely paranoid, but this is the internet. Norse mythology, Vikings and folklore are sometimes of interest to people I disagree with on some very high-stakes issues.” (Representatives for Iron Peak Records did not respond to a request for comment.)",
-        "[The Viking song] promotes familial values, and it may elicit some really good feelings among older adults",
-        "Then again, the unadulterated corniness of One Day, Little Viking makes it hard to take all that seriously. “The lipsyncing is bad, the kid’s dancing but his feet are also floating off the ground, and the singing sounds like butt rock or gas-station metal,” said Martin Popoff, a Canadian rock music journalist and critic. “There is this sort of jingoistic, nu-country vocals that seems to be on all the AI stuff now.”",
-        "On Facebook and YouTube, the social media sites favored by older generations, AI slop runs rampant, so much so Meta and YouTube recently announced plans to crack down on it. Content such as One Day, Little Viking could be considered boomer slop, aimed at an audience of scrolling seniors. Nicole Dalmer, an associate professor at McMaster University who studies health, ageing and society, says that just as older adults are more likely to spread misinformation online, or fall victim to internet scams, they might also be especially prone to targeting from AI slop creators.",
-        "“Something like [the Viking song] promotes familial values, and it may elicit some really good feelings among older adults, especially around the holidays,” Dalmer said. “In addition to that nostalgia value, it might also be something they feel like they could share with their children or grandchildren as a way to reconnect.”",
-        "Paul Shovlin, an assistant professor at Ohio University who specializes in AI and digital rhetoric, said that older generations are “less equipped” to recognize AI-generated content. “They don’t have the opportunities in educational or group settings to learn the kinds of skills that are a prerequisite for analyzing whether or not something is AI,” he said.",
-        "But Shovlin added that the song’s popularity has less to do with its audience’s age than their values. “What I saw was their own normative revision of Anglo-Saxon identity that is hypermasculine in an aestheticized way,” he said. “The idea that we’re getting sentimental over a child who is not yet able to go out, rape and pillage is laughable, but that’s how the video works.”",
-        "Much like the song itself, the response to One Day, Little Viking might be a story of generational friction: some of its most vocal critics are young people. Katarina Lavery, 22, is about to graduate from Emory University with a BS in human biology and anthropology. She is the daughter of a Nordic history professor and spent her early years in Finland. She loves Nordic metal. To her, One Day, Little Viking seems like a wonky attempt to make a genre viewed as hardcore palatable for hopeless normies.",
-        "“Metal, punk, and industrial culture is a thing because people were willing to embrace the weirder sides of music and experiment,” Lavery said. “That kind of atmosphere of belonging and doing your own thing and being open is not reflected [in this song], because most of the people in the audience look like the same people who would meet someone like me, who has dyed hair, tattoos, and piercings, and be like, ‘Oh, you can’t be a functioning member of society.’”"
+        "Up before sunrise this week? Then you are in for a treat. The brilliant light of Venus will be visible even from the middle of a town. The chart shows the view looking south-east from London at 6am GMT on 15 December, but the view will be largely unchanged all week.",
+        "About an hour before sunrise, Venus will be well clear of the horizon. This week offers a shining example of why the planet is often called the morning star, and then the evening star when the planet is on the other side of its orbit and so appears after sunset.",
+        "Part of the reason Venus shines so brightly is that it is covered in a perpetual blanket of thick clouds and these reflect a great deal of sunlight. Its distance from Earth and how much of its sunlit side we can see also play a part. A pair of binoculars will reveal that Venus displays phases like the moon. It is now in a crescent phase.",
+        "Venus is also visible before sunrise from the southern hemisphere but how soon it rises before dawn varies with latitude. Wherever you are, start with an open, eastwards view and look for the brilliant point of light coming from Venus."
       ],
-      "core_idea": "An AI-made music video about a Viking father and son has gone viral, and experts say it shows how 'AI slop' grabs attention and can carry worrying messages.",
-      "summary": "One Day, Little Viking has been watched millions of times on YouTube, TikTok and Facebook, even though critics call the song bad and corny. Experts say AI slop is built to stir up any emotion so people engage with it, and older people may find it harder to spot. Some scholars warn that Viking imagery is popular with the far right, although the video itself shows no far-right symbols.",
-      "reading_minutes": 6,
+      "core_idea": "Venus is shining brightly in the south-east sky before sunrise all this week.",
+      "summary": "About an hour before sunrise this week, Venus is easy to see, even from a town. It shines so brightly because thick clouds cover it and reflect lots of sunlight. With binoculars you can see it has a crescent shape, like a thin moon. It can also be seen from the southern hemisphere, though timing depends on where you are.",
+      "reading_minutes": 1,
       "blue_words": [
         {
-          "word": "slop",
-          "definition": "low-quality content mass-produced with AI"
+          "word": "morning star",
+          "definition": "A name for Venus when it shines in the sky before sunrise."
         },
         {
-          "word": "rage bait",
-          "definition": "content made to annoy people so they react and share it"
+          "word": "perpetual",
+          "definition": "Lasting forever, never stopping."
         },
         {
-          "word": "dogwhistle",
-          "definition": "a hidden message that only a certain group is meant to notice"
+          "word": "phases",
+          "definition": "The changing shapes of the lit part of a planet or moon that we can see."
         },
         {
-          "word": "jingoistic",
-          "definition": "showing aggressive, boastful pride in one's own group or country"
+          "word": "crescent phase",
+          "definition": "When only a thin curved sliver of the lit side is visible."
         },
         {
-          "word": "schmaltizness",
-          "definition": "the writer's word for being too sweet and sentimental"
-        },
-        {
-          "word": "LLMs",
-          "definition": "large language models: AI systems trained on huge amounts of text"
+          "word": "latitude",
+          "definition": "How far north or south of the equator you are."
         }
       ],
       "yellow_parts": [
-        "Since its release just over a month ago, One Day, Little Viking has been viewed millions of times across platforms including YouTube, TikTok and Facebook.",
-        "AI slop is meant to incite emotions – positive or negative, doesn’t matter – and reach as large of an audience as possible.",
-        "No far-right symbols are present in One Day, Little Viking, and the majority of its fans are probably not tuning in in hopes of seeing them."
+        "The brilliant light of Venus will be visible even from the middle of a town.",
+        "Part of the reason Venus shines so brightly is that it is covered in a perpetual blanket of thick clouds and these reflect a great deal of sunlight.",
+        "A pair of binoculars will reveal that Venus displays phases like the moon."
       ]
     },
     {
-      "id": "guardian:world/2026/dec/13/public-inquiry-orders-analysis-images-of-afghans-killed-in-sas-raids",
+      "id": "guardian:environment/2026/dec/14/country-diary-a-fleeting-glimpse-of-an-otter-just-metres-from-our-window",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "Environment",
+      "title": "Country diary: A fleeting glimpse of an otter, just metres from our window | Susie White",
+      "byline": "Susie White",
+      "url": "https://www.theguardian.com/environment/2026/dec/14/country-diary-a-fleeting-glimpse-of-an-otter-just-metres-from-our-window",
+      "image_url": "https://media.guim.co.uk/5237a199364eeb60c190fe0ac4be02213f2c47ab/251_0_2508_2006/500.jpg",
+      "published_at": "2026-12-14T05:30:24Z",
+      "full_text": true,
+      "paragraphs": [
+        "/Living by a tributary, I’m aware of every change in level, aware too of the effect this has on wildlife. The sound of flow is always somewhere in my consciousness, a background alertness to small differences in pattern: a ruffling of smooth water, an interruption, a plop or a splashing of wings.",
+        "The burn runs eight metres from our kitchen window. Spanned by a little bridge, it’s a place for wrens to hide their nests in leafy banks, for the dipper to dart just above the water’s surface. When in spate, it has an elemental drama as boulders thud and grind along the streambed. As autumn turns to winter, it’s the season for rain, when it’s possible for sea trout to migrate up the swell as they leap the rapids.",
+        "This year, the stream is summer-low and plants are growing where usually they would have been swept away: bittercress, hoary willowherb, wood avens and mint that has reached the centre of the burn. Leaves and moss collect on normally submerged cobbles.",
+        "Then, last week, a visitor. Below the bridge there is a small waterfall, created by a massive oak bar where the water drops into a pool. To one side is a large rounded stone, green with algae and often scattered with rough, dark lumps – a favourite place for otters to leave their spraint. Fragments of bone become visible as the twists of spraint age and turn pale.",
+        "These territorial marks show that otters frequent the valley. I hear the occasional high whistle, but have not caught anything on the trail camera. It’s my husband who, back from a walk, pauses by the bridge to watch fish; rain in the night has caused a temporary rise in level. What seems like a brown air-filled plastic bag bobs in the eddy. But, with a tail flick, a head pops up: an otter. For a still moment they study each other, a look of directness and clarity. Then it heads off to the main river.",
+        "Next day the level has dropped and the spraint washed away. The otter needs to revisit the landmark stone to mark its territory afresh. Maybe next time I will be lucky and see it.",
+        "• Under the Changing Skies: The Best of the Guardian’s Country Diary, 2018-2024, is available now at guardianbookshop.com"
+      ],
+      "core_idea": "A writer’s husband briefly saw a wild otter in the stream right next to their house.",
+      "summary": "The writer lives eight metres from a small stream and pays close attention to its water level and wildlife. Otter droppings on a stone showed otters were around, but the writer had never seen one. After rain raised the water, her husband spotted an otter, which looked at him and then swam off to the main river. The writer hopes to see it next time.",
+      "reading_minutes": 2,
+      "blue_words": [
+        {
+          "word": "tributary",
+          "definition": "A smaller stream that flows into a bigger river."
+        },
+        {
+          "word": "burn",
+          "definition": "A northern English and Scottish word for a small stream."
+        },
+        {
+          "word": "in spate",
+          "definition": "Flooded and flowing fast after heavy rain."
+        },
+        {
+          "word": "spraint",
+          "definition": "Otter droppings, used to mark territory."
+        },
+        {
+          "word": "eddy",
+          "definition": "A spot where water swirls around in a circle."
+        },
+        {
+          "word": "trail camera",
+          "definition": "A hidden camera that takes pictures when animals move past."
+        }
+      ],
+      "yellow_parts": [
+        "To one side is a large rounded stone, green with algae and often scattered with rough, dark lumps – a favourite place for otters to leave their spraint.",
+        "But, with a tail flick, a head pops up: an otter.",
+        "For a still moment they study each other, a look of directness and clarity."
+      ]
+    },
+    {
+      "id": "guardian:world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
       "source": "guardian",
       "source_name": "The Guardian",
       "section": "World news",
-      "title": "Public inquiry orders new analysis of graphic images of Afghans killed in SAS raids",
-      "byline": "Dan Sabbagh Defence and security editor",
-      "url": "https://www.theguardian.com/world/2026/dec/13/public-inquiry-orders-analysis-images-of-afghans-killed-in-sas-raids",
-      "image_url": "https://media.guim.co.uk/cebfa1f1bdc13ab4466730481e1ab89a617c3f2a/479_0_3152_2523/500.jpg",
-      "published_at": "2026-12-13T12:47:24Z",
-      "full_text": true,
-      "paragraphs": [
-        "Graphic images of Afghans killed by SAS soldiers over a decade ago are to be forensically examined for the first time early next year by a public inquiry, intensifying accusations of cold-blooded killing by the elite British unit.",
-        "About 10,000 photographs, taken from reviews conducted after night raids in Helmand province, have been obtained by the inquiry, some appearing to suggest that Afghans were shot in the head while in bed or sleeping.",
-        "The pictures will be subject to ballistics and blood-spatter analysis and reviewed by pathologists and experts in clinical trauma in public hearings between January and April. Evidence will also be heard from Afghan families.",
-        "The analysis will seek to establish whether the evidence from the images corroborates the allegation that the Afghans were shot in cold blood.",
-        "The development is a significant step forward for the inquiry, which has attracted political criticism amid slow progress. Led by Lord Justice Haddon-Cave, it has run for more than three years and spent £25m with no date set for the release of an interim report.",
-        "Lawyers representing the Afghan families welcomed the prospect of forensic analysis. Tessa Gregory, head of the human rights department at Leigh Day, said: “Our clients have spent more than a decade asking why their loved ones met such violent deaths, and it is extraordinary that thousands of photographs taken at the scene are only now receiving the scrutiny they should have had years ago.”",
-        "Much of the inquiry’s evidence has been heard in secret, with soldiers’ names and other details anonymised. Progress has been held up by slow disclosure of documents by the Ministry of Defence and the unwillingness of most SAS soldiers involved to answer questions, relying on privilege against self-incrimination.",
-        "The SAS is Britain’s best-known elite military unit. Its head, the director of special forces, is accountable to the prime minister and defence secretary with no external scrutiny. Politicians refuse to comment on its activities, which can involve high-risk operations in countries where the UK does not acknowledge a military presence.",
-        "Although none of the pictures have been released separately, a handful of images, showing the bloodied bodies of 17 Afghans killed during two raids in February 2011, were shown to a former Royal Military Police investigator at a hearing last month.",
-        "Those photographs have emerged and entered the public record through a video of the hearing. One showed nine bodies in a single room, including that of Sami Ullah, a 14-year-old boy. Each of the dead, blood draining from their heads, was photographed as part of an incident review.",
-        "Oliver Glasgow, counsel to the inquiry, told the hearing that some of the dead in the first raid on 7 February appeared from the pictures to have been “shot while in bed”, with blood stains on pillows beneath them. He then asked if the images had raised concerns when military police looked at them and whether they had been forensically analysed.",
-        "In reply, John Harvey, who led Operation Northmoor between 2016 and 2019, a disbanded military police investigation into whether SAS units had committed war crimes, acknowledged that the photographs “did not look right” but admitted they had never been sent by his unit for expert examination.",
-        "Surviving family members have said all nine Afghans who were killed were unarmed. The SAS squadron that carried out the raid said at the time that it was trying to target a suspected mid-level Taliban commander. Soldiers had come under fire when they approached a compound at night, they said.",
-        "Two members of the SAS were said to have killed two Afghans each, while a third fired four rounds through a window, apparently only accounting for eight of the nine dead. Three AK-47 assault rifles were recovered from the scene, allegedly used by the Afghans – notably fewer than the number of people that were killed.",
-        "Two days later, the same SAS squadron raided a compound in Khanano, Musa Qala, where eight people were killed, including Mohammad Taher, a 15-year-old boy, after what the SAS said were a succession of shootouts.",
-        "One of those killed appeared to have been shot in the head judging by the photographs, Glasgow said, because there was “blood staining on the pillow where the head would be if one was in bed”. In response, Harvey agreed with the interpretation and acknowledged the pictures merited more detailed examination.",
-        "The inquiry believes that the forensic evidence will be able to clearly point to which accounts are credible.",
-        "Last month, Conservative leader Kemi Badenoch called on the government to stop the “witch-hunt” of the SAS. Party officials said the inquiry, which was set up by the Tories in response to growing allegations of war crimes when they were in government, should be concluded as soon as possible given its “length and cost”.",
-        "SAS veterans, led by the unit’s regimental association, say they are unfairly at risk of prosecution for their role in incidents that took place many years ago. Ed Butler, a former SAS commander and now the president of the association, said in September: “Every time you pull the trigger you ask: ‘Will I be pulled up in court 20 years after the event?’”",
-        "The inquiry says it retains the support of Wes Streeting, the defence secretary, who has been treading a careful line over the issue. In October, he told serving SAS members that his trust in the unit remained firm, while saying that “allegations of wrongdoing … must be properly examined”.",
-        "Mike Martin, a Lib Dem MP and a former captain in the British army who served on several tours as a political liaison officer in Afghanistan, said it was important that SAS inquiry continued with its work. “We’re about to enter a critical phase of the inquiry where photographic and other forensic evidence will be released,” he said.",
-        "A Ministry of Defence spokesperson said the department was committed to supporting the inquiry until its conclusion. “This is a complex inquiry examining serious allegations, and it is important that it is able to conduct its work thoroughly,” they added."
-      ],
-      "core_idea": "A UK public inquiry will have experts examine about 10,000 photos of Afghans killed in SAS night raids, to test claims that some were shot in cold blood.",
-      "summary": "Between January and April, pathologists and other experts will study the images in public hearings, and Afghan families will give evidence. Some photos appear to show people shot in the head while in bed, and a former military police investigator admitted they were never sent for expert checks. The inquiry has run for over three years and cost £25m, and some politicians and SAS veterans want it ended.",
-      "reading_minutes": 4,
-      "blue_words": [
-        {
-          "word": "forensically",
-          "definition": "using scientific methods to find evidence, as police do"
-        },
-        {
-          "word": "corroborates",
-          "definition": "supports or confirms that something is true"
-        },
-        {
-          "word": "pathologists",
-          "definition": "doctors who study bodies to find out how someone died"
-        },
-        {
-          "word": "self-incrimination",
-          "definition": "saying something that could show you are guilty of a crime"
-        },
-        {
-          "word": "interim report",
-          "definition": "a report released partway through, before the final one"
-        }
-      ],
-      "yellow_parts": [
-        "Graphic images of Afghans killed by SAS soldiers over a decade ago are to be forensically examined for the first time early next year by a public inquiry, intensifying accusations of cold-blooded killing by the elite British unit.",
-        "The analysis will seek to establish whether the evidence from the images corroborates the allegation that the Afghans were shot in cold blood.",
-        "In reply, John Harvey, who led Operation Northmoor between 2016 and 2019, a disbanded military police investigation into whether SAS units had committed war crimes, acknowledged that the photographs “did not look right” but admitted they had never been sent by his unit for expert examination."
-      ]
-    },
-    {
-      "id": "guardian:world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
-      "source": "guardian",
-      "source_name": "The Guardian",
-      "section": "World news",
-      "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
+      "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
       "byline": "Jennifer Rankin in Brussels",
-      "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
-      "image_url": "https://media.guim.co.uk/124c8a0a50a35a4b28cf7f5bc0d8ceb31e980824/333_0_3327_2662/500.jpg",
-      "published_at": "2026-12-13T12:44:41Z",
+      "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+      "image_url": "https://media.guim.co.uk/ea09fbc3232c4f9f683c6feaa7a09c22e6a38608/567_0_5670_4536/500.jpg",
+      "published_at": "2026-12-14T05:00:27Z",
       "full_text": true,
       "paragraphs": [
-        "Serbia has begun three days of national mourning after a blast at an explosives factory near Belgrade killed 13 people and injured almost 1,800 others.",
-        "The ruins of the Prva Iskra defence industry plant were still smouldering on Sunday, after a powerful explosion levelled the factory and the centre of the small town of Barič, with the blast registering as a 2.8-magnitude earthquake.",
-        "Emergency workers on Sunday recovered two more bodies in houses, adding to a previous toll of 11.",
-        "Dragan Miković, an official with Serbia’s interior ministry, said the rescue operation was continuing, despite the lingering danger of further detonations. “Smaller detonations are still occurring in the factory,” he said, while adding the situation was “currently completely under control”.",
-        "Streets and yards were filled with debris while ‌ windows were blown out and roof tiles torn off homes and other buildings, leaving the area resembling an earthquake or conflict zone.",
-        "Serbia’s acting president, Aleksandar Čupić, has urged people to avoid speculation about the causes of the explosion and promised to provide information truthfully and swiftly. The country’s national security council was due to meet on Sunday.",
-        "The caretaker government said it had not ruled out the “possibility of sabotage”, and the prosecutor’s office for organised crime has taken over the investigation.",
-        "Serbia’s acting prime minister, Djuro Macut, declared three days of national mourning from Sunday to Tuesday.",
-        "Related: Scenes of devastation after huge blast at Serbian explosives factory – in pictures",
-        "The mayor of Obrenovac, whose municipal region includes Barič, said everything in the town centre was destroyed.",
-        "A nearby resident, Grozda Jevdjenovic, described how the force had damaged her home. “Every single door was blown out. All the windows were shattered,” the 74-year-old told Agence France-Presse. “All the roof tiles fell off the house. The garage door – everything – was gone.”",
-        "The Prva Iskra factory specialised in the production of high-powered explosives, such as TNT, for military and civilian use.",
-        "The explosion has put the spotlight on Serbia’s arms industry, the largest in the western Balkans. There have been longstanding concerns about workplace safety in the country’s largely state-owned sector, which has about 200 companies and employs 20,000 people.",
-        "In 2017, two workers were killed in an explosion at the Milan Blagoejević – Namenska factory in Lučani, western Serbia. The Barič plant has also had several serious accidents in the past, including an explosion in 2006 that killed three workers.",
-        "The blast on Saturday has raised questions about possible Russian sabotage, despite Belgrade’s longstanding ties to Moscow. Since the start of Russia’s full-scale invasion of Ukraine, European governments have blamed Moscow for a thwarted drone attack at Leipzig airport in Germany, an arson attempt at a drone-maker in Estonia and a plot to kill the head of Rheinmetall, the leading German arms manufacturer.",
-        "Russia has denied all those claims. No evidence has been presented of any Russian role in the explosions at Barič.",
-        "Under its former leader Aleksandar Vučić, Serbia maintained close ties to the Kremlin and declined to follow western sanctions against Russia, while also aspiring to join the EU.",
-        "While Serbia has not directly supplied Ukraine with weapons, Serbian weapons have been supplied to Kyiv via intermediaries.",
-        "Serbia suspended all exports of ammunition and military equipment in 2025, after being accused of a “stab in the back” by Russia’s foreign intelligence service, which alleged Serbian munitions and arms were being sold to Ukraine. Since then, the European Commission has reported that “partial exports to a selective number of countries” have resumed.",
-        "Petar Bošković, a Serbian defence analyst, told the Associated Press that sabotage, human error and other factors were all possible reasons for the “catastrophic destruction” that happened on Saturday.",
-        "“I would like to ask why such a large quantity was allowed to accumulate, and why this accumulation led to such a powerful explosion,” he said.",
-        "The explosion comes at a moment of political transition in Serbia. The grassroots Student List movement ousted Vučić from power in October, ending his 14-year rule, after a campaign against corruption and for accountability.",
-        "The movement grew out of protests against his government over the collapse of a roof at a newly renovated train station at Novi Sad that killed 16 people in 2024.",
-        "A caretaker government under Macut is in office until MPs approve the Student List’s choice of a cabinet.",
-        "The European Commission president, Ursula von der Leyen, said on Saturday she was “deeply affected” by the deadly explosion: “Europe stands in full solidarity with the people of Serbia. We stand ready to provide any assistance needed.”",
-        "With reporting by Reuters and Agence France-Press"
+        "The EU has been urged to press for human rights reforms in the Gulf as European ministers meet counterparts from that region to discuss security.",
+        "The EU’s foreign policy chief, Kaja Kallas, and Bahrain’s foreign minister, Abdullatif bin Rashid Al Zayani, will chair an EU and Gulf Cooperation Council meeting in Brussels on Monday. Both sides are seeking to deepen ties at a time of acute volatility in the Middle East.",
+        "Since Russia’s full-scale invasion of Ukraine, the EU has been trying to improve relations with many parts of the world including Gulf monarchies rich in oil and gas. The EU said in 2022 it wanted “a strategic partnership” with the six countries of the Gulf Cooperation Council (GCC): Bahrain, Saudi Arabia, Kuwait, Qatar, Oman and the United Arab Emirates.",
+        "Before the meeting, Human Rights Watch (HRW) urged Kallas and the EU’s 27 foreign ministers to “raise serious concerns and formulate concrete requests to address human rights and labour rights shortcomings in GCC countries”.",
+        "The campaign group pointed to the role the UAE has allegedly played in arming Sudanese paramilitaries accused of carrying out war crimes and genocide in the Darfur region. The UAE has rejected the charges, which have drawn attention because its former foreign minister Lana Nusseibeh is hoping to become UN secretary general.",
+        "HRW claims the EU is failing to use its leverage to push for progress on human rights in exchange for trade and security agreements. “Human rights should be the core of EU relations with GCC countries, but they have become less than an afterthought in pursuit of bilateral deals,” said Claudio Francavilla, the EU associate advocacy director at the campaign group.",
+        "It wants the EU to raise freedom of expression across the region, including over the plight of political prisoners. It estimates that at least 83 people in the UAE are in prison for peacefully expressing their opinion including Ahmed Mansoor, who was described as the last Emirati human rights activist working in the country until his arrest in 2017.",
+        "He has mostly been held in solitary confinement, according to the Gulf Centre for Human Rights (GCHR), which counts him as an advisory board member.",
+        "Mansoon was sentenced to 10 years in prison on 2018 on charges of “spreading false news … to harm the reputation of the state”. He was still serving that sentence when he was given another 15-year term in 2024 under counter-terrorism charges. The GCHR said the charges were fabricated to target him and others for their “peaceful and legitimate human rights activities”.",
+        "HRW has also raised concerns about the use of the death penalty, including by Saudi Arabia, which was reported to have executed at least 356 people last year.",
+        "It also wants the EU to focus on widely documented labour abuses of migrant workers, including in the run-up to the 2034 World Cup in Saudi Arabia.",
+        "A spokesperson for Kallas has been contacted for comment."
       ],
-      "core_idea": "Serbia is in three days of mourning after an explosion at an explosives factory near Belgrade killed 13 people and injured almost 1,800.",
-      "summary": "The blast flattened the Prva Iskra plant and the centre of the town of Barič, and was strong enough to register as a small earthquake. The government has not ruled out sabotage, and organised-crime prosecutors are investigating, though there is no evidence of any Russian role. The disaster has renewed concerns about safety in Serbia's large, mostly state-owned arms industry.",
-      "reading_minutes": 3,
+      "core_idea": "Human Rights Watch is urging the EU to push Gulf states on human rights as the two sides meet to deepen ties.",
+      "summary": "EU foreign ministers are meeting counterparts from the six Gulf Cooperation Council countries in Brussels on Monday to talk about security. Human Rights Watch says the EU is chasing trade and security deals and treating human rights as less than an afterthought. It wants the EU to raise political prisoners, the death penalty and abuse of migrant workers. The group also pointed to claims that the UAE armed fighters in Sudan, which the UAE denies.",
+      "reading_minutes": 2,
       "blue_words": [
         {
-          "word": "sabotage",
-          "definition": "deliberately damaging something to cause harm"
+          "word": "Gulf Cooperation Council",
+          "definition": "A group of six Gulf countries: Bahrain, Saudi Arabia, Kuwait, Qatar, Oman and the UAE."
         },
         {
-          "word": "caretaker government",
-          "definition": "a temporary government that runs things until a new one is approved"
+          "word": "leverage",
+          "definition": "Power or influence you can use to get what you want."
         },
         {
-          "word": "magnitude",
-          "definition": "a number that measures how strong an earthquake is"
-        },
-        {
-          "word": "detonations",
-          "definition": "explosions"
-        },
-        {
-          "word": "intermediaries",
-          "definition": "go-betweens who pass things from one side to another"
-        }
-      ],
-      "yellow_parts": [
-        "Serbia has begun three days of national mourning after a blast at an explosives factory near Belgrade killed 13 people and injured almost 1,800 others.",
-        "The caretaker government said it had not ruled out the “possibility of sabotage”, and the prosecutor’s office for organised crime has taken over the investigation.",
-        "The explosion has put the spotlight on Serbia’s arms industry, the largest in the western Balkans."
-      ]
-    },
-    {
-      "id": "guardian:world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
-      "source": "guardian",
-      "source_name": "The Guardian",
-      "section": "World news",
-      "title": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit",
-      "byline": "Andrew Roth in Washington",
-      "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
-      "image_url": "https://media.guim.co.uk/4711ed9aee5fc8ac7bcd109b38928c9dd8926fc9/376_10_4391_3513/500.jpg",
-      "published_at": "2026-12-13T12:11:11Z",
-      "full_text": true,
-      "paragraphs": [
-        "Vladimir Putin will attend the G20 summit by video link, the Kremlin has confirmed, as Donald Trump prepares to host a gathering in Florida overshadowed by a lack of concrete trade deals and the prospect of a Democrat-controlled Congress.",
-        "Preparatory negotiations began on Friday for the end-of-year economic summit, and leaders or senior officials from about 35 countries will begin to arrive before a summit at Trump National Doral Miami resort on Monday, followed by a dinner at his Mar-a-Lago club in Palm Beach.",
-        "Related: Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence",
-        "Trump will fete world leaders including China’s Xi Jinping, France’s Emmanuel Macron, Germany’s Friedrich Merz, India’s Narendra Modi, the UK’s Andy Burnham, and other heads of state from Europe, Asia, Africa and Latin America, to discuss key issues including the wars in Iran and Ukraine, trade, AI governance, tariffs and more.",
-        "Putin was invited to the summit, but Trump on Saturday said the Russian leader would join by Zoom “because of the complexities of what’s happening”.",
-        "His Ukrainian counterpart, Volodymyr Zelenskyy, was not invited. “See, there’s a difference: Russia’s a member of the G20, Zelenskyy’s not,” Trump told reporters on Saturday, although several non-G20 countries have been invited to the gathering.",
-        "Before flying to Florida on Saturday, Trump held a reportedly combative call with Zelenskyy and was said to have raised his voice several times at the Ukrainian leader as the two sides discussed a proposed holiday ceasefire that the US president claimed to have negotiated with Putin.",
-        "On Sunday Zelenskyy urged world leaders to remember that Moscow had started the war, saying: “To bring this war to a lasting end, we must not forget who the aggressor really is … when they warmly welcome Russia on to the international stage while it tries to cause a blackout in Ukraine during freezing weather.”",
-        "Earlier, Zelenskyy predicted that nothing would come of further conversations between Trump and the Russian leader. “The net value of Putin’s smiles when he meets the American president at a summit – bilateral, trilateral or multilateral – is zero. It’s nothing,” Zelenskyy told Sky News, adding: “I don’t know why President Trump would trust Putin.”",
-        "Trump also snubbed South Africa, a G20 member, as part of a broadening diplomatic rift over several issues, including US claims of discrimination against white Afrikaners. The Saudi crown prince, Mohammed bin Salman, also will not attend as Houthi attacks on the G20 member have escalated, with missiles striking a skyscraper in Riyadh this week.",
-        "Related: Par for the course: Burnham swings into Miami to discuss priorities at G20",
-        "The leaders’ summit will begin on Monday at Doral resort with sessions on growth and deregulation before the leaders are expected to travel to Trump’s Mar-a-Lago club in Palm Beach, snarling local traffic as Trump “opens his home” to the heads of state in a glitzy dinner party seen as the summit’s main event. On Tuesday, Trump is expected to chair sessions on energy and innovation.",
-        "A White House official said Trump was expected to hold bilateral meetings with the Turkish president, Recep Tayyip Erdoğan, and a dinner with Xi. He will also sign a trade agreement with Vietnam and hold a signing ceremony for a “Trump Route”, a US-backed transit corridor in the South Caucasus, with Armenia, Azerbaijan, Uzbekistan and Kazakhstan.",
-        "But the White House said Trump would have limited time for bilateral discussions during the summit, saying instead there would be “hallway conversations and brief meetings on the sidelines” of the G20. The event at Trump’s Mar-a-Lago resort would be held at a long table, aides said, so leaders could “speak like at a dinner table without speeches”.",
-        "Few concrete agreements are expected to emerge from the summit. No deals were expected to be signed between the US and China, administration officials said. A US official on the preview call also said no agreement was expected with Mexico and Canada, although US trade representative Jamieson Greer had previously called the meeting a “window” for a trade agreement.",
-        "Trump officials are eager to highlight the forum’s renewed focus on its “core” economic goals, rather than the significant political issues of recent years. Nonetheless, the wars in Iran and Ukraine are expected to be discussed at the G20, and a number of member countries are planning to urge Trump against a renewed escalation of strikes or a campaign of sustained economic pressure on Iran that could have implications for the region.",
-        "Some leaders will stay in suites in Trump National Doral resort west of Miami, though many, including Macron and Burnham, will stay elsewhere.",
-        "“All G20 leaders and their delegations were offered a set amount of rooms at Trump National Doral,” said a senior Trump administration official during a briefing on Saturday. “Some accepted those rooms, while others, particularly those with large groups of people travelling to the United States, opted to house their entire delegation off-property.”"
-      ],
-      "core_idea": "Donald Trump is hosting a G20 summit in Miami, but few real deals are expected and Putin will only join by video.",
-      "summary": "Leaders or officials from about 35 countries are gathering at Trump's Doral resort, with a dinner at his Mar-a-Lago club. Ukraine's Zelenskyy was not invited and South Africa was snubbed, while Trump reportedly had a heated call with Zelenskyy about a holiday ceasefire. Officials say no trade deals with China, Mexico or Canada are expected, though Trump will sign one with Vietnam.",
-      "reading_minutes": 4,
-      "blue_words": [
-        {
-          "word": "G20",
-          "definition": "a group of 20 of the world's biggest economies whose leaders meet each year"
+          "word": "paramilitaries",
+          "definition": "Armed groups organised like an army but not part of the official military."
         },
         {
           "word": "bilateral",
-          "definition": "between two countries"
+          "definition": "Between two sides."
         },
         {
-          "word": "deregulation",
-          "definition": "removing government rules on businesses"
+          "word": "solitary confinement",
+          "definition": "Being kept alone in a prison cell, away from other people."
         },
         {
-          "word": "ceasefire",
-          "definition": "an agreement to stop fighting"
-        },
-        {
-          "word": "fete",
-          "definition": "to welcome and honour someone with a celebration"
+          "word": "volatility",
+          "definition": "A state of sudden, unpredictable change."
         }
       ],
       "yellow_parts": [
-        "Vladimir Putin will attend the G20 summit by video link, the Kremlin has confirmed, as Donald Trump prepares to host a gathering in Florida overshadowed by a lack of concrete trade deals and the prospect of a Democrat-controlled Congress.",
-        "His Ukrainian counterpart, Volodymyr Zelenskyy, was not invited.",
-        "Few concrete agreements are expected to emerge from the summit."
+        "The EU has been urged to press for human rights reforms in the Gulf as European ministers meet counterparts from that region to discuss security.",
+        "HRW claims the EU is failing to use its leverage to push for progress on human rights in exchange for trade and security agreements.",
+        "“Human rights should be the core of EU relations with GCC countries, but they have become less than an afterthought in pursuit of bilateral deals,” said Claudio Francavilla, the EU associate advocacy director at the campaign group."
       ]
     },
     {
-      "id": "guardian:uk-news/2026/dec/13/unions-clash-business-lobby-talks-zero-hours-contract-ban",
+      "id": "guardian:world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
       "source": "guardian",
       "source_name": "The Guardian",
-      "section": "UK news",
-      "title": "Unions clash with business lobby over proposed talks on zero-hours contract ban",
-      "byline": "Richard Partington Senior economics correspondent",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/13/unions-clash-business-lobby-talks-zero-hours-contract-ban",
-      "image_url": "https://media.guim.co.uk/4e4e6e8d74c791b20a6eca9ddc9ca5260eda49c7/373_412_4032_3228/500.jpg",
-      "published_at": "2026-12-13T12:06:28Z",
+      "section": "World news",
+      "title": "UK-made munition apparently used in deadly Saudi airstrike on Yemen ",
+      "byline": "William Christou in Beirut",
+      "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
+      "image_url": "https://media.guim.co.uk/7bbf06fae2f2664f6df18c2aaabc4b168c50ba5f/402_0_1349_1080/500.jpg",
+      "published_at": "2026-12-14T05:00:25Z",
       "full_text": true,
       "paragraphs": [
-        "Britain’s foremost business lobby group is urging the government to broker a deal between bosses and trade unions over Labour’s forthcoming ban on zero-hours contracts.",
-        "The chief executive of the Confederation of British Industry (CBI), Rain Newton-Smith, said Alan Milburn’s recent report on the youth jobs crisis had underlined the urgency of getting the new rules right.",
-        "She said the ex-Labour cabinet minister had “created a burning platform” and “his warning is clear – if we get guaranteed hours wrong, the people who may pay the highest price are young people trying to get their first foothold in work”.",
-        "Newton-Smith added: “That should be enough to bring business, unions and government back around the table.”",
-        "The CBI said it was ready to compromise over changes to give workers guaranteed-hours contracts, but called for “proper tripartite negotiations” between ministers, employers and unions to break the deadlock.",
-        "It comes as business leaders ramp up the pressure on Andy Burnham’s government to scale back last year’s Employment Rights Act, which is being introduced in stages over this year and next.",
-        "Bosses argue planned new rules giving workers the right to a guaranteed-hours contract would put jobs and growth at risk. However, unions insist that scaling it back would breach Labour’s manifesto and leave millions of workers stuck in insecure jobs.",
-        "As the two sides trade barbs, Newton-Smith said the lobby group wanted a deal. “We have spoken extensively to our members. We know where the practical problems lie. We have our mandate, and we are ready to sit down with unions and government and find a sensible pathway through.”",
-        "Government sources said such a process could be helpful. Ministers are understood to be preparing next steps for early in the new year, but unions are unhappy with the proposal.",
-        "Paul Nowak, the general secretary of the TUC, said: “Many of those now calling for talks have spent two and half years delaying reforms that will improve the lives of millions of working people. And those loudly campaigning for weaker workers’ rights seem determined to preserve the broken status quo.”",
-        "Under Keir Starmer, ministers brokered a behind-closed-doors deal between unions and business groups over another key element of the Employment Rights Act, resulting in Labour watering down a manifesto pledge to give workers the right to claim unfair dismissal after their first day on the job.",
-        "The CBI is pushing for a similar process on zero-hours contracts. “We have shown before that compromise is possible,” Newton-Smith said. “We did not all agree on every element of the policy, but we recognised that finding a more workable landing zone was more important than retreating to our respective corners. We need that same spirit of collaboration now.”",
-        "However, unions believe the situation is different to a year ago, when the failure to make progress was blocking the employment rights bill from becoming law and threatened to delay the introduction of key sick-pay rights.",
-        "Zero-hours contracts are a totemic issue on the left of politics. Despite Labour promising a ban, the number of UK workers on them has risen to a record 1.25m since the party came to power.",
-        "At the heart of the dispute are the details underpinning Labour’s proposed ban, which relies on an “hours threshold” to determine who would be eligible for a guaranteed-hours contract.",
-        "Business leaders are pushing for a low threshold of eight hours a week, which would limit the number of workers the legislation would cover. Unions want either no barrier or one that reflects full-time work of 48 hours a week. They argue that many employees routinely work more than the hours specified in a contract.",
-        "To the annoyance of union leaders, Peter Kyle, the former business secretary, included a proposal in a consultation paper issued earlier this year for the threshold to be set at between eight and 20 hours.",
-        "Under an eight-hour threshold, a zero-hours worker who routinely worked 30 hours could have that arrangement guaranteed. But a worker with a contract for 12 hours – but who regularly worked 30 hours – would not.",
-        "The TUC says this would lift the floor of insecurity from zero hours to eight. However, employers say removing flexibility would make it more expensive to take on staff, limiting job opportunities.",
-        "A government spokesperson said: “No final decisions on the policy have been made and we are currently reviewing consultation responses to ensure we get the detail right.”"
+        "A munition produced in the UK by a British subsidiary of a US defence company appears to have been used in a Saudi airstrike on a detention centre in Yemen that killed at least 57 people, analysis of its remnants has revealed.",
+        "The attack, one of the deadliest since fighting resumed in Yemen this summer, hit the Houthi-run detention centre in Saada, about 100 miles north of the capital, Sana’a, on Friday.",
+        "Among those killed were 32 prisoners who had been scheduled to be part of an exchange of captives between the Houthi rebels and Saudi-backed forces allied with the government, a Houthi official said.",
+        "The head of the Houthi prisoner affairs committee, Abdulqader al-Mortada, said in a statement on X that the facility was well known to have “housed dozens of prisoners”. Videos filmed by the Houthi-run al-Masirah TV showed a destroyed building and first responders retrieving bodies from the rubble. The footage also showed them recovering remnants of munitions.",
+        "One of the pieces shown being recovered was from a Paveway IV bomb guidance kit, which was developed by Raytheon UK, two weapons analysts said after reviewing pictures of the munitions.",
+        "Trevor Ball, a weapons technical analyst, said the remnant was the part of the tail kit of the Paveway IV. It bore a Nato stock number, which matches that of the Paveway IV guidance system. It is a laser and GPS system which is affixed to general purpose bombs, such as the 500lb MK-82 bomb, turning large “dumb bombs” into guided munitions.",
+        "The Paveway IV is produced in the UK by the British subsidiary of Raytheon, a major US weapons company. Transfers of US-controlled defence technology must still be approved by the US government even after being incorporated into foreign-manufactured products, meaning that although the weapons were produced in the UK, the US government needed to sign off of their transfer to Saudi Arabia.",
+        "The US approved the UK transfer of Paveway IV systems to the Royal Saudi Air Force in May 2019, and Donald Trump vetoed a congressional attempt to block the authorisation. The UK briefly withheld transfers of Paveway IV systems to Saudi Arabia in 2015 over concerns over how Saudi Arabia would use them in Yemen, but soon resumed exports.",
+        "The system photographed at the scene of Friday’s attack was manufactured in May 2019, after the US authorised further exports of the weapons system to Saudi Arabia.",
+        "Neither the Saudi authorities, nor Raytheon UK, the UK foreign ministry or the US state department answered requests for comment by the time of publishing.",
+        "Human Rights Watch and Amnesty International called on the US, the UK and other states to suspend arms sales to Saudi Arabia until it curtailed its “unlawful airstrikes” in Yemen, saying that countries were risking complicity in human rights violations committed using their munitions.",
+        "The G7 also called on Iran to stop supplying the Houthis with weapons in September.",
+        "Saudi Arabia leads an international coalition that intervened in Yemen in 2015 to support the country’s government after the Iran-aligned Houthi movement seized Sana’a and the president fled the country. The coalition carried out an aerial bombing campaign that rights groups have widely criticised, and which the UN has at times called indiscriminate.",
+        "Western states such as the US and UK have come under pressure for continuing to supply weapons to Saudi Arabia despite knowledge that the country had previously used them in a way that was harmful to civilians. Rights groups have documented instances of the coalition using both countries’ munitions in apparently unlawful airstrikes in Yemen.",
+        "In the US, the Leahy laws say Washington must stop supplying weapons to allies that have been shown to use their munitions in war crimes. In the UK, arms export licensing criteria advises the government to refuse licenses where there is a clear risk that munitions could be used in violations of international law.",
+        "A UN-brokered truce that had prevailed over Yemen since 2022 broke after the Houthis accused Riyadh of striking Sana’a airport and began striking Saudi Arabia. The Houthis have since pushed Saudi-backed Yemeni forces back and seized control of the country’s Red Sea coast, gaining hundreds of miles of territory.",
+        "Saudi Arabia and the Houthis now exchange strikes on a near-daily basis, and both sides regularly hit civilian areas."
       ],
-      "core_idea": "Business leaders want talks with unions and the government over Labour's planned ban on zero-hours contracts, but unions are against it.",
-      "summary": "The CBI says it is ready to compromise on giving workers guaranteed-hours contracts, and asks for three-way talks to break the deadlock. Unions say bosses are just trying to delay and weaken workers' rights. The main fight is over the 'hours threshold': business wants it as low as eight hours a week, while unions want no limit or a much higher one.",
+      "core_idea": "Remains of a UK-made bomb guidance kit were found after a Saudi airstrike that killed at least 57 people at a detention centre in Yemen.",
+      "summary": "A Saudi airstrike on Friday hit a Houthi-run detention centre in Saada, Yemen, killing at least 57 people, including prisoners due to be swapped. Weapons analysts say a piece found in the rubble came from a Paveway IV guidance kit made in the UK by a British branch of US firm Raytheon. Rights groups are calling on the US and UK to stop selling arms to Saudi Arabia. The Saudi, UK and US governments and Raytheon had not commented.",
       "reading_minutes": 3,
       "blue_words": [
         {
-          "word": "zero-hours contracts",
-          "definition": "job contracts that do not promise any set number of working hours"
+          "word": "munition",
+          "definition": "A bomb, missile or other military weapon."
         },
         {
-          "word": "tripartite",
-          "definition": "involving three groups, here government, employers and unions"
+          "word": "subsidiary",
+          "definition": "A company owned and controlled by a bigger company."
         },
         {
-          "word": "manifesto",
-          "definition": "a party's written list of promises before an election"
+          "word": "remnants",
+          "definition": "Leftover pieces of something."
         },
         {
-          "word": "threshold",
-          "definition": "the level that must be reached before something applies"
+          "word": "Houthi",
+          "definition": "A rebel movement that controls much of Yemen, including its capital."
         },
         {
-          "word": "totemic",
-          "definition": "seen as a powerful symbol of a cause"
+          "word": "guidance kit",
+          "definition": "Equipment fixed to a bomb to steer it to a target."
+        },
+        {
+          "word": "complicity",
+          "definition": "Sharing blame for wrongdoing by helping it happen."
+        },
+        {
+          "word": "indiscriminate",
+          "definition": "Done without care for who gets hurt."
         }
       ],
       "yellow_parts": [
-        "Britain’s foremost business lobby group is urging the government to broker a deal between bosses and trade unions over Labour’s forthcoming ban on zero-hours contracts.",
-        "Bosses argue planned new rules giving workers the right to a guaranteed-hours contract would put jobs and growth at risk.",
-        "Business leaders are pushing for a low threshold of eight hours a week, which would limit the number of workers the legislation would cover."
+        "A munition produced in the UK by a British subsidiary of a US defence company appears to have been used in a Saudi airstrike on a detention centre in Yemen that killed at least 57 people, analysis of its remnants has revealed.",
+        "One of the pieces shown being recovered was from a Paveway IV bomb guidance kit, which was developed by Raytheon UK, two weapons analysts said after reviewing pictures of the munitions.",
+        "Human Rights Watch and Amnesty International called on the US, the UK and other states to suspend arms sales to Saudi Arabia until it curtailed its “unlawful airstrikes” in Yemen, saying that countries were risking complicity in human rights violations committed using their munitions."
       ]
     },
     {
-      "id": "bbc:c64gnyz3ryepo",
+      "id": "bbc:c3grek95n90xo",
       "source": "bbc",
       "source_name": "BBC News",
       "section": null,
-      "title": "Buckingham Palace issued warning over Andrew bankers’ North Korea links",
+      "title": "Woman raped by strangers after husband drugged her, tells BBC it could happen to anyone",
       "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccd8/live/a0aaed90-f53e-11f1-a177-cdd300155b36.jpg",
-      "published_at": "2026-12-13T06:01:25Z",
+      "url": "https://www.bbc.co.uk/news/articles/c3grek95n90xo",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a61f/live/f17d6e00-f6ec-11f1-8195-9b194497d3ab.jpg",
+      "published_at": "2026-12-14T06:00:13Z",
       "full_text": false,
       "paragraphs": [
-        "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government."
+        "In an exclusive interview with BBC Newsnight, Joanne Young says she previously thought her 20-year marriage had been \"happy\"."
       ],
-      "core_idea": "Buckingham Palace passed information about ex-Prince Andrew's business contacts to a foreign government.",
-      "summary": "The Palace shared details about people ex-Prince Andrew did business with. The headline says it was a warning about bankers with links to North Korea. The short BBC excerpt does not say what happened next.",
+      "core_idea": "A woman who was drugged by her husband and raped by strangers has spoken to BBC Newsnight.",
+      "summary": "Joanne Young gave an exclusive interview to BBC Newsnight. She says she had thought her 20-year marriage was happy. She says what happened to her could happen to anyone.",
       "reading_minutes": 1,
       "blue_words": [
         {
-          "word": "relayed",
-          "definition": "passed on a message or information to someone else"
+          "word": "exclusive",
+          "definition": "Given only to one news outlet."
+        }
+      ],
+      "yellow_parts": [
+        "In an exclusive interview with BBC Newsnight, Joanne Young says she previously thought her 20-year marriage had been \"happy\"."
+      ]
+    },
+    {
+      "id": "bbc:cmwy0zje01glo",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "Burnham will call out Putin if he joins G20 via video",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44e5/live/e4bd47c0-f76a-11f1-a177-cdd300155b36.jpg",
+      "published_at": "2026-12-14T01:18:38Z",
+      "full_text": false,
+      "paragraphs": [
+        "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president."
+      ],
+      "core_idea": "The prime minister says he will confront Putin if the Russian president joins the G20 by video.",
+      "summary": "Prime Minister Burnham says that in any meeting with Putin he will demand an immediate ceasefire in Ukraine. This would happen if Putin joins the G20 meeting by video link.",
+      "reading_minutes": 1,
+      "blue_words": [
+        {
+          "word": "G20",
+          "definition": "A group of 20 of the world’s biggest economies whose leaders meet regularly."
         },
         {
-          "word": "business associates",
-          "definition": "people someone works or does deals with"
+          "word": "ceasefire",
+          "definition": "An agreement to stop fighting."
         }
       ],
       "yellow_parts": [
-        "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government."
+        "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president."
       ]
     },
     {
-      "id": "bbc:cm5y14z7rdp5o",
+      "id": "bbc:cqvg25yvrlyyo",
       "source": "bbc",
       "source_name": "BBC News",
       "section": null,
-      "title": "Burnham says plan will address 'social vandalism' of austerity",
+      "title": "Survivors to address grooming gangs inquiry as public hearings begin",
       "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/67ed/live/fad34050-f693-11f1-a177-cdd300155b36.jpg",
-      "published_at": "2026-12-13T10:53:51Z",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6734/live/e5015b60-f556-11f1-a177-cdd300155b36.jpg",
+      "published_at": "2026-12-14T02:09:48Z",
       "full_text": false,
       "paragraphs": [
-        "Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece."
+        "The national inquiry is beginning a week of hearings - but continues to face scepticism from victims not taking part."
       ],
-      "core_idea": "The prime minister is sharing early details of a 10-year plan before it is released on Thursday.",
-      "summary": "Before publishing a 10-year plan on Thursday, the prime minister wrote an opinion piece about it. The headline says Burnham claims the plan will deal with the 'social vandalism' of austerity, meaning damage done by years of spending cuts.",
+      "core_idea": "The national inquiry into grooming gangs is starting public hearings, with survivors speaking.",
+      "summary": "The national grooming gangs inquiry begins a week of public hearings where survivors will speak. Some victims who are not taking part remain doubtful about the inquiry.",
       "reading_minutes": 1,
       "blue_words": [
         {
-          "word": "opinion piece",
-          "definition": "an article where the writer gives their own views"
-        }
-      ],
-      "yellow_parts": [
-        "Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece."
-      ]
-    },
-    {
-      "id": "bbc:c6n839e57d0no",
-      "source": "bbc",
-      "source_name": "BBC News",
-      "section": null,
-      "title": "Christmas travel and last day for post: Your essential guide to the festive period",
-      "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7bcb/live/ed2e4080-f6de-11f1-8410-0dd10441ac1a.jpg",
-      "published_at": "2026-12-13T00:10:35Z",
-      "full_text": false,
-      "paragraphs": [
-        "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period."
-      ],
-      "core_idea": "A BBC guide explains what is open, closed and changing over Christmas and New Year.",
-      "summary": "The guide covers travel, last posting dates, supermarkets, GPs and dentists over the holidays. It is meant to help people plan around the festive period.",
-      "reading_minutes": 1,
-      "blue_words": [
-        {
-          "word": "GPs",
-          "definition": "general practitioners: family doctors you see first for most health problems"
-        }
-      ],
-      "yellow_parts": [
-        "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period."
-      ]
-    },
-    {
-      "id": "bbc:cky86e85y1p2o",
-      "source": "bbc",
-      "source_name": "BBC News",
-      "section": null,
-      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-      "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png",
-      "published_at": "2026-12-13T11:33:40Z",
-      "full_text": false,
-      "paragraphs": [
-        "Saturday's vote was triggered after no candidate won a majority in November's midterm elections."
-      ],
-      "core_idea": "Republicans won the last two undecided US House seats in Louisiana runoff votes.",
-      "summary": "No candidate got a majority in those two races in November's midterm elections, so Louisiana held runoff votes on Saturday. Republicans won both, settling the final House seats from the midterms.",
-      "reading_minutes": 1,
-      "blue_words": [
-        {
-          "word": "midterm elections",
-          "definition": "US elections held halfway through a president's four-year term"
+          "word": "grooming gangs",
+          "definition": "Groups who build trust with young people in order to sexually abuse them."
         },
         {
-          "word": "majority",
-          "definition": "more than half of all the votes"
+          "word": "inquiry",
+          "definition": "An official investigation."
+        },
+        {
+          "word": "scepticism",
+          "definition": "Doubt about whether something is true or will work."
         }
       ],
       "yellow_parts": [
-        "Saturday's vote was triggered after no candidate won a majority in November's midterm elections."
+        "The national inquiry is beginning a week of hearings - but continues to face scepticism from victims not taking part."
+      ]
+    },
+    {
+      "id": "bbc:c9zr5zyk16r5o",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40d6/live/30546d40-f75b-11f1-b627-5d0a472f14c5.jpg",
+      "published_at": "2026-12-14T03:42:45Z",
+      "full_text": false,
+      "paragraphs": [
+        "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry."
+      ],
+      "core_idea": "BP has agreed a $3.6bn deal to leave the North Sea after 60 years.",
+      "summary": "BP is selling out of the North Sea in a $3.6bn deal, ending 60 years there. The move is likely to spark new debate about Britain’s energy plans and the future of its oil and gas industry.",
+      "reading_minutes": 1,
+      "blue_words": [
+        {
+          "word": "North Sea",
+          "definition": "The sea between Britain and northern Europe, where oil and gas are drilled."
+        },
+        {
+          "word": "energy strategy",
+          "definition": "A country’s plan for where its power and fuel come from."
+        }
+      ],
+      "yellow_parts": [
+        "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry."
       ]
     }
   ]
