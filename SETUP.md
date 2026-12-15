@@ -1,16 +1,18 @@
 # Setting up Morning Ink
 
 About 30 minutes, done once. You don't install anything on your computer:
-it all happens on websites. You don't need a Claude API key.
+it all happens on websites.
 
 ## How it works each morning (UTC times; UK winter time is the same)
 
 1. **04:31** GitHub fetches the day's Guardian and BBC articles and saves
    them in your repository (`raw/<date>.json`). No AI here.
-2. **About 05:40** a scheduled Claude task, running on your Claude
-   subscription, reads those articles and writes the core idea, summary,
-   blue words and yellow parts (`analysis/<date>.json`). The rules it follows
-   are in `NIGHTLY.md`.
+2. **Straight after**, the same GitHub job sends each article to the Claude
+   API (Claude Opus 5.5), which writes the core idea, summary, blue words and
+   yellow parts (`analysis/<date>.json`). This needs an `ANTHROPIC_API_KEY`
+   secret (see "Claude API key" below). Without it, or if it fails, a
+   scheduled Claude task at about 05:40 writes the notes instead, following
+   `NIGHTLY.md`.
 3. **Straight after** GitHub checks Claude's notes and publishes the day's
    file to your web address, where the app will read it. If email is set up,
    it also sends the digest.
@@ -111,13 +113,25 @@ Without the three email secrets, everything works and the email is skipped.
 3. Tell me it's done, and I'll run the Claude step once by hand so you can see
    the whole thing work.
 
+## Claude API key
+
+1. At platform.claude.com, sign in (or sign up), open **Settings → Billing**,
+   and add a small amount of credit.
+2. Open **Settings → Limits** and set a monthly spend limit you're happy
+   with (for example $15).
+3. Open **API Keys**, click **Create Key**, and copy it.
+4. In your GitHub repository, go to **Settings → Secrets and variables →
+   Actions → New repository secret**. Name: `ANTHROPIC_API_KEY`. Paste the
+   key as the value.
+
+It costs roughly 30 cents a day for ten articles. Each run prints the tokens
+used per article in the GitHub Actions log.
+
 ## Things to know
 
-- **It uses your subscription.** The nightly task counts against your Claude
-  plan's usage limits, like a normal conversation. Ten articles is a modest
-  amount, but on a day when you're near your limit it could fail.
-- **It's less reliable than an API key.** If the nightly task fails or doesn't
-  start, there's no new edition that day. The page keeps showing the last
+- **The backup task uses your subscription.** If the scheduled Claude task
+  writes the notes, it counts against your Claude plan's usage limits.
+- **If both note steps fail**, there's no new edition that day. The page keeps showing the last
   good one. You'll get a notification when the task finishes, so you can see
   if something went wrong.
 - **It's for personal use.** It works for you and a few people. It isn't

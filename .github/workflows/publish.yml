@@ -1,7 +1,8 @@
 name: Morning Ink 2 - publish and email
 
 on:
-  # Runs when the nightly Claude task pushes analysis/<date>.json
+  # Runs when the nightly Claude task pushes analysis/<date>.json, and is
+  # started directly by "fetch articles and write notes" after Claude API notes.
   push:
     branches: [main]
     paths: ["analysis/*.json"]
