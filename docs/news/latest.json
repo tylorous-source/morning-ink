@@ -1,500 +1,516 @@
 {
   "schema_version": 1,
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T22:45:29Z",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T06:10:59Z",
   "model": "Claude (Morning Ink nightly task)",
   "articles": [
     {
-      "id": "guardian:world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-      "source": "guardian",
-      "source_name": "The Guardian",
-      "section": "World news",
-      "title": "Violent political gangs in Kenya use TikTok to advertise their services",
-      "byline": "Carlos Mureithi in Nairobi",
-      "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-      "image_url": "https://media.guim.co.uk/941097716aec0d13622772ab9fe5f7488c8d9c6e/417_0_4167_3333/500.jpg",
-      "published_at": "2026-12-14T06:00:27Z",
-      "full_text": true,
-      "paragraphs": [
-        "Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research organisation.",
-        "Organised groups known locally as “goons” have unleashed chaos at political rallies and anti-government protests across the country in recent years. Disruption is expected to increase in the run-up to elections in August.",
-        "Odipo Dev’s report, Goonland Part 2, examines how part of the trade in hired intimidation has moved online and into public view. It is a follow-up to research published earlier this year examining how and why young Kenyans become involved in political violence work.",
-        "The authors searched for TikTok accounts featuring people exhibiting four behaviours: threats and intimidation, political connection, self-identification as goons or a variant of the word, and organised mobilisation.",
-        "They found eight public TikTok accounts that met the criteria and reviewed 693 videos and 62 photo posts. The researchers also interviewed 10 goons to corroborate their findings.",
-        "The accounts, the researchers said, revealed how the groups build a public identity, mobilise supporters and seek political connections and work. “Kenya’s market for violence for hire was once conducted almost entirely in private,” the report says. “Part of it now runs in public – set to music and measured in views.”",
-        "The researchers say the TikTok accounts served to establish group identity, issue warnings, seek work, and signal proximity to political power. The accounts address three audiences: political rivals who receive threats and warnings, politicians who receive requests for cash, and followers who are offered a chance to join the groups or to support a politician.",
-        "Sample videos reviewed included posts about requests for work and resources, declarations of political support, and warnings directed at politicians. In one, viewed by the Guardian, a man, sitting next to others, addresses a rival on camera. Making a cutthroat gesture, he says, in Swahili: “We will slaughter you.” In another, an individual stands in front of a group of men, pointing a spear at the camera and warning a political aspirant for a senatorial seat. “You know Nairobi is a no-go zone. Nairobi has its owners,” he says. “We will deal with you.”",
-        "Kenyan politics has long been marred by violence.",
-        "In 1992, supporters of the ruling Kanu party formed the Youth for Kanu ’92 (YK’92) lobby group to rally support for the authoritarian president Daniel arap Moi in the country’s first multiparty elections since independence. The group, whose organisers included the current president, William Ruto, was accused of fuelling intimidation and instigating violence against the opposition and its supporters.",
-        "Political violence planning was clandestine for decades but has begun to move out into the open in recent years.",
-        "In June 2025, in what observers consider one of the first instances of open planning, a Nairobi-based youth mobiliser threatened people via TikTok with consequences if they demonstrated in honour of those killed during the previous year’s anti-government protests. He later apologised.",
-        "Last month, Kenya’s chief justice, Martha Koome, said police should pursue the financiers of gangs engaging in political violence for prosecution at the international criminal court.",
-        "The previous Odipo Dev study found that pay for goons ranged between KSh500 (£3) and KSh2,000 (£12) depending on the task. It also found youth unemployment and underemployment to be drivers of the goon economy. According to the World Bank, about 800,000 enter the labour market each year for just 100,000 jobs in the formal sector.",
-        "A Nairobi-based goon who spoke with the Guardian on condition of anonymity said he started the work nine years ago after failing to secure employment after college.",
-        "As part of a group of 46, he said, he has been hired over the years by politicians, mostly from the government side, to disrupt opponents’ gatherings. His team is now using TikTok to get more attention, he said.",
-        "“There’s influence on TikTok because many people are there. When we cause chaos, a governor or MP will pay attention,” said the 30-year-old. He added: “TikTok is also where we proclaim our kingdom.”",
-        "Okolla Darius, a political economy researcher at Odipo Dev, who worked on both of its studies, said the presence of “goonism” in the digital landscape muddied the electoral information environment, built polarisation and extremism, and created apathy among the public.",
-        "“You get into electoral season, the space gets very noisy, crowded, and waspy. And the average person who’s not built into that high-octane politics begins to check out from political and civic processes,” he said.",
-        "With more than 10 million users in Kenya, TikTok is among the country’s most popular social media platforms, especially among young people. The platform has faced scrutiny elsewhere over reports of being exploited for illegal activities, including human smuggling and child sexual exploitation.",
-        "According to TikTok’s community guidelines, the platform does not allow “threats, encouragement or glorification of violence”, or “people or groups that promote violence or hate”.",
-        "The Guardian has contacted TikTok for comment.",
-        "Odipo Dev said it shared its findings with the platform and it took down some of the posts and accounts."
-      ],
-      "core_idea": "Gangs that Kenyan politicians hire to scare rivals are now openly advertising their services on TikTok.",
-      "summary": "A Nairobi research group studied eight public TikTok accounts and found hired gangs, called “goons”, using them to threaten rivals, ask politicians for work and recruit followers. This kind of violence for hire used to be arranged in secret. Researchers say it pushes ordinary people away from politics, and they expect more disruption before Kenya’s elections in August. TikTok removed some posts and accounts after seeing the findings.",
-      "reading_minutes": 4,
-      "blue_words": [
-        {
-          "word": "goons",
-          "definition": "Hired thugs paid to scare or attack people."
-        },
-        {
-          "word": "intimidation",
-          "definition": "Frightening people so they do what you want or stay away."
-        },
-        {
-          "word": "clandestine",
-          "definition": "Kept secret and hidden."
-        },
-        {
-          "word": "corroborate",
-          "definition": "Check and confirm that something is true."
-        },
-        {
-          "word": "polarisation",
-          "definition": "People splitting into strongly opposed groups."
-        },
-        {
-          "word": "apathy",
-          "definition": "Not caring or no longer paying attention."
-        },
-        {
-          "word": "financiers",
-          "definition": "The people who pay for something."
-        }
-      ],
-      "yellow_parts": [
-        "Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research organisation.",
-        "“Kenya’s market for violence for hire was once conducted almost entirely in private,” the report says.",
-        "It also found youth unemployment and underemployment to be drivers of the goon economy.",
-        "Odipo Dev said it shared its findings with the platform and it took down some of the posts and accounts."
-      ]
-    },
-    {
-      "id": "guardian:world/2026/dec/14/rome-film-cinema-kids-battle-save-historic-venue",
-      "source": "guardian",
-      "source_name": "The Guardian",
-      "section": "World news",
-      "title": "Rome’s ‘cinema kids’ battle to save historic venue from developers ",
-      "byline": "Angela Giuffrida in Rome",
-      "url": "https://www.theguardian.com/world/2026/dec/14/rome-film-cinema-kids-battle-save-historic-venue",
-      "image_url": "https://media.guim.co.uk/ca749b3172731e1d61ebbd7e3b1e8fa31136df43/504_0_5040_4032/500.jpg",
-      "published_at": "2026-12-14T06:00:26Z",
-      "full_text": true,
-      "paragraphs": [
-        "When Valerio Carocci and his fellow former squatters re-entered an abandoned, 1950s cinema in Trastevere, they found it exactly as they had left it when they were evicted, even finding underwear, socks and postcards from supporters.",
-        "The activists had occupied Cinema America between 2012 and 2014 – fighting against plans for it to be bulldozed and transformed into luxury flats. And, as young people from the poorer outskirts of Rome, they were seeking access to the historic centre and its cultural life.",
-        "The occupation ended with a police raid but now, after years of legal wrangling, the group has made a significant breakthrough with the building’s private owner to potentially buy the cinema. The move would allow them to legitimately open its doors and they have launched a fundraising campaign, backed by the Italian architect Renzo Piano, to bring the venue back to life.",
-        "“We weren’t squatters in the conventional sense – we occupied it to protect and preside over it,” said Carocci, 35. “So to enter the building again was hugely emotional. But the most extraordinary thing after all this time is that we have stayed united – united in our dream of reviving Cinema America.”",
-        "Known in Rome as i ragazzi del Cinema America, or the Cinema America kids, the group needs to raise €4.3m (£3.6m) to buy the cinema from its owner, Progetto Uno. A further €6m will be neeeded for the restoration. The agreement was made possible with mediation from the American Academy in Rome.",
-        "Carocci, who heads Piccolo America, a nonprofit initiative, said the plan was to restore one of Rome’s most symbolic cinemas, along with its original mosaics, and rekindle a sense of “real space and culture” in a neighbourhood overrun by tourists.",
-        "“Every city faces the same crises – gentrification, abandoned cultural spaces, neglected suburbs and young people locked out of city centres,” he said. “We’ve seen this fuelling social anger in cities from Paris to Milan. That anger can only be defused by redesigning cities around their abandoned spaces.”",
-        "However, the pursuit is a race against time: Piccolo America has just eight months to raise the funds or the deal collapses.",
-        "But Carocci is confident they will be successful. Soon after their eviction, the activists set up a free open-air cinema in nearby Piazza di San Cosimato that over the past 12 summers has drawn scores of international stars. They include the directors ​Wes Anderson, Ken Loach ​and Oliver Stone and the actors Robert De Niro, Isabella Rossellini, Léa Seydoux, Josh O’Connor and Edward Norton.",
-        "Piccolo America is also behind the restoration and management of the Troisi, a cinema in Trastevere that has become one of Italy’s most successful since opening in 2021.",
-        "Piano, who designed the Shard in London, gave his support to the Cinema America project in an open letter. “The ‌reopening of Cinema America means demonstrating that it is possible to build a more open and supportive city,” Piano wrote. “And if this can ​be done in Rome, it can be done anywhere.”",
-        "The activists have defended dozens of historic cinemas in the city that were threatened with demolition and their efforts have even acknowledged by Pope Leo.",
-        "“Reopening Cinema America means proving that other abandoned cultural spaces in Rome and across the world can reopen too,” said Carocci. “It’s a gamble, but we must win in order to prove that a more humane city is possible.”"
-      ],
-      "core_idea": "Young activists who once occupied an old Rome cinema now have a deal to buy it, if they can raise the money in eight months.",
-      "summary": "A group known as the Cinema America kids occupied a 1950s cinema in Rome’s Trastevere area from 2012 to 2014 to stop it being turned into luxury flats. After years of legal fights, they have agreed a possible purchase with the owner and started a fundraising campaign backed by architect Renzo Piano. They need €4.3m to buy it and another €6m to restore it. If they don’t raise the money within eight months, the deal falls apart.",
-      "reading_minutes": 2,
-      "blue_words": [
-        {
-          "word": "squatters",
-          "definition": "People who live in or take over a building without permission."
-        },
-        {
-          "word": "evicted",
-          "definition": "Forced to leave a place."
-        },
-        {
-          "word": "gentrification",
-          "definition": "When a poorer area gets richer residents and businesses, pushing out the people who lived there."
-        },
-        {
-          "word": "mediation",
-          "definition": "Help from an outside party to reach an agreement."
-        },
-        {
-          "word": "nonprofit",
-          "definition": "An organisation that does not try to make money for owners."
-        },
-        {
-          "word": "rekindle",
-          "definition": "Bring back to life."
-        }
-      ],
-      "yellow_parts": [
-        "The occupation ended with a police raid but now, after years of legal wrangling, the group has made a significant breakthrough with the building’s private owner to potentially buy the cinema.",
-        "Known in Rome as i ragazzi del Cinema America, or the Cinema America kids, the group needs to raise €4.3m (£3.6m) to buy the cinema from its owner, Progetto Uno.",
-        "However, the pursuit is a race against time: Piccolo America has just eight months to raise the funds or the deal collapses."
-      ]
-    },
-    {
-      "id": "guardian:science/2026/dec/14/starwatch-early-risers-treat-venus-brightens-pre-dawn",
-      "source": "guardian",
-      "source_name": "The Guardian",
-      "section": "Science",
-      "title": "Starwatch: Early risers are in for a treat as Venus brightens the pre-dawn",
-      "byline": "Stuart Clark",
-      "url": "https://www.theguardian.com/science/2026/dec/14/starwatch-early-risers-treat-venus-brightens-pre-dawn",
-      "image_url": "https://media.guim.co.uk/8fabe74e4c9668da03e107adb346cacd087f36ba/623_0_1098_878/500.jpg",
-      "published_at": "2026-12-14T06:00:25Z",
-      "full_text": true,
-      "paragraphs": [
-        "Up before sunrise this week? Then you are in for a treat. The brilliant light of Venus will be visible even from the middle of a town. The chart shows the view looking south-east from London at 6am GMT on 15 December, but the view will be largely unchanged all week.",
-        "About an hour before sunrise, Venus will be well clear of the horizon. This week offers a shining example of why the planet is often called the morning star, and then the evening star when the planet is on the other side of its orbit and so appears after sunset.",
-        "Part of the reason Venus shines so brightly is that it is covered in a perpetual blanket of thick clouds and these reflect a great deal of sunlight. Its distance from Earth and how much of its sunlit side we can see also play a part. A pair of binoculars will reveal that Venus displays phases like the moon. It is now in a crescent phase.",
-        "Venus is also visible before sunrise from the southern hemisphere but how soon it rises before dawn varies with latitude. Wherever you are, start with an open, eastwards view and look for the brilliant point of light coming from Venus."
-      ],
-      "core_idea": "Venus is shining brightly in the south-east sky before sunrise all this week.",
-      "summary": "About an hour before sunrise this week, Venus is easy to see, even from a town. It shines so brightly because thick clouds cover it and reflect lots of sunlight. With binoculars you can see it has a crescent shape, like a thin moon. It can also be seen from the southern hemisphere, though timing depends on where you are.",
-      "reading_minutes": 1,
-      "blue_words": [
-        {
-          "word": "morning star",
-          "definition": "A name for Venus when it shines in the sky before sunrise."
-        },
-        {
-          "word": "perpetual",
-          "definition": "Lasting forever, never stopping."
-        },
-        {
-          "word": "phases",
-          "definition": "The changing shapes of the lit part of a planet or moon that we can see."
-        },
-        {
-          "word": "crescent phase",
-          "definition": "When only a thin curved sliver of the lit side is visible."
-        },
-        {
-          "word": "latitude",
-          "definition": "How far north or south of the equator you are."
-        }
-      ],
-      "yellow_parts": [
-        "The brilliant light of Venus will be visible even from the middle of a town.",
-        "Part of the reason Venus shines so brightly is that it is covered in a perpetual blanket of thick clouds and these reflect a great deal of sunlight.",
-        "A pair of binoculars will reveal that Venus displays phases like the moon."
-      ]
-    },
-    {
-      "id": "guardian:environment/2026/dec/14/country-diary-a-fleeting-glimpse-of-an-otter-just-metres-from-our-window",
+      "id": "guardian:environment/2026/dec/15/calls-for-burnham-covid-style-briefing-climate-crisis",
       "source": "guardian",
       "source_name": "The Guardian",
       "section": "Environment",
-      "title": "Country diary: A fleeting glimpse of an otter, just metres from our window | Susie White",
-      "byline": "Susie White",
-      "url": "https://www.theguardian.com/environment/2026/dec/14/country-diary-a-fleeting-glimpse-of-an-otter-just-metres-from-our-window",
-      "image_url": "https://media.guim.co.uk/5237a199364eeb60c190fe0ac4be02213f2c47ab/251_0_2508_2006/500.jpg",
-      "published_at": "2026-12-14T05:30:24Z",
+      "title": "Burnham urged to hold Covid-style briefing on scale of climate crisis",
+      "byline": "Pippa Neill Environment reporter",
+      "url": "https://www.theguardian.com/environment/2026/dec/15/calls-for-burnham-covid-style-briefing-climate-crisis",
+      "image_url": "https://media.guim.co.uk/76f9cf951e3029405318d7a197578ebef3ef54bb/477_0_3341_2673/500.jpg",
+      "published_at": "2026-12-15T06:00:14Z",
       "full_text": true,
       "paragraphs": [
-        "/Living by a tributary, I’m aware of every change in level, aware too of the effect this has on wildlife. The sound of flow is always somewhere in my consciousness, a background alertness to small differences in pattern: a ruffling of smooth water, an interruption, a plop or a splashing of wings.",
-        "The burn runs eight metres from our kitchen window. Spanned by a little bridge, it’s a place for wrens to hide their nests in leafy banks, for the dipper to dart just above the water’s surface. When in spate, it has an elemental drama as boulders thud and grind along the streambed. As autumn turns to winter, it’s the season for rain, when it’s possible for sea trout to migrate up the swell as they leap the rapids.",
-        "This year, the stream is summer-low and plants are growing where usually they would have been swept away: bittercress, hoary willowherb, wood avens and mint that has reached the centre of the burn. Leaves and moss collect on normally submerged cobbles.",
-        "Then, last week, a visitor. Below the bridge there is a small waterfall, created by a massive oak bar where the water drops into a pool. To one side is a large rounded stone, green with algae and often scattered with rough, dark lumps – a favourite place for otters to leave their spraint. Fragments of bone become visible as the twists of spraint age and turn pale.",
-        "These territorial marks show that otters frequent the valley. I hear the occasional high whistle, but have not caught anything on the trail camera. It’s my husband who, back from a walk, pauses by the bridge to watch fish; rain in the night has caused a temporary rise in level. What seems like a brown air-filled plastic bag bobs in the eddy. But, with a tail flick, a head pops up: an otter. For a still moment they study each other, a look of directness and clarity. Then it heads off to the main river.",
-        "Next day the level has dropped and the spraint washed away. The otter needs to revisit the landmark stone to mark its territory afresh. Maybe next time I will be lucky and see it.",
+        "The government must “level with people” about the scale of the threat posed by climate and nature breakdown, MPs have said.",
+        "Seventy-five cross-party MPs have written to the prime minister calling on him to hold a Covid-style briefing on the threat posed by the climate and nature crisis.",
+        "This year is on track to be the hottest on record, with temperatures expected to finish at about 1.5C above preindustrial levels, while the Met Office has forecast 2027 to be even hotter.",
+        "This summer’s record-breaking climate crisis-induced heatwaves resulted in more than 5,200 heat-related deaths in England alone.",
+        "With large parts of England still in drought and the UK recording its worst harvest since records began, MPs want the government to be honest about the scale of the threat.",
+        "The letter cites the government’s own natural security assessment, prepared with the Joint Intelligence Committee, which concluded that every critical ecosystem, including the Amazon, was on a pathway to collapse, with direct consequences for the UK.",
+        "“We believe the best way to create space for the action urgently needed is a government briefing like those held during Covid-19, introduced by you [the prime minister] and delivered by independent experts – and broadcast across all major TV and radio networks,” the letter says.",
+        "The letter is coordinated by the team behind the People’s Emergency Briefing, a 50-minute film outlining the urgent threats that climate and nature breakdown poses to food security, the economy and public health. The film has so far been screened almost 7,000 times.",
+        "The film was created and crowdfunded by the team behind a “first-of-its-kind national emergency briefing” in November 2025. Nine experts gave stark assessments in Central Hall in Westminster of the scale of the changes needed in the UK to adapt to the rapidly changing climate and ecological landscape.",
+        "In Tuesday’s letter the Labour MP Richard Burgon said: “If we’re being honest, climate change is not just another problem, it’s the stage on which the future of humanity will be played out.",
+        "“I think the government really needs to level with people about the dangers of climate change and how we can act to protect people and limit the impact.”",
+        "Polling commissioned by the producers of the People’s Emergency Briefing found that nine out of 10 people felt motivated to act after watching it.",
+        "Burgon added: “Governments around the world, including our government, should not only be open and transparent, they should trust the public to have the information, and then trust that people will then make the decisions needed and support the action needed for the majority of humanity, including in this country.”",
+        "The Liberal Democrat MP Roz Savage, who hosted a debate last month about calls for the government to hold a televised climate and nature briefing, said she “passionately believes people need to be made aware of what’s going on so we can all do something to prepare for an uncertain future”.",
+        "During the debate, the climate minister Katie White said she agreed with the National Emergency Briefing team that we must be “honest with people about the risks posed by the climate and nature crisis”.",
+        "“People deserve to understand what is happening to our climate and nature and to feel part of the solution,” she said.",
+        "The government has been contacted for comment."
+      ],
+      "core_idea": "Seventy-five MPs want the prime minister to give a TV briefing, like those during Covid, about how serious the climate and nature crisis is.",
+      "summary": "Seventy-five MPs from different parties wrote to the prime minister asking for a Covid-style briefing on climate and nature, delivered by independent experts and shown on all major TV and radio channels. They point to a record-hot year, more than 5,200 heat deaths in England this summer, drought and the worst UK harvest on record. The letter also cites the government's own security assessment, which found every critical ecosystem is on a path to collapse. The government has been asked to comment.",
+      "reading_minutes": 2,
+      "blue_words": [
+        {
+          "word": "preindustrial",
+          "definition": "the time before factories and coal power, used as the baseline for measuring warming"
+        },
+        {
+          "word": "drought",
+          "definition": "a long period with too little rain"
+        },
+        {
+          "word": "Joint Intelligence Committee",
+          "definition": "the UK group that brings together spy and security agencies to assess threats"
+        },
+        {
+          "word": "ecosystem",
+          "definition": "a community of living things and the place they live in, working together"
+        },
+        {
+          "word": "crowdfunded",
+          "definition": "paid for by many people each giving small amounts of money"
+        },
+        {
+          "word": "cross-party",
+          "definition": "involving members of different political parties"
+        }
+      ],
+      "yellow_parts": [
+        "Seventy-five cross-party MPs have written to the prime minister calling on him to hold a Covid-style briefing on the threat posed by the climate and nature crisis.",
+        "This summer’s record-breaking climate crisis-induced heatwaves resulted in more than 5,200 heat-related deaths in England alone.",
+        "The letter cites the government’s own natural security assessment, prepared with the Joint Intelligence Committee, which concluded that every critical ecosystem, including the Amazon, was on a pathway to collapse, with direct consequences for the UK."
+      ]
+    },
+    {
+      "id": "guardian:world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "World news",
+      "title": "Saxony-Anhalt’s far-right government moves to exit German public broadcaster",
+      "byline": "Kate Connolly in Berlin",
+      "url": "https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster",
+      "image_url": "https://media.guim.co.uk/63be805408191f47018e4042fdab9297efb6260e/500_192_4340_3472/500.jpg",
+      "published_at": "2026-12-15T06:00:14Z",
+      "full_text": true,
+      "paragraphs": [
+        "The new far-right leaders of Saxony-Anhalt hope to start the process of withdrawing the east German state from the regional public broadcaster this week in a move the nationalist Alternative für Deutschland (AfD) wants to be repeated across the country.",
+        "The parliament of Saxony-Anhalt is scheduled to debate and vote on a motion filed last week by the AfD, which has taken power in the small eastern state under the former fragrance salesman Ulrich Siegmund, marking the first time a far-right party has headed a regional government in the country since 1945.",
+        "The motion recommends the establishment of ‌a commission to examine the legal and practical logistics around abolishing the agreement between Germany’s 16 federal states that regulates public service broadcasting.",
+        "The AfD in Saxony-Anhalt has promised to overhaul the areas of legislation in its power, including policing, domestic intelligence, the school system and the media. It has long described the public broadcaster as biased and during the campaign Siegmund vowed to “finally pull the plug on this woke, anti-German and manipulative influence”.",
+        "The motion is the first step towards the AfD’s election promise to get rid of the broadcast licenceö fee which funds Germany’s broadcasters. The monthly fee across Germany is €18.36 (£15.30) for every household, regardless of how many devices there are, and even if there is no TV or radio in the property. The AfD has long criticised the fee as a “forced tax”, winning popular support for its calls for it to be cut.",
+        "Siegmund has repeatedly accused the regional broadcaster, Mitteldeutscher Rundfunk (Central German Broadcasting or MDR), which serves Saxony-Anhalt and the neighbouring states of Saxony and Thuringia, of being partisan, economically reckless and oversized.",
+        "Related: Saying the quiet bit out loud: AfD’s blood-and-soil outbursts have not inhibited its rise to power",
+        "The party has said it would like to “cut it down to size”, in effect halving it, according to the AfD’s own wishes, or to replace it with what it has referred to as its own “Grundfunk” – a “basic broadcast service” and a play on the word Rundfunk or broadcaster.",
+        "Siegmund is expected to make a speech on public broadcasting this week before the vote in parliament.",
+        "The broadcaster has said it is prepared to take legal steps against the move. It faces a loss of €150m (£125m) a year if the withdrawal takes place.",
+        "In August, shortly before the state election in which the AfD clinched 44% of the vote, MDR launched a “blackout” campaign across its television, radio and online outlets to demonstrate what its audiences could experience if the AfD followed through on its threat.",
+        "The popular regional news magazine Sachsen Anhalt heute (Saxony-Anhalt today) was replaced by a black screen with white text reading: “As you can see, you see nothing.”",
+        "If the state parliament passes the motion, the termination could be expected to take effect on 31 December 2029.",
+        "As a minority government with 39 out of 83 seats, the AfD will need votes from another party or parties to pass the motion.",
+        "The tiny far-left BSW, the only party in the parliament which has not ruled out cooperating with the AfD, has indicated it will back the motion.",
+        "The BSW’s Thomas Schulze said on Monday ⁠the party supported public broadcasting “without reservation” but said the current form did not work. “An increasing number of people feel patronised or lectured to by public service broadcasters, rather than simply informed,” he told journalists in the state capital, Magdeburg.",
+        "“We view the termination of the interstate media treaties as a necessary step – a means to finally address long-overdue reforms ‌in a serious manner,” he added.",
+        "In large-scale demonstrations across Germany at the weekend in which participants expressed their dismay at the AfD’s gains in Saxony-Anhalt, much was made of the threat the party poses to the protection of media freedom.",
+        "Media representatives, trade unions and journalist bodies have signed petitions and threatened legal challenges. Mika Beuster, the head of the German Journalists’ Association (DJV), accused the AfD of “bringing an axe down on broadcasting” and deliberately seeking to undermine a pillar of democracy.",
+        "Tobias Rausch, the president of the Saxony-Anhalt parliament and the AfD’s media policy spokesperson, has said the proposed withdrawal from MDR would not happen quickly but would “send a signal”, predicting that a “basic broadcasting service” could be set up within two years. He said the lessons learned would be used to reshape other broadcasting structures across Germany if the AfD, which is now the strongest party in Germany, won the power to do so.",
+        "In response to the AfD’s move, more than 100 media organisations have signed the Leipzig Appeal for the Freedom and Independence of the Media, a declaration calling for free and independent media to be upheld. Its authors draw parallels between the present threat to media freedom and “the darkest chapters of German history” in the Nazi era, as well as the history of the communist GDR, when “political interference, conformity and propaganda” were used to “threaten and destroy freedom and human dignity”."
+      ],
+      "core_idea": "The far-right AfD, now running the German state of Saxony-Anhalt, wants to start pulling the state out of its public broadcaster.",
+      "summary": "The AfD took power in Saxony-Anhalt, the first time a far-right party has led a German regional government since 1945. Its parliament will vote this week on setting up a commission to look at leaving the agreement that governs public broadcasting, a first step toward ending the licence fee. The broadcaster MDR could lose €150m a year and says it may go to court, and more than 100 media groups have signed a declaration defending media freedom. If the motion passes, the exit could take effect on 31 December 2029.",
+      "reading_minutes": 4,
+      "blue_words": [
+        {
+          "word": "public broadcaster",
+          "definition": "a TV and radio service paid for by the public, meant to serve everyone rather than make a profit"
+        },
+        {
+          "word": "motion",
+          "definition": "a formal proposal that a parliament debates and votes on"
+        },
+        {
+          "word": "minority government",
+          "definition": "a government whose party holds fewer than half the seats in parliament"
+        },
+        {
+          "word": "Rundfunk",
+          "definition": "German word for broadcasting or broadcaster"
+        },
+        {
+          "word": "partisan",
+          "definition": "strongly favouring one political side"
+        },
+        {
+          "word": "GDR",
+          "definition": "the former communist East Germany"
+        }
+      ],
+      "yellow_parts": [
+        "The parliament of Saxony-Anhalt is scheduled to debate and vote on a motion filed last week by the AfD, which has taken power in the small eastern state under the former fragrance salesman Ulrich Siegmund, marking the first time a far-right party has headed a regional government in the country since 1945.",
+        "The broadcaster has said it is prepared to take legal steps against the move. It faces a loss of €150m (£125m) a year if the withdrawal takes place.",
+        "If the state parliament passes the motion, the termination could be expected to take effect on 31 December 2029.",
+        "In response to the AfD’s move, more than 100 media organisations have signed the Leipzig Appeal for the Freedom and Independence of the Media, a declaration calling for free and independent media to be upheld."
+      ]
+    },
+    {
+      "id": "guardian:world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "World news",
+      "title": "Iran arrests militant hijab advocate in crackdown on perceived extremists",
+      "byline": "Patrick Wintour Diplomatic editor",
+      "url": "https://www.theguardian.com/world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists",
+      "image_url": "https://media.guim.co.uk/9cbe88b0f8a92dc7527f0d5dea3a47e73173f873/93_0_440_352/master/440.jpg",
+      "published_at": "2026-12-15T06:00:12Z",
+      "full_text": true,
+      "paragraphs": [
+        "A militant advocate of Iran’s compulsory hijab laws has been arrested for disturbing the peace in a sign that the country’s authorities are losing patience with perceived extremists at a time when they are seeking wartime consensus.",
+        "Mehri Talebi Darestani, a former official at the Tehran Headquarters for the Promotion of Virtue and Prevention of Vice, was arrested on Sunday for “propaganda activity” after she defied judicial instructions not to use social media to attack the government.",
+        "Her arrest came 10 days after she and a group of veiled women in Mashad were charged with causing a disturbance after they staged a protest over women wearing loosely fitted scarves when they attended a football match at the Iman Reza stadium in Tehran.",
+        "Darestani, who announced plans in 2024 to open a “clinic” to treat women who defied Iran’s hijab laws, had started to blend her support for the strict wearing of the scarf with broader attacks on the government.",
+        "After her summons, she went on social media with hashtags such as “dictatorship of the joint government of [president] Pezeshkian and Ghalibaf [the speaker of the parliament]” and calling for the former’s resignation.",
+        "Related: Iranian singer and four others receive lashes after performance without hijab",
+        "She has become a regular participant in gatherings of hijabi women outside parliament, a noisy opponent of negotiations with the west and a prominent speaker at recent demonstrations demanding the release of the hardline MP Hamid Rasaei.",
+        "Wearing the hijab is a contested issue in Iran, and enforcement is sporadic and unpredictable.",
+        "Darestani had said the proposed “hijab clinics” would provide psychological, counselling and support services to women who “desire” to observe the hijab and “may have encountered challenges in this regard due to social pressures or environmental influences”. The government distanced itself from her announcement.",
+        "The arrest comes as the authorities have allowed women to acquire motorcycle driving licences for the first time, regardless of the power of their vehicle’s engine, a move which has prompted outrage among hardliners.",
+        "The conservative MP Mehdi Kouchakzadeh claimed the move would lead to the drinking of alcohol and prostitution.",
+        "The Tehran-based human rights activist Golshan Fathi has filed a criminal complaint against Kouchakzadeh for his “insulting and defaming” remarks against women.",
+        "An online campaign has also been launched to collect signatures protesting against his remarks and demanding an apology."
+      ],
+      "core_idea": "Iran has arrested a hardline campaigner for strict hijab rules, a sign the authorities are losing patience with extremists who attack the government.",
+      "summary": "Mehri Talebi Darestani, a former official who pushed hard for compulsory hijab, was arrested for \"propaganda activity\" after ignoring orders not to attack the government on social media. Ten days earlier she had been charged over a protest about women's loose scarves at a football match. The arrest comes as Iran lets women get motorcycle licences for the first time, which has angered hardliners.",
+      "reading_minutes": 2,
+      "blue_words": [
+        {
+          "word": "hijab",
+          "definition": "a headscarf worn by some Muslim women; in Iran wearing it is required by law"
+        },
+        {
+          "word": "militant",
+          "definition": "aggressive and extreme in supporting a cause"
+        },
+        {
+          "word": "consensus",
+          "definition": "broad agreement among people"
+        },
+        {
+          "word": "sporadic",
+          "definition": "happening only now and then, not regularly"
+        },
+        {
+          "word": "hardliners",
+          "definition": "people who hold strict, uncompromising views"
+        },
+        {
+          "word": "summons",
+          "definition": "an official order to appear before a court or authority"
+        }
+      ],
+      "yellow_parts": [
+        "A militant advocate of Iran’s compulsory hijab laws has been arrested for disturbing the peace in a sign that the country’s authorities are losing patience with perceived extremists at a time when they are seeking wartime consensus.",
+        "Wearing the hijab is a contested issue in Iran, and enforcement is sporadic and unpredictable.",
+        "The arrest comes as the authorities have allowed women to acquire motorcycle driving licences for the first time, regardless of the power of their vehicle’s engine, a move which has prompted outrage among hardliners."
+      ]
+    },
+    {
+      "id": "guardian:environment/2026/dec/15/country-diary-oh-to-have-the-return-of-deep-snow-not-just-slush",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "Environment",
+      "title": "Country diary: Oh, to have the return of deep snow – not just slush | Mark Cocker",
+      "byline": "Mark Cocker",
+      "url": "https://www.theguardian.com/environment/2026/dec/15/country-diary-oh-to-have-the-return-of-deep-snow-not-just-slush",
+      "image_url": "https://media.guim.co.uk/d690cd410c452503886d1aa6313bf099c5e8f1ff/424_0_4080_3264/500.jpg",
+      "published_at": "2026-12-15T05:30:12Z",
+      "full_text": true,
+      "paragraphs": [
+        "So far this winter we’ve had 2cm of slush on one night. The last serious snowfall (about 15cm) in Buxton was in January 2025. To recall an occasion when snow was the height of your car roof, we’d have to go back to 2013. I know this stuff off pat; in fact, all Buxtonians treasure these snow stories as part of our common heritage.",
+        "What most Buxtonians probably don’t know, however, nor anyone else under 90 years of age, is how the town had an official history as a planned winter resort. Publicity pumped out on railway posters and press advertisements sold Buxton as – wait for it – “The Davos of England”.",
+        "Any such comparison now looks ridiculous in the light of the Swiss town’s elevated place as capitalism-central. Yet you will find meticulous chapter and verse on this strange, unimaginable history in Mike Willis’s excellent book Echoes of an Icy Past: The Lost Winter Resort of Buxton.",
+        "He recounts how the average per annum was 30 days of deep snow. Local parks or the town centre had curling rinks, ice-skating ponds, ice-hockey pitches, toboggan runs and ski slopes. One of the favourite means of getting around town, even for local delivery services, was horse-drawn sleigh. What’s so compelling about the book’s many old images is the sheer numbers of people engaged in these winter activities. We really loved and made the most of our microclimate.",
+        "An issue that the book brings into focus is the way in which our collective imaginations were once shaped on a much more local basis. This is stark in the 1636 poem by the philosopher Thomas Hobbes, who referred to the Derbyshire hills as “th’ English Alps”. People coming from southern England couldn’t get over how barren it was in the High Peak, how dangerous. Daniel Defoe referred to Kinder Scout, a few miles north of here, as a “waste and howling wilderness”, the language that we’d reserve today for Svalbard or Greenland.",
+        "Willis’s research on this lost past is important, but its real significance possibly lies in the future, when people cannot even imagine what snow is, how it smells, feels or sounds, and engage with it only as an extinct experience.",
         "• Under the Changing Skies: The Best of the Guardian’s Country Diary, 2018-2024, is available now at guardianbookshop.com"
       ],
-      "core_idea": "A writer’s husband briefly saw a wild otter in the stream right next to their house.",
-      "summary": "The writer lives eight metres from a small stream and pays close attention to its water level and wildlife. Otter droppings on a stone showed otters were around, but the writer had never seen one. After rain raised the water, her husband spotted an otter, which looked at him and then swam off to the main river. The writer hopes to see it next time.",
+      "core_idea": "Buxton, once sold as an English winter resort full of snow, now barely gets slush, and a new book records that lost snowy past.",
+      "summary": "The writer notes that Buxton has had only 2cm of slush this winter, and its last big snowfall was in January 2025. A book by Mike Willis shows the town was once marketed as \"The Davos of England\", with about 30 days of deep snow a year and rinks, toboggan runs and ski slopes. The writer suggests the book may matter most in a future where people can no longer imagine snow.",
       "reading_minutes": 2,
       "blue_words": [
         {
-          "word": "tributary",
-          "definition": "A smaller stream that flows into a bigger river."
+          "word": "Davos",
+          "definition": "a famous Swiss mountain town known for skiing and big business meetings"
         },
         {
-          "word": "burn",
-          "definition": "A northern English and Scottish word for a small stream."
+          "word": "microclimate",
+          "definition": "the local weather of a small area that differs from the wider region"
         },
         {
-          "word": "in spate",
-          "definition": "Flooded and flowing fast after heavy rain."
+          "word": "curling",
+          "definition": "a sport where players slide heavy stones across ice toward a target"
         },
         {
-          "word": "spraint",
-          "definition": "Otter droppings, used to mark territory."
+          "word": "per annum",
+          "definition": "each year"
         },
         {
-          "word": "eddy",
-          "definition": "A spot where water swirls around in a circle."
-        },
-        {
-          "word": "trail camera",
-          "definition": "A hidden camera that takes pictures when animals move past."
+          "word": "off pat",
+          "definition": "known by heart, ready to repeat"
         }
       ],
       "yellow_parts": [
-        "To one side is a large rounded stone, green with algae and often scattered with rough, dark lumps – a favourite place for otters to leave their spraint.",
-        "But, with a tail flick, a head pops up: an otter.",
-        "For a still moment they study each other, a look of directness and clarity."
+        "So far this winter we’ve had 2cm of slush on one night.",
+        "He recounts how the average per annum was 30 days of deep snow.",
+        "Willis’s research on this lost past is important, but its real significance possibly lies in the future, when people cannot even imagine what snow is, how it smells, feels or sounds, and engage with it only as an extinct experience."
       ]
     },
     {
-      "id": "guardian:world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+      "id": "guardian:world/2026/dec/15/nigeria-conflict-related-deaths",
       "source": "guardian",
       "source_name": "The Guardian",
       "section": "World news",
-      "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
-      "byline": "Jennifer Rankin in Brussels",
-      "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
-      "image_url": "https://media.guim.co.uk/ea09fbc3232c4f9f683c6feaa7a09c22e6a38608/567_0_5670_4536/500.jpg",
-      "published_at": "2026-12-14T05:00:27Z",
+      "title": "Nigeria’s annual death toll from conflict has hit 15,400. How can it turn the tide?",
+      "byline": "Eromo Egbejule in Abidjan",
+      "url": "https://www.theguardian.com/world/2026/dec/15/nigeria-conflict-related-deaths",
+      "image_url": "https://media.guim.co.uk/6d6f4822ec5af20d0c4b67c5feced10c6b9f8ed1/644_0_6440_5152/500.jpg",
+      "published_at": "2026-12-15T05:00:12Z",
       "full_text": true,
       "paragraphs": [
-        "The EU has been urged to press for human rights reforms in the Gulf as European ministers meet counterparts from that region to discuss security.",
-        "The EU’s foreign policy chief, Kaja Kallas, and Bahrain’s foreign minister, Abdullatif bin Rashid Al Zayani, will chair an EU and Gulf Cooperation Council meeting in Brussels on Monday. Both sides are seeking to deepen ties at a time of acute volatility in the Middle East.",
-        "Since Russia’s full-scale invasion of Ukraine, the EU has been trying to improve relations with many parts of the world including Gulf monarchies rich in oil and gas. The EU said in 2022 it wanted “a strategic partnership” with the six countries of the Gulf Cooperation Council (GCC): Bahrain, Saudi Arabia, Kuwait, Qatar, Oman and the United Arab Emirates.",
-        "Before the meeting, Human Rights Watch (HRW) urged Kallas and the EU’s 27 foreign ministers to “raise serious concerns and formulate concrete requests to address human rights and labour rights shortcomings in GCC countries”.",
-        "The campaign group pointed to the role the UAE has allegedly played in arming Sudanese paramilitaries accused of carrying out war crimes and genocide in the Darfur region. The UAE has rejected the charges, which have drawn attention because its former foreign minister Lana Nusseibeh is hoping to become UN secretary general.",
-        "HRW claims the EU is failing to use its leverage to push for progress on human rights in exchange for trade and security agreements. “Human rights should be the core of EU relations with GCC countries, but they have become less than an afterthought in pursuit of bilateral deals,” said Claudio Francavilla, the EU associate advocacy director at the campaign group.",
-        "It wants the EU to raise freedom of expression across the region, including over the plight of political prisoners. It estimates that at least 83 people in the UAE are in prison for peacefully expressing their opinion including Ahmed Mansoor, who was described as the last Emirati human rights activist working in the country until his arrest in 2017.",
-        "He has mostly been held in solitary confinement, according to the Gulf Centre for Human Rights (GCHR), which counts him as an advisory board member.",
-        "Mansoon was sentenced to 10 years in prison on 2018 on charges of “spreading false news … to harm the reputation of the state”. He was still serving that sentence when he was given another 15-year term in 2024 under counter-terrorism charges. The GCHR said the charges were fabricated to target him and others for their “peaceful and legitimate human rights activities”.",
-        "HRW has also raised concerns about the use of the death penalty, including by Saudi Arabia, which was reported to have executed at least 356 people last year.",
-        "It also wants the EU to focus on widely documented labour abuses of migrant workers, including in the run-up to the 2034 World Cup in Saudi Arabia.",
-        "A spokesperson for Kallas has been contacted for comment."
+        "Between 3 and 5 December, attackers described by survivors as ethnic Fulanis stormed several communities in the town of Barkin Ladi in Nigeria’s Plateau state, killing 72 people and burning hundreds of houses. Five security operatives were among those killed, the Nigerian presidency said.",
+        "At the hospital where they were receiving treatment, several survivors said they sought help from soldiers in Plateau as they fled during the gunfire but it never came.",
+        "“As this attack was going on, we didn’t see the presence of any security personnel to come to our rescue,” one survivor, Emmanuel John, told Associated Press. “And those nearby, when contacted, complained they couldn’t come because they didn’t have enough mobilisation and fuel.”",
+        "More than 15,400 Nigerians died as a result of conflict in the 12 months up to November 2026, according to the global violence monitor Armed Conflict Location and Event Data, making Nigeria the world’s second deadliest conflict-hit country after war-torn Ukraine. Conflicted-related deaths surpassed the combined figures for Syria, Yemen and Iraq for the second year running.",
+        "On 8 December, five weeks before a general election in which he will seek another term, Nigeria’s president, Bola Tinubu, signed into law a constitutional amendment that his administration hopes will finally drive down the rampant insecurity bedevilling Africa’s most populous nation.",
+        "The law is aimed at boosting Nigeria’s police numbers by authorising states to create their own police forces. Nigeria’s police-to-citizen ratio is half the global average; 220 million people are protected by approximately half a million police officers. They and about 300,000 troops are controlled directly from the capital, Abuja, far from the areas where non-state actors thrive.",
+        "Confidence McHarry, a Lagos-based geopolitical analyst, said: “On paper it’s a good idea because Nigeria is a federal country. I think we are the only federal society in the world that does not have a decentralised police.”",
+        "There is general consensus among politicians that the time has come to end decades of centralised policing, though Tinubu acknowledged that the law was insufficient.",
+        "“Fellow Nigerians, let no one mistake this moment for the finish line,” he said after signing the bill. “[This] is only the beginning; what remains is swift and disciplined execution.”",
+        "As if to prove his point, within hours of the signing, gunmen known locally as bandits killed at least 12 people and abducted 17 others in an attack in Sokoto state.",
+        "Tinubu was elected president in 2023 after promising to fight the insecurity that was widespread under his predecessor. But the multifaceted crisis has worsened in many hotspots and shows no signs of letting up.",
+        "Scores of bandit gangs roam “ungoverned spaces” in remote rural areas, mostly in the north-west; there is a festering herder-farmer crisis in the country’s centre; and several jihadist groups in the north-east have displaced millions of citizens. In the south, secessionist militia, street cults and highway kidnappers are running riot.",
+        "Rufai Oseni, a broadcaster and commentator with Arise TV, said: “We are fast becoming a country of warlords … I just hope we don’t get to the path of [DR] Congo,” drawing parallels with the central African state that has at least 120 recognised militia groups.",
+        "In the last year, Tinubu has expanded the army and doubled the salaries of low-ranking officers, some of whom earned as little as $36 (£27.80) a month. He has also approved recruitment for the police and forest guards. A few victories against terrorist camps have boosted troops’ morale but the gains are still slow.",
+        "Homegrown solutions including elders brokering peace deals and armed vigilante groups supplementing security agencies’ works have often proved unsustainable. In parts of Benue state, some farmers now work with guns in one hand and hoes in the other to protect themselves from lurking invaders.",
+        "As was the case at the last three general elections, insecurity has become a central talking point in the run-up to January’s vote.",
+        "McHarry is concerned that cash-strapped states already struggling to pay civil service salaries or build infrastructure may find it hard to fund their own police forces.",
+        "“You’d be hard-pressed to find six states that can be able to fund their own [police] without extra sub-venture from the centre,” he said. “I think the federal government knows this, but it seems politically viable to push ahead with it. They’re putting every concern about practicality into the bin.”",
+        "Critics also question whether state assemblies, which routinely fall in line with the wishes of governors, who already operate like demigods, can meaningfully check the misuse of local police for personal or political causes.",
+        "When Nigeria gained independence in 1960, two of its three regions retained colonial-era local police forces alongside the federal service; while a fourth region created three years later rejected the model. When a political crisis erupted in the western region in 1962, local officers carried out arbitrary arrests and suppressed opposition rallies, worsening election violence that culminated in Nigeria’s first military coup in 1966.",
+        "Max Siollun, a British-Nigeria historian, said: “Let us see how state police controlled by the governor and made up of state indigenes will react when governor is about to lose an election [and] when state indigenes fight people from another state.”"
       ],
-      "core_idea": "Human Rights Watch is urging the EU to push Gulf states on human rights as the two sides meet to deepen ties.",
-      "summary": "EU foreign ministers are meeting counterparts from the six Gulf Cooperation Council countries in Brussels on Monday to talk about security. Human Rights Watch says the EU is chasing trade and security deals and treating human rights as less than an afterthought. It wants the EU to raise political prisoners, the death penalty and abuse of migrant workers. The group also pointed to claims that the UAE armed fighters in Sudan, which the UAE denies.",
+      "core_idea": "Conflict killed more than 15,400 Nigerians in a year, and a new law letting states form their own police is the president's main answer.",
+      "summary": "Nigeria is now the world's second deadliest conflict-hit country after Ukraine, with bandits, jihadists, herder-farmer clashes and militias across different regions. Five weeks before an election, President Bola Tinubu signed a law letting states create their own police forces, because the country has half the global average of police per person. Critics worry poor states can't pay for them and that governors could misuse them, as happened with local police in the 1960s.",
+      "reading_minutes": 4,
+      "blue_words": [
+        {
+          "word": "Fulanis",
+          "definition": "a large ethnic group in West Africa, many of whom are cattle herders"
+        },
+        {
+          "word": "constitutional amendment",
+          "definition": "a change to a country's founding set of laws"
+        },
+        {
+          "word": "bandits",
+          "definition": "armed gangs that rob, kill and kidnap"
+        },
+        {
+          "word": "non-state actors",
+          "definition": "armed groups that are not part of any government"
+        },
+        {
+          "word": "jihadist",
+          "definition": "describing groups that use violence in the name of their version of Islam"
+        },
+        {
+          "word": "secessionist",
+          "definition": "wanting a region to break away and form its own country"
+        },
+        {
+          "word": "vigilante",
+          "definition": "ordinary people who take up policing themselves without legal authority"
+        },
+        {
+          "word": "decentralised",
+          "definition": "spread out and run locally instead of from one central place"
+        }
+      ],
+      "yellow_parts": [
+        "More than 15,400 Nigerians died as a result of conflict in the 12 months up to November 2026, according to the global violence monitor Armed Conflict Location and Event Data, making Nigeria the world’s second deadliest conflict-hit country after war-torn Ukraine.",
+        "The law is aimed at boosting Nigeria’s police numbers by authorising states to create their own police forces.",
+        "McHarry is concerned that cash-strapped states already struggling to pay civil service salaries or build infrastructure may find it hard to fund their own police forces.",
+        "Critics also question whether state assemblies, which routinely fall in line with the wishes of governors, who already operate like demigods, can meaningfully check the misuse of local police for personal or political causes."
+      ]
+    },
+    {
+      "id": "guardian:world/2026/dec/15/japan-kanji-of-the-year-2026-arashi-meaning-storm",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "World news",
+      "title": "In year marked by tumult, Japan chooses its kanji of the year: storm",
+      "byline": "Kate Lamb",
+      "url": "https://www.theguardian.com/world/2026/dec/15/japan-kanji-of-the-year-2026-arashi-meaning-storm",
+      "image_url": "https://media.guim.co.uk/6a150e4d2e208fa549cc24f4efa367a0762cad25/576_0_4965_3972/500.jpg",
+      "published_at": "2026-12-15T02:33:36Z",
+      "full_text": true,
+      "paragraphs": [
+        "In a year marked by tumult – record rain, cyber-attacks, diplomatic spats, and the break-up of a beloved boyband – Japan has chosen its character of the year: Arashi, meaning “storm” or “rough weather”.",
+        "Each year the Japanese public votes on which kanji, the Chinese pictorial script that Japan adopts as shorthand for certain words, best encapsulates the mood of the annum, with arashi the resounding winner in 2026.",
+        "The character received 45,473 votes in the annual poll run by the Japan Kanji Aptitude Testing Foundation, more than double the number for the second-most voted character.",
+        "Voters said that record rainfall, damage from multiple typhoons and the impact on daily life caused by rising prices and inflation had contributed to the general stormy mood.",
+        "Related: Japan PM’s pledge to ‘work, work, work, work, and work’ wins catchphrase of year",
+        "On Monday, members of the public gathered at Kyoto’s Kiyomizu-dera Buddhist temple to watch the chief priest unveil the character, writing it in black ink of a large calligraphy board in front of a crowd.",
+        "Arashi is also the name of the five-member male idol group, which disbanded this year after 26 years. The well-known group held its final concert in Tokyo this May.",
+        "Other Japanese voters said the word was even a reference to the competitive figure skating duo Riku Miura and Ryuichi Kihara, who won Japan its first-ever pairs gold at the Milano Cortina Olympics this year.",
+        "Ko, which translates as “high” was the second-most voted word with 17,076 votes and was chosen to reflect rising inflation and interested rates.",
+        "In third place this year was the word ame, meaning rain, a common theme in what has been a year where rainfall broke records across Japan. The word for “leak” also made it into the top 10, a reference to the rain and also data leaks.",
+        "With the Japanese zeitgeist attuned to turmoil, the characters for “destruction”, “disaster” and “change” were also among the top 10 most chosen terms this year.",
+        "Earlier this month Oxford University Press named “slopaganda” its word or phrase of the year, while ‘agency’ was crowned Merriam-Webster’s word of the year."
+      ],
+      "core_idea": "Japan's public voted \"arashi\", meaning storm, as the kanji that best sums up 2026.",
+      "summary": "Arashi won the yearly vote with 45,473 votes, more than double the runner-up. Voters linked it to record rain, typhoons and rising prices, and also to the breakup of the boyband Arashi and an Olympic figure skating win. Other top picks included \"high\" for inflation and \"rain\".",
       "reading_minutes": 2,
       "blue_words": [
         {
-          "word": "Gulf Cooperation Council",
-          "definition": "A group of six Gulf countries: Bahrain, Saudi Arabia, Kuwait, Qatar, Oman and the UAE."
+          "word": "kanji",
+          "definition": "Chinese characters used in Japanese writing"
         },
         {
-          "word": "leverage",
-          "definition": "Power or influence you can use to get what you want."
+          "word": "encapsulates",
+          "definition": "sums up in a short form"
         },
         {
-          "word": "paramilitaries",
-          "definition": "Armed groups organised like an army but not part of the official military."
+          "word": "annum",
+          "definition": "year"
         },
         {
-          "word": "bilateral",
-          "definition": "Between two sides."
+          "word": "zeitgeist",
+          "definition": "the general mood or spirit of a time"
         },
         {
-          "word": "solitary confinement",
-          "definition": "Being kept alone in a prison cell, away from other people."
+          "word": "calligraphy",
+          "definition": "the art of beautiful handwriting with a brush or pen"
         },
         {
-          "word": "volatility",
-          "definition": "A state of sudden, unpredictable change."
+          "word": "typhoons",
+          "definition": "very strong tropical storms in the western Pacific"
         }
       ],
       "yellow_parts": [
-        "The EU has been urged to press for human rights reforms in the Gulf as European ministers meet counterparts from that region to discuss security.",
-        "HRW claims the EU is failing to use its leverage to push for progress on human rights in exchange for trade and security agreements.",
-        "“Human rights should be the core of EU relations with GCC countries, but they have become less than an afterthought in pursuit of bilateral deals,” said Claudio Francavilla, the EU associate advocacy director at the campaign group."
+        "In a year marked by tumult – record rain, cyber-attacks, diplomatic spats, and the break-up of a beloved boyband – Japan has chosen its character of the year: Arashi, meaning “storm” or “rough weather”.",
+        "The character received 45,473 votes in the annual poll run by the Japan Kanji Aptitude Testing Foundation, more than double the number for the second-most voted character.",
+        "Voters said that record rainfall, damage from multiple typhoons and the impact on daily life caused by rising prices and inflation had contributed to the general stormy mood."
       ]
     },
     {
-      "id": "guardian:world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
-      "source": "guardian",
-      "source_name": "The Guardian",
-      "section": "World news",
-      "title": "UK-made munition apparently used in deadly Saudi airstrike on Yemen ",
-      "byline": "William Christou in Beirut",
-      "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
-      "image_url": "https://media.guim.co.uk/7bbf06fae2f2664f6df18c2aaabc4b168c50ba5f/402_0_1349_1080/500.jpg",
-      "published_at": "2026-12-14T05:00:25Z",
-      "full_text": true,
-      "paragraphs": [
-        "A munition produced in the UK by a British subsidiary of a US defence company appears to have been used in a Saudi airstrike on a detention centre in Yemen that killed at least 57 people, analysis of its remnants has revealed.",
-        "The attack, one of the deadliest since fighting resumed in Yemen this summer, hit the Houthi-run detention centre in Saada, about 100 miles north of the capital, Sana’a, on Friday.",
-        "Among those killed were 32 prisoners who had been scheduled to be part of an exchange of captives between the Houthi rebels and Saudi-backed forces allied with the government, a Houthi official said.",
-        "The head of the Houthi prisoner affairs committee, Abdulqader al-Mortada, said in a statement on X that the facility was well known to have “housed dozens of prisoners”. Videos filmed by the Houthi-run al-Masirah TV showed a destroyed building and first responders retrieving bodies from the rubble. The footage also showed them recovering remnants of munitions.",
-        "One of the pieces shown being recovered was from a Paveway IV bomb guidance kit, which was developed by Raytheon UK, two weapons analysts said after reviewing pictures of the munitions.",
-        "Trevor Ball, a weapons technical analyst, said the remnant was the part of the tail kit of the Paveway IV. It bore a Nato stock number, which matches that of the Paveway IV guidance system. It is a laser and GPS system which is affixed to general purpose bombs, such as the 500lb MK-82 bomb, turning large “dumb bombs” into guided munitions.",
-        "The Paveway IV is produced in the UK by the British subsidiary of Raytheon, a major US weapons company. Transfers of US-controlled defence technology must still be approved by the US government even after being incorporated into foreign-manufactured products, meaning that although the weapons were produced in the UK, the US government needed to sign off of their transfer to Saudi Arabia.",
-        "The US approved the UK transfer of Paveway IV systems to the Royal Saudi Air Force in May 2019, and Donald Trump vetoed a congressional attempt to block the authorisation. The UK briefly withheld transfers of Paveway IV systems to Saudi Arabia in 2015 over concerns over how Saudi Arabia would use them in Yemen, but soon resumed exports.",
-        "The system photographed at the scene of Friday’s attack was manufactured in May 2019, after the US authorised further exports of the weapons system to Saudi Arabia.",
-        "Neither the Saudi authorities, nor Raytheon UK, the UK foreign ministry or the US state department answered requests for comment by the time of publishing.",
-        "Human Rights Watch and Amnesty International called on the US, the UK and other states to suspend arms sales to Saudi Arabia until it curtailed its “unlawful airstrikes” in Yemen, saying that countries were risking complicity in human rights violations committed using their munitions.",
-        "The G7 also called on Iran to stop supplying the Houthis with weapons in September.",
-        "Saudi Arabia leads an international coalition that intervened in Yemen in 2015 to support the country’s government after the Iran-aligned Houthi movement seized Sana’a and the president fled the country. The coalition carried out an aerial bombing campaign that rights groups have widely criticised, and which the UN has at times called indiscriminate.",
-        "Western states such as the US and UK have come under pressure for continuing to supply weapons to Saudi Arabia despite knowledge that the country had previously used them in a way that was harmful to civilians. Rights groups have documented instances of the coalition using both countries’ munitions in apparently unlawful airstrikes in Yemen.",
-        "In the US, the Leahy laws say Washington must stop supplying weapons to allies that have been shown to use their munitions in war crimes. In the UK, arms export licensing criteria advises the government to refuse licenses where there is a clear risk that munitions could be used in violations of international law.",
-        "A UN-brokered truce that had prevailed over Yemen since 2022 broke after the Houthis accused Riyadh of striking Sana’a airport and began striking Saudi Arabia. The Houthis have since pushed Saudi-backed Yemeni forces back and seized control of the country’s Red Sea coast, gaining hundreds of miles of territory.",
-        "Saudi Arabia and the Houthis now exchange strikes on a near-daily basis, and both sides regularly hit civilian areas."
-      ],
-      "core_idea": "Remains of a UK-made bomb guidance kit were found after a Saudi airstrike that killed at least 57 people at a detention centre in Yemen.",
-      "summary": "A Saudi airstrike on Friday hit a Houthi-run detention centre in Saada, Yemen, killing at least 57 people, including prisoners due to be swapped. Weapons analysts say a piece found in the rubble came from a Paveway IV guidance kit made in the UK by a British branch of US firm Raytheon. Rights groups are calling on the US and UK to stop selling arms to Saudi Arabia. The Saudi, UK and US governments and Raytheon had not commented.",
-      "reading_minutes": 3,
-      "blue_words": [
-        {
-          "word": "munition",
-          "definition": "A bomb, missile or other military weapon."
-        },
-        {
-          "word": "subsidiary",
-          "definition": "A company owned and controlled by a bigger company."
-        },
-        {
-          "word": "remnants",
-          "definition": "Leftover pieces of something."
-        },
-        {
-          "word": "Houthi",
-          "definition": "A rebel movement that controls much of Yemen, including its capital."
-        },
-        {
-          "word": "guidance kit",
-          "definition": "Equipment fixed to a bomb to steer it to a target."
-        },
-        {
-          "word": "complicity",
-          "definition": "Sharing blame for wrongdoing by helping it happen."
-        },
-        {
-          "word": "indiscriminate",
-          "definition": "Done without care for who gets hurt."
-        }
-      ],
-      "yellow_parts": [
-        "A munition produced in the UK by a British subsidiary of a US defence company appears to have been used in a Saudi airstrike on a detention centre in Yemen that killed at least 57 people, analysis of its remnants has revealed.",
-        "One of the pieces shown being recovered was from a Paveway IV bomb guidance kit, which was developed by Raytheon UK, two weapons analysts said after reviewing pictures of the munitions.",
-        "Human Rights Watch and Amnesty International called on the US, the UK and other states to suspend arms sales to Saudi Arabia until it curtailed its “unlawful airstrikes” in Yemen, saying that countries were risking complicity in human rights violations committed using their munitions."
-      ]
-    },
-    {
-      "id": "bbc:c3grek95n90xo",
+      "id": "bbc:c5y4jzjxy7wko",
       "source": "bbc",
       "source_name": "BBC News",
       "section": null,
-      "title": "Woman raped by strangers after husband drugged her, tells BBC it could happen to anyone",
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
       "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/c3grek95n90xo",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a61f/live/f17d6e00-f6ec-11f1-8195-9b194497d3ab.jpg",
-      "published_at": "2026-12-14T06:00:13Z",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12cc/live/a45be200-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
+      "published_at": "2026-12-15T04:15:13Z",
       "full_text": false,
       "paragraphs": [
-        "In an exclusive interview with BBC Newsnight, Joanne Young says she previously thought her 20-year marriage had been \"happy\"."
+        "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event."
       ],
-      "core_idea": "A woman who was drugged by her husband and raped by strangers has spoken to BBC Newsnight.",
-      "summary": "Joanne Young gave an exclusive interview to BBC Newsnight. She says she had thought her 20-year marriage was happy. She says what happened to her could happen to anyone.",
-      "reading_minutes": 1,
-      "blue_words": [
-        {
-          "word": "exclusive",
-          "definition": "Given only to one news outlet."
-        }
-      ],
-      "yellow_parts": [
-        "In an exclusive interview with BBC Newsnight, Joanne Young says she previously thought her 20-year marriage had been \"happy\"."
-      ]
-    },
-    {
-      "id": "bbc:cmwy0zje01glo",
-      "source": "bbc",
-      "source_name": "BBC News",
-      "section": null,
-      "title": "Burnham will call out Putin if he joins G20 via video",
-      "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44e5/live/e4bd47c0-f76a-11f1-a177-cdd300155b36.jpg",
-      "published_at": "2026-12-14T01:18:38Z",
-      "full_text": false,
-      "paragraphs": [
-        "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president."
-      ],
-      "core_idea": "The prime minister says he will confront Putin if the Russian president joins the G20 by video.",
-      "summary": "Prime Minister Burnham says that in any meeting with Putin he will demand an immediate ceasefire in Ukraine. This would happen if Putin joins the G20 meeting by video link.",
+      "core_idea": "Trump says ending the war in Ukraine needs both sides to act, as G20 talks in Miami reach their last day.",
+      "summary": "Trump said \"it takes two to tango\" to end the war in Ukraine after Putin addressed the G20. Tuesday is the final day of talks in Miami. After that the UK takes over the G20 presidency for next year.",
       "reading_minutes": 1,
       "blue_words": [
         {
           "word": "G20",
-          "definition": "A group of 20 of the world’s biggest economies whose leaders meet regularly."
+          "definition": "a group of the world's 20 biggest economies whose leaders meet each year"
         },
         {
-          "word": "ceasefire",
-          "definition": "An agreement to stop fighting."
+          "word": "presidency",
+          "definition": "the role of leading and hosting the group for a year"
         }
       ],
       "yellow_parts": [
-        "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president."
+        "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event."
       ]
     },
     {
-      "id": "bbc:cqvg25yvrlyyo",
+      "id": "bbc:cky86z8jyp3zo",
       "source": "bbc",
       "source_name": "BBC News",
       "section": null,
-      "title": "Survivors to address grooming gangs inquiry as public hearings begin",
+      "title": "Burnham and Johnson in row over UK's position on Ukraine",
       "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6734/live/e5015b60-f556-11f1-a177-cdd300155b36.jpg",
-      "published_at": "2026-12-14T02:09:48Z",
+      "url": "https://www.bbc.co.uk/news/articles/cky86z8jyp3zo",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c69/live/c2cbc660-f82c-11f1-bbd8-0b4d8c18bdd2.jpg",
+      "published_at": "2026-12-15T05:50:23Z",
       "full_text": false,
       "paragraphs": [
-        "The national inquiry is beginning a week of hearings - but continues to face scepticism from victims not taking part."
+        "A two-word phrase is at the heart of the back and forth between the UK's current and former prime minister, writes BBC political editor Chris Mason."
       ],
-      "core_idea": "The national inquiry into grooming gangs is starting public hearings, with survivors speaking.",
-      "summary": "The national grooming gangs inquiry begins a week of public hearings where survivors will speak. Some victims who are not taking part remain doubtful about the inquiry.",
+      "core_idea": "The current and former UK prime ministers, Burnham and Johnson, are arguing over Britain's position on Ukraine.",
+      "summary": "Burnham and Johnson are in a public row about the UK's stance on Ukraine. BBC political editor Chris Mason says a two-word phrase is at the centre of the dispute. This is only a short excerpt, so the full details are in the BBC article.",
       "reading_minutes": 1,
       "blue_words": [
         {
-          "word": "grooming gangs",
-          "definition": "Groups who build trust with young people in order to sexually abuse them."
-        },
-        {
-          "word": "inquiry",
-          "definition": "An official investigation."
-        },
-        {
-          "word": "scepticism",
-          "definition": "Doubt about whether something is true or will work."
+          "word": "political editor",
+          "definition": "the senior journalist who covers government and politics for a news outlet"
         }
       ],
       "yellow_parts": [
-        "The national inquiry is beginning a week of hearings - but continues to face scepticism from victims not taking part."
+        "A two-word phrase is at the heart of the back and forth between the UK's current and former prime minister, writes BBC political editor Chris Mason."
       ]
     },
     {
-      "id": "bbc:c9zr5zyk16r5o",
+      "id": "bbc:cqe87xknz10wo",
       "source": "bbc",
       "source_name": "BBC News",
       "section": null,
-      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "title": "Social care failings in England enough to make blood boil, says government review",
       "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40d6/live/30546d40-f75b-11f1-b627-5d0a472f14c5.jpg",
-      "published_at": "2026-12-14T03:42:45Z",
+      "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad33/live/8126dfa0-f7f6-11f1-955c-975520b26ff2.jpg",
+      "published_at": "2026-12-15T00:41:44Z",
       "full_text": false,
       "paragraphs": [
-        "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry."
+        "Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul."
       ],
-      "core_idea": "BP has agreed a $3.6bn deal to leave the North Sea after 60 years.",
-      "summary": "BP is selling out of the North Sea in a $3.6bn deal, ending 60 years there. The move is likely to spark new debate about Britain’s energy plans and the future of its oil and gas industry.",
+      "core_idea": "A government review found devastating failures in England's social care system and says it needs a radical overhaul.",
+      "summary": "An interim report from the Casey Commission says failings in England's social care are bad enough to \"make blood boil\". It calls for a radical overhaul of the system. This is a first report, with a final one still to come.",
       "reading_minutes": 1,
       "blue_words": [
         {
-          "word": "North Sea",
-          "definition": "The sea between Britain and northern Europe, where oil and gas are drilled."
+          "word": "social care",
+          "definition": "help with daily living for older or disabled people, outside of hospitals"
         },
         {
-          "word": "energy strategy",
-          "definition": "A country’s plan for where its power and fuel come from."
+          "word": "interim report",
+          "definition": "an early report given before the final one is finished"
+        },
+        {
+          "word": "overhaul",
+          "definition": "a complete repair or redesign"
         }
       ],
       "yellow_parts": [
-        "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry."
+        "Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul."
+      ]
+    },
+    {
+      "id": "bbc:ckn90ww23xg9o",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "UK electric vehicle sales target to be cut by government",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b5c/live/2ebef1e0-18bc-11f1-97ba-493bedc7637b.png",
+      "published_at": "2026-12-14T22:02:39Z",
+      "full_text": false,
+      "paragraphs": [
+        "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission."
+      ],
+      "core_idea": "The UK government is going to lower its target for electric vehicle sales.",
+      "summary": "The government plans to cut its electric vehicle sales target. Under current rules, new petrol and diesel cars are due to be phased out by 2030, and all new cars must be zero emission by 2035.",
+      "reading_minutes": 1,
+      "blue_words": [
+        {
+          "word": "zero emission",
+          "definition": "giving off no exhaust gases such as carbon dioxide while driving"
+        },
+        {
+          "word": "phased out",
+          "definition": "gradually stopped over a period of time"
+        }
+      ],
+      "yellow_parts": [
+        "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission."
       ]
     }
   ]
