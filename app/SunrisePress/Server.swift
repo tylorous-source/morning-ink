@@ -23,7 +23,7 @@ struct Chapter: Codable, Hashable, Identifiable {
     enum CodingKeys: String, CodingKey { case title, text }
 }
 
-/// A story from "From the people".
+/// A story written by a reader.
 struct PeopleStory: Codable, Identifiable, Hashable {
     let id: Int
     let item: String             // "people:12", used for likes

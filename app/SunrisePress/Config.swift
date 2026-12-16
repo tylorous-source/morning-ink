@@ -10,7 +10,7 @@ enum Config {
     /// How many days of past editions to keep for Search and Past editions.
     static let archiveDays = 31
 
-    /// The Sunrise Press server (sign-ins, "From the people", likes and reports).
+    /// The Sunrise Press server (sign-ins, reader stories, likes and reports).
     /// Leave it empty ("") to switch those features off.
     static let serverAddress = "https://ty.longwalk.io/api"
 }
