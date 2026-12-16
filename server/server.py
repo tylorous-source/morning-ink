@@ -14,7 +14,7 @@ and handles the parts that need to be shared between readers:
 
 It only uses what comes with Python 3 (no installs), and keeps everything in
 the "data" folder next to this file. It listens only on this computer
-(127.0.0.1); the Cloudflare Tunnel is what lets the app reach it safely.
+(127.0.0.1); a web server in front of it (Caddy) adds https and lets the app reach it.
 
 Start it with:   python3 server.py
 """
@@ -434,9 +434,12 @@ class Handler(BaseHTTPRequestHandler):
         self.wfile.write(data)
 
     def client_address_key(self):
-        # Behind the Cloudflare Tunnel every request comes from this computer,
-        # so use the visitor's address that Cloudflare passes along.
-        return self.headers.get("CF-Connecting-IP") or self.client_address[0]
+        # Behind the web server (Caddy) every request comes from this computer,
+        # so use the visitor's address that Caddy passes along in X-Real-IP.
+        # Only trust it when the request really came from this computer.
+        if self.client_address[0] == "127.0.0.1" and self.headers.get("X-Real-IP"):
+            return self.headers.get("X-Real-IP")
+        return self.client_address[0]
 
     def current_user(self, required=True):
         header = self.headers.get("Authorization", "")
