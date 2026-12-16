@@ -394,9 +394,12 @@ struct FollowTopicButton: View {
         Button {
             Feedback.tap()
             Task {
-                if !following && !(await TopicAlerts.askPermission()) {
-                    blocked = true
-                    return
+                if !following {
+                    let allowed = await TopicAlerts.askPermission()
+                    if !allowed {
+                        blocked = true
+                        return
+                    }
                 }
                 blocked = false
                 library.setFollowed(topic, !following)

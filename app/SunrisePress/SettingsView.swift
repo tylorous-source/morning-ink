@@ -138,7 +138,8 @@ struct SettingsView: View {
     }
 
     private func follow(_ topic: String, _ on: Bool) async {
-        if on && !(await TopicAlerts.askPermission()) {
+        let allowed = on ? await TopicAlerts.askPermission() : true
+        if !allowed {
             alertsMessage = "Notifications are off for Sunrise Press. To allow them, open the iPhone's Settings app, tap Notifications, then Sunrise Press."
             return
         }
