@@ -12,6 +12,11 @@ final class Library {
     private(set) var hiddenTopics: Set<String> = []
     private(set) var streak = 0
     private(set) var lastReadDay: String?
+    /// How many stories you've opened in each topic. Used to put the topics
+    /// you read most a little higher on Home.
+    private(set) var topicReads: [String: Int] = [:]
+    /// Topics you want an alert for when a new story arrives.
+    private(set) var followedTopics: Set<String> = []
 
     private struct Snapshot: Codable {
         var saved: [Article]
@@ -20,6 +25,8 @@ final class Library {
         var hiddenTopics: [String]
         var streak: Int
         var lastReadDay: String?
+        var topicReads: [String: Int]?       // added Dec 2026
+        var followedTopics: [String]?        // added Dec 2026
     }
 
     private var file: URL {
@@ -37,11 +44,14 @@ final class Library {
         hiddenTopics = Set(snapshot.hiddenTopics)
         streak = snapshot.streak
         lastReadDay = snapshot.lastReadDay
+        topicReads = snapshot.topicReads ?? [:]
+        followedTopics = Set(snapshot.followedTopics ?? [])
     }
 
     private func persist() {
         let snapshot = Snapshot(saved: saved, liked: liked, readIDs: Array(readIDs),
-                                hiddenTopics: Array(hiddenTopics), streak: streak, lastReadDay: lastReadDay)
+                                hiddenTopics: Array(hiddenTopics), streak: streak, lastReadDay: lastReadDay,
+                                topicReads: topicReads, followedTopics: Array(followedTopics))
         if let data = try? JSONEncoder.news.encode(snapshot) {
             try? data.write(to: file, options: .atomic)
         }
@@ -79,6 +89,9 @@ final class Library {
 
     /// Called when a story is opened. Also keeps the reading streak going.
     func markRead(_ article: Article) {
+        if !readIDs.contains(article.id) {
+            topicReads[article.topic, default: 0] += 1
+        }
         readIDs.insert(article.id)
         let today = DayString.today
         if lastReadDay != today {
@@ -106,6 +119,15 @@ final class Library {
 
     func setHidden(_ topic: String, _ hidden: Bool) {
         if hidden { hiddenTopics.insert(topic) } else { hiddenTopics.remove(topic) }
+        persist()
+    }
+
+    // MARK: Topic alerts
+
+    func isFollowed(_ topic: String) -> Bool { followedTopics.contains(topic) }
+
+    func setFollowed(_ topic: String, _ followed: Bool) {
+        if followed { followedTopics.insert(topic) } else { followedTopics.remove(topic) }
         persist()
     }
 

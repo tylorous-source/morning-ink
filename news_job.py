@@ -55,6 +55,21 @@ GUARDIAN_SECTIONS = os.environ.get(
 )
 BBC_FEED = os.environ.get("BBC_FEED", "https://feeds.bbci.co.uk/news/rss.xml")
 WORDS_PER_MINUTE = 230
+
+# The categories readers can filter by and get alerts for.
+CATEGORIES = [
+    "World", "UK", "US", "Politics", "Business", "Technology",
+    "Science", "Environment", "Health", "Sport", "Culture",
+]
+# Used when the notes don't give a category: the source's own section name.
+SECTION_TO_CATEGORY = {
+    "world news": "World", "australia news": "World", "uk news": "UK",
+    "us news": "US", "politics": "Politics", "business": "Business",
+    "money": "Business", "technology": "Technology", "science": "Science",
+    "environment": "Environment", "society": "Health", "sport": "Sport",
+    "football": "Sport", "culture": "Culture", "film": "Culture",
+    "music": "Culture", "books": "Culture", "television & radio": "Culture",
+}
 HTTP_HEADERS = {"User-Agent": "morning-ink/1.0"}
 
 # ---------------------------------------------------------------- fetching
@@ -230,18 +245,34 @@ def build_article(raw: dict, analysis: dict) -> dict:
     if dropped:
         print(f"  dropped {dropped} highlight(s) that did not match the text")
 
+    category = analysis.get("category")
+    if category not in CATEGORIES:
+        category = SECTION_TO_CATEGORY.get((raw.get("section") or "").lower())
+
+    importance = analysis.get("importance")
+    if isinstance(importance, (int, float)) and not isinstance(importance, bool):
+        importance = max(1, min(10, round(importance)))
+    else:
+        importance = None
+
     words = sum(len(p.split()) for p in paragraphs)
     return {
         **raw,
+        "category": category,
+        "importance": importance,
         "core_idea": analysis["core_idea"].strip(),
         "summary": summary,
         "reading_minutes": max(1, round(words / WORDS_PER_MINUTE)),
+        "summary_minutes": max(1, round(len(summary.split()) / WORDS_PER_MINUTE)),
         "blue_words": blue_words,
         "yellow_parts": yellow_parts,
     }
 
 
 def build_edition(articles: list[dict], date: str) -> dict:
+    # Most important first. Stories without a score count as 5 (middle) and
+    # otherwise keep the order they were fetched in.
+    articles = sorted(articles, key=lambda a: -(a.get("importance") or 5))
     return {
         "schema_version": SCHEMA_VERSION,
         "date": date,

@@ -8,8 +8,9 @@ struct HomeView: View {
     @Environment(\.palette) private var palette
     @State private var topic: String? = nil   // nil = all topics
 
+    /// Today's stories, most relevant first (see Relevance).
     private var todays: [Article] {
-        library.visible(store.edition?.articles ?? [])
+        Relevance.ranked(library.visible(store.edition?.articles ?? []), for: library)
     }
 
     private var shown: [Article] {
@@ -46,10 +47,16 @@ struct HomeView: View {
                     } header: {
                         // Stays pinned at the top while you scroll.
                         if store.edition != nil && topics.count > 1 {
-                            topicBar
-                                .padding(.horizontal, 16)
-                                .padding(.vertical, 8)
-                                .background(palette.background)
+                            VStack(alignment: .leading, spacing: 8) {
+                                topicBar
+                                if let topic {
+                                    FollowTopicButton(topic: topic)
+                                        .transition(.opacity)
+                                }
+                            }
+                            .padding(.horizontal, 16)
+                            .padding(.vertical, 8)
+                            .background(palette.background)
                         }
                     }
                 }
@@ -148,6 +155,7 @@ struct HomeView: View {
                 TopStoryCard(article: first, isRead: library.isRead(first))
             }
             .buttonStyle(PressableStyle())
+            .storyMenu(first)
 
             if shown.count > 1 {
                 SectionLabel(text: "More stories")
@@ -159,6 +167,7 @@ struct HomeView: View {
                         StoryCard(article: article, isRead: library.isRead(article))
                     }
                     .buttonStyle(PressableStyle())
+                    .storyMenu(article)
                 }
             }
         } else if store.isLoading {
@@ -238,6 +247,8 @@ struct TopicChip: View {
     /// A little icon for each topic.
     static func symbol(for topic: String) -> String {
         let t = topic.lowercased()
+        let exact: [String: String] = ["uk": "building.2", "us": "flag", "world": "globe"]
+        if let symbol = exact[t] { return symbol }
         let table: [(String, String)] = [
             ("environment", "leaf"), ("climate", "cloud.sun"), ("science", "atom"),
             ("business", "briefcase"), ("money", "sterlingsign.circle"), ("tech", "cpu"),
@@ -294,7 +305,7 @@ struct TopStoryCard: View {
                         .background(palette.accent, in: Capsule())
                     SourceTag(article: article)
                     Spacer(minLength: 0)
-                    if isRead { ReadMark() }
+                    if isRead { ReadMark() } else { ReadingTime(article: article) }
                 }
                 Text(article.title)
                     .font(palette.heroTitle)
@@ -367,5 +378,38 @@ struct BadgeLabelStyle: LabelStyle {
             configuration.icon.imageScale(.small)
             configuration.title
         }
+    }
+}
+
+/// "Get alerts for Technology": shown under the topic buttons when one topic is picked.
+struct FollowTopicButton: View {
+    @Environment(Library.self) private var library
+    @Environment(NewsStore.self) private var store
+    @Environment(\.palette) private var palette
+    let topic: String
+    @State private var blocked = false
+
+    var body: some View {
+        let following = library.isFollowed(topic)
+        Button {
+            Feedback.tap()
+            Task {
+                if !following && !(await TopicAlerts.askPermission()) {
+                    blocked = true
+                    return
+                }
+                blocked = false
+                library.setFollowed(topic, !following)
+                await TopicAlerts.check(store.edition, library: library, notify: false)
+            }
+        } label: {
+            Label(blocked ? "Allow notifications in the iPhone's Settings app first"
+                          : (following ? "Alerts on for \(topic)" : "Get alerts for \(topic)"),
+                  systemImage: following ? "bell.fill" : "bell")
+                .font(.footnote.weight(.medium))
+                .foregroundStyle(following ? palette.accent : palette.muted)
+        }
+        .buttonStyle(.plain)
+        .accessibilityHint(following ? "Turns off alerts for this topic" : "Sends a notification when a new story in this topic arrives")
     }
 }

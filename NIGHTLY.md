@@ -44,6 +44,16 @@ after the "fetch articles" GitHub Action has saved `raw/<date>.json`.
   dashes), from a single paragraph. Do not shorten, join or reword. For a
   BBC item (`"full_text": false`), pick one sentence from the excerpt.
 
+- `category`: exactly one of `World`, `UK`, `US`, `Politics`, `Business`,
+  `Technology`, `Science`, `Environment`, `Health`, `Sport`, `Culture`.
+  Pick the one a reader would look under. (BBC items have no section, so
+  this matters most for them.)
+- `importance`: a whole number from 1 to 10 for how much this story matters
+  to a general reader today. 9–10: major news affecting many people or a
+  big breaking event. 5–6: solid news worth knowing. 1–3: light or niche.
+  Judge the news itself, not how dramatic the headline sounds. The app puts
+  the highest number first, so the top story is the one you score highest.
+
 Only use what the article says. Do not add facts from elsewhere.
 
 ## Format of analysis/<date>.json
@@ -56,7 +66,9 @@ One object, keyed by each article's `id` from the raw file:
     "core_idea": "…",
     "summary": "…",
     "blue_words": [{"word": "…", "definition": "…"}],
-    "yellow_parts": ["…", "…"]
+    "yellow_parts": ["…", "…"],
+    "category": "Environment",
+    "importance": 7
   },
   "bbc:c1234567890o": { "…": "…" }
 }

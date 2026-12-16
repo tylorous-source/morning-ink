@@ -165,14 +165,9 @@ final class NewsStore {
         Array(Set(allArticles.map(\.topic))).sorted()
     }
 
-    /// Up to three other stories on the same topic, then other stories from today.
+    /// Up to three stories that are really about the same thing (see Relevance).
     func related(to article: Article) -> [Article] {
-        let others = allArticles.filter { $0.id != article.id }
-        var picks = others.filter { $0.topic == article.topic }
-        if picks.count < 3, let today = edition?.articles {
-            picks += today.filter { $0.id != article.id && !picks.contains($0) }
-        }
-        return Array(picks.prefix(3))
+        Relevance.related(to: article, in: allArticles)
     }
 
     private func download(_ url: URL) async throws -> Data {

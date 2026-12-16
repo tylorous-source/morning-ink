@@ -1,5 +1,6 @@
 import SwiftUI
 import UserNotifications
+import BackgroundTasks
 
 @main
 struct SunrisePressApp: App {
@@ -33,8 +34,39 @@ struct SunrisePressApp: App {
                         Task { await store.load() }
                         Task { await account.refresh() }
                     }
+                    // Ask iOS to let us check for news while the app is closed.
+                    if phase == .background {
+                        BackgroundCheck.scheduleNext()
+                    }
                 }
         }
+        // iOS wakes the app now and then (it decides when) to look for news.
+        .backgroundTask(.appRefresh(BackgroundCheck.identifier)) {
+            await checkInBackground()
+        }
+    }
+
+    /// Downloads the newest edition, alerts you about followed topics, and
+    /// puts the real top headline into tonight's reminder.
+    private func checkInBackground() async {
+        BackgroundCheck.scheduleNext()
+        await store.load()
+        guard store.origin == .live else { return }
+        await TopicAlerts.check(store.edition, library: library, notify: true)
+        await Reminder.update(store: store, library: library)
+    }
+}
+
+/// Asks iOS for background time to check the news. iOS decides the exact
+/// moment, based on battery and how often you use the app.
+enum BackgroundCheck {
+    /// Must match BGTaskSchedulerPermittedIdentifiers in SunrisePress-Info.plist.
+    static let identifier = "app.sunrisepress.refresh"
+
+    static func scheduleNext() {
+        let request = BGAppRefreshTaskRequest(identifier: identifier)
+        request.earliestBeginDate = Date().addingTimeInterval(2 * 60 * 60)
+        try? BGTaskScheduler.shared.submit(request)
     }
 }
 
@@ -93,18 +125,19 @@ struct ReaderRoot: View {
             await store.loadArchive()
         }
         .onChange(of: store.edition?.date) { _, _ in
-            Task { await refreshReminders() }
+            Task {
+                await refreshReminders()
+                // You're in the app, so new stories in followed topics are
+                // already in front of you: no alert needed for them later.
+                await TopicAlerts.check(store.edition, library: library, notify: false)
+            }
         }
         .fullScreenCover(isPresented: Binding(get: { !hasSeenTour }, set: { hasSeenTour = !$0 })) {
             WelcomeTour { hasSeenTour = true }
         }
     }
 
-    /// Keeps the next two weeks of reminders set, with a hint about the newest top story.
     private func refreshReminders() async {
-        guard reminderOn else { return }
-        let top = store.edition.flatMap { library.visible($0.articles).first }
-        let hint = (top != nil && !library.isRead(top!)) ? top : nil
-        await Reminder.schedule(atMinutes: reminderMinutes, hintFrom: hint)
+        await Reminder.update(store: store, library: library)
     }
 }

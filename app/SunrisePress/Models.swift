@@ -28,16 +28,46 @@ struct Article: Codable, Identifiable, Hashable {
     let coreIdea: String
     let summary: String
     let readingMinutes: Int?
+    /// Added Dec 2026. Older news files don't have these, so they're optional.
+    let summaryMinutes: Int?
+    let category: String?
+    let importance: Int?
     let blueWords: [BlueWord]
     let yellowParts: [String]
 
     var link: URL? { URL(string: url) }
     var image: URL? { imageUrl.flatMap { URL(string: $0) } }
 
-    /// The topic used for the topic tabs and for hiding topics.
+    /// The topic (category) used for the topic tabs, alerts and hiding topics.
     var topic: String {
+        if let category, !category.trimmingCharacters(in: .whitespaces).isEmpty { return category }
+        if let section, let mapped = Article.sectionToCategory[section.lowercased()] { return mapped }
         if let section, !section.trimmingCharacters(in: .whitespaces).isEmpty { return section }
         return "News"
+    }
+
+    /// Same table as the daily job, so older news files get the same topic names.
+    static let sectionToCategory: [String: String] = [
+        "world news": "World", "australia news": "World", "uk news": "UK",
+        "us news": "US", "politics": "Politics", "business": "Business",
+        "money": "Business", "technology": "Technology", "science": "Science",
+        "environment": "Environment", "society": "Health", "sport": "Sport",
+        "football": "Sport", "culture": "Culture", "film": "Culture",
+        "music": "Culture", "books": "Culture", "television & radio": "Culture",
+    ]
+
+    /// Minutes to read the summary (always at least 1).
+    var summaryReadMinutes: Int {
+        if let summaryMinutes { return max(1, summaryMinutes) }
+        let words = (coreIdea + " " + summary).split(whereSeparator: \.isWhitespace).count
+        return max(1, Int((Double(words) / 230).rounded()))
+    }
+
+    /// Minutes to read the whole text in the app.
+    var fullReadMinutes: Int {
+        if let readingMinutes { return max(1, readingMinutes) }
+        let words = paragraphs.joined(separator: " ").split(whereSeparator: \.isWhitespace).count
+        return max(1, Int((Double(words) / 230).rounded()))
     }
 
     static func == (lhs: Article, rhs: Article) -> Bool { lhs.id == rhs.id }

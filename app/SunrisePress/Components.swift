@@ -184,18 +184,75 @@ struct ReadingTime: View {
 
     var body: some View {
         Label {
-            if article.fullText, let minutes = article.readingMinutes {
-                Text("\(minutes) min read")
+            if article.fullText {
+                Text("\(article.fullReadMinutes) min read")
             } else {
-                Text("Short excerpt")
+                Text("\(article.summaryReadMinutes) min · short excerpt")
             }
         } icon: {
-            Image(systemName: article.fullText ? "clock" : "text.quote")
+            Image(systemName: "clock")
         }
         .font(.caption)
         .foregroundStyle(palette.muted)
         .labelStyle(.titleAndIcon)
+        .accessibilityLabel(article.fullText
+            ? "About \(article.fullReadMinutes) minutes to read"
+            : "About \(article.summaryReadMinutes) minute read, short excerpt only")
     }
+}
+
+/// A Share button for one story. It shares the link to the original article,
+/// with the headline as the message and a small "via Sunrise Press".
+struct ShareStoryButton<Label: View>: View {
+    let article: Article
+    @ViewBuilder let label: () -> Label
+
+    var body: some View {
+        if let link = article.link {
+            ShareLink(item: link,
+                      subject: Text(article.title),
+                      message: Text("\(article.title)\n\nvia Sunrise Press"),
+                      preview: SharePreview(article.title)) {
+                label()
+            }
+        }
+    }
+}
+
+/// Press and hold a story card for Save, Share and Mark as read.
+struct StoryMenu: ViewModifier {
+    @Environment(Library.self) private var library
+    let article: Article
+
+    func body(content: Content) -> some View {
+        content.contextMenu {
+            Button {
+                library.toggleSaved(article)
+            } label: {
+                if library.isSaved(article) {
+                    Label("Remove from Saved", systemImage: "bookmark.slash")
+                } else {
+                    Label("Save", systemImage: "bookmark")
+                }
+            }
+            ShareStoryButton(article: article) {
+                Label("Share", systemImage: "square.and.arrow.up")
+            }
+            Button {
+                if library.isRead(article) { library.markUnread(article) } else { library.markRead(article) }
+            } label: {
+                if library.isRead(article) {
+                    Label("Mark as unread", systemImage: "circle")
+                } else {
+                    Label("Mark as read", systemImage: "checkmark.circle")
+                }
+            }
+        }
+    }
+}
+
+extension View {
+    func storyMenu(_ article: Article) -> some View { modifier(StoryMenu(article: article)) }
 }
 
 /// Cards shrink a touch when pressed.

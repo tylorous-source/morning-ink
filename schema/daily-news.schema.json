@@ -43,6 +43,9 @@
         },
         "core_idea": { "type": "string", "description": "One sentence: the single main point." },
         "summary": { "type": "string", "description": "2 to 4 plain sentences for a reader in a rush." },
+        "category": { "type": ["string", "null"], "description": "One of World, UK, US, Politics, Business, Technology, Science, Environment, Health, Sport, Culture. Used for topic filters and alerts. May be missing in older files." },
+        "importance": { "type": ["integer", "null"], "minimum": 1, "maximum": 10, "description": "How much the story matters today (10 = most). Articles are already sorted by it. May be missing in older files." },
+        "summary_minutes": { "type": "integer", "minimum": 1, "description": "Time to read the summary. May be missing in older files." },
         "reading_minutes": { "type": "integer", "minimum": 1, "description": "Time to read the paragraphs, at about 230 words a minute." },
         "blue_words": {
           "type": "array",

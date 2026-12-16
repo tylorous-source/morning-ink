@@ -15,6 +15,7 @@ struct SettingsView: View {
     @AppStorage("hapticsOn") private var hapticsOn = true
     @AppStorage("hasSeenTour") private var hasSeenTour = false
     @State private var message: String?
+    @State private var alertsMessage: String?
 
     private var reminderTime: Binding<Date> {
         Binding {
@@ -35,6 +36,7 @@ struct SettingsView: View {
                 }
                 lookSection
                 reminderSection
+                alertsSection
                 topicsSection
                 feelSection
                 aboutSection
@@ -100,9 +102,50 @@ struct SettingsView: View {
         } header: {
             Text("Reminder")
         } footer: {
-            Text("A notification with a little riddle about the top story, so you want to find out more. It comes from this iPhone, so no server is needed.")
+            Text("A plain notification. When the day's news is already on your phone, it shows the top story's headline, word for word. It comes from this iPhone, so no server is needed.")
         }
         .listRowBackground(palette.card)
+    }
+
+    // MARK: Topic alerts
+
+    private var alertsSection: some View {
+        Section {
+            if store.allTopics.isEmpty {
+                Text("Topics appear here once stories have loaded.")
+                    .font(.footnote)
+                    .foregroundStyle(palette.muted)
+            }
+            ForEach(store.allTopics, id: \.self) { topic in
+                Toggle(isOn: Binding(
+                    get: { library.isFollowed(topic) },
+                    set: { on in Task { await follow(topic, on) } }
+                )) {
+                    Label(topic, systemImage: TopicChip.symbol(for: topic))
+                }
+            }
+            if let alertsMessage {
+                Label(alertsMessage, systemImage: "exclamationmark.triangle")
+                    .font(.footnote)
+                    .foregroundStyle(.orange)
+            }
+        } header: {
+            Text("Alerts for topics")
+        } footer: {
+            Text("Get a notification with the headline when a new story arrives in a topic you switch on. Your iPhone checks for news in the background a few times a day, so an alert can come a few hours after the story is out.")
+        }
+        .listRowBackground(palette.card)
+    }
+
+    private func follow(_ topic: String, _ on: Bool) async {
+        if on && !(await TopicAlerts.askPermission()) {
+            alertsMessage = "Notifications are off for Sunrise Press. To allow them, open the iPhone's Settings app, tap Notifications, then Sunrise Press."
+            return
+        }
+        alertsMessage = nil
+        library.setFollowed(topic, on)
+        // Stories already in today's edition don't need an alert.
+        await TopicAlerts.check(store.edition, library: library, notify: false)
     }
 
     // MARK: Topics
@@ -183,9 +226,7 @@ struct SettingsView: View {
             message = nil
             return
         }
-        let top = store.edition.flatMap { library.visible($0.articles).first }
-        let hint = (top != nil && !library.isRead(top!)) ? top : nil
-        if await Reminder.schedule(atMinutes: reminderMinutes, hintFrom: hint) {
+        if await Reminder.update(store: store, library: library) {
             message = nil
         } else {
             reminderOn = false

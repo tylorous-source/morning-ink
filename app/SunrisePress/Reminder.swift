@@ -3,18 +3,20 @@ import UserNotifications
 
 /// The daily reminder. Nothing comes from a server: the iPhone itself shows it.
 ///
-/// The app sets up the next two weeks of reminders each time you open it.
-/// The next one carries a riddle-style hint about the newest top story
-/// (if you haven't read it yet). The others say something general, because
-/// the phone can't know tomorrow's news in advance.
+/// The app sets up the next two weeks of reminders each time you open it
+/// (and when it checks for news in the background). A reminder only names a
+/// story when the phone already has that day's edition: then it shows the top
+/// story's real headline, word for word. Otherwise it simply says it's time
+/// for the news. No teasers or guessing games: you always know what you'll get.
 enum Reminder {
     private static let prefix = "sunrise-press-daily-"
     private static let days = 14
 
     /// Asks permission (the first time) and sets the reminders.
+    /// `edition` is the newest edition on the phone, if any.
     /// Returns false if notifications aren't allowed.
     @discardableResult
-    static func schedule(atMinutes minutes: Int, hintFrom topStory: Article?) async -> Bool {
+    static func schedule(atMinutes minutes: Int, edition: Edition?, topStory: Article?) async -> Bool {
         let center = UNUserNotificationCenter.current()
         let allowed = (try? await center.requestAuthorization(options: [.alert, .sound])) ?? false
         guard allowed else { return false }
@@ -23,19 +25,20 @@ enum Reminder {
 
         let calendar = Calendar.current
         var day = calendar.startOfDay(for: Date())
-        var usedHint = false
         for number in 0..<(days + 1) {
             guard let when = calendar.date(bySettingHour: minutes / 60, minute: minutes % 60, second: 0, of: day) else { continue }
             day = calendar.date(byAdding: .day, value: 1, to: day) ?? day
             if when <= Date() { continue }
 
             let content = UNMutableNotificationContent()
-            content.title = "Your Sunrise Press is ready"
-            if let topStory, !usedHint {
-                content.body = riddle(for: topStory)
-                usedHint = true
+            content.title = "Sunrise Press"
+            // Editions are named by their UTC date. Only name the top story
+            // if this reminder goes off on that edition's day.
+            if let edition, let topStory, utcDay(when) == edition.date {
+                content.subtitle = "Top story"
+                content.body = topStory.title
             } else {
-                content.body = "A fresh edition is waiting. Can you guess today's top story?"
+                content.body = "Time for today's news."
             }
             content.sound = .default
 
@@ -46,6 +49,23 @@ enum Reminder {
         return true
     }
 
+    /// Keeps the next two weeks of reminders set, if the reminder is on.
+    /// If you haven't read the newest top story yet, the reminder on that
+    /// edition's day shows its headline. Returns false if notifications aren't allowed.
+    @MainActor
+    @discardableResult
+    static func update(store: NewsStore, library: Library) async -> Bool {
+        guard UserDefaults.standard.bool(forKey: "reminderOn") else { return true }
+        let minutes = UserDefaults.standard.object(forKey: "reminderMinutes") as? Int ?? 20 * 60
+        let edition = store.origin == .sample ? nil : store.edition
+        var top: Article?
+        if let edition {
+            top = Relevance.ranked(library.visible(edition.articles), for: library).first
+        }
+        if let read = top, library.isRead(read) { top = nil }
+        return await schedule(atMinutes: minutes, edition: edition, topStory: top)
+    }
+
     static func cancelAll() async {
         let center = UNUserNotificationCenter.current()
         let pending = await center.pendingNotificationRequests()
@@ -53,45 +73,69 @@ enum Reminder {
         center.removePendingNotificationRequests(withIdentifiers: ours)
     }
 
-    /// A hint about the story's topic that doesn't give the story away.
-    static func riddle(for article: Article) -> String {
-        let topic = article.topic.lowercased()
-        let hints: [(String, String)] = [
-            ("science", "Today's top story would make a scientist very curious. Can you guess what it is?"),
-            ("environment", "Today's top story is about our planet. What do you think is happening?"),
-            ("climate", "Today's top story is about the weather of the whole world. Any guesses?"),
-            ("world", "Today's top story comes from far away. Can you guess where?"),
-            ("politic", "Someone powerful is in the headlines. Can you guess who?"),
-            ("business", "Today's top story is about money. Up, down, or sideways?"),
-            ("money", "Today's top story is about money. Up, down, or sideways?"),
-            ("tech", "Today's top story is about a clever gadget or app. Any guesses?"),
-            ("sport", "Someone won and someone lost. Find out who in today's top story."),
-            ("football", "Someone won and someone lost. Find out who in today's top story."),
-            ("culture", "Today's top story comes from the world of art and entertainment. Any guesses?"),
-            ("film", "Today's top story comes from the big screen. Can you guess it?"),
-            ("music", "Today's top story has a beat to it. Can you guess what it is?"),
-            ("books", "Today's top story starts on a page. Any guesses?"),
-            ("health", "Today's top story is about the human body. Can you guess what it is?"),
-            ("education", "Today's top story starts in a classroom. Any guesses?"),
-            ("uk news", "Today's top story comes from Britain. Can you guess what happened?"),
-            ("us news", "Today's top story comes from America. Can you guess what happened?"),
-        ]
-        for (key, hint) in hints where topic.contains(key) {
-            return hint
-        }
-        if let clue = article.blueWords.first?.word {
-            return "Today's clue is the word “\(clue)”. Can you guess the top story?"
-        }
-        return "Today's top story has a surprise in it. Can you guess what it is?"
+    static func utcDay(_ date: Date) -> String {
+        let formatter = DateFormatter()
+        formatter.locale = Locale(identifier: "en_US_POSIX")
+        formatter.timeZone = TimeZone(identifier: "UTC")
+        formatter.dateFormat = "yyyy-MM-dd"
+        return formatter.string(from: date)
     }
 }
 
-/// Shows the reminder as a banner even when the app is open.
-final class NotificationDelegate: NSObject, UNUserNotificationCenterDelegate {
-    static let shared = NotificationDelegate()
+/// Alerts for topics you follow ("Technology", "Science"…).
+///
+/// A free, self-installed app can't receive instant pushes from a server
+/// (that needs Apple's paid developer account). So the iPhone checks for a new
+/// edition in the background a few times a day, when iOS allows it, and shows
+/// an alert with the real headline if there's a new story in a topic you follow.
+/// It can come a few hours after the story is published.
+@MainActor
+enum TopicAlerts {
+    private static let alertedKey = "topicAlertsSent"
 
-    func userNotificationCenter(_ center: UNUserNotificationCenter,
-                                willPresent notification: UNNotification) async -> UNNotificationPresentationOptions {
-        [.banner, .sound]
+    /// Story ids we've already told you about (kept for about a month).
+    private static var alerted: [String] {
+        get { UserDefaults.standard.stringArray(forKey: alertedKey) ?? [] }
+        set { UserDefaults.standard.set(Array(newValue.suffix(400)), forKey: alertedKey) }
+    }
+
+    /// Asks permission to show alerts. Returns false if not allowed.
+    static func askPermission() async -> Bool {
+        (try? await UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound])) ?? false
+    }
+
+    /// Looks at the edition for new stories in followed topics.
+    /// With `notify` false (the app is open, so you can see them already)
+    /// it only remembers them, so you won't get an alert for them later.
+    static func check(_ edition: Edition?, library: Library, notify: Bool) async {
+        guard let edition, !library.followedTopics.isEmpty else { return }
+        // Don't alert about an old edition (for example after a long time offline).
+        if let day = DayString.date(edition.date), Date().timeIntervalSince(day) > 2 * 86_400 { return }
+
+        var sent = alerted
+        let fresh = Relevance.ranked(library.visible(edition.articles), for: library).filter {
+            library.isFollowed($0.topic) && !sent.contains($0.id) && !library.isRead($0)
+        }
+        guard !fresh.isEmpty else { return }
+        sent += fresh.map(\.id)
+        alerted = sent
+        guard notify else { return }
+
+        // One alert per topic, with that topic's most important new headline.
+        var topicsDone = Set<String>()
+        for article in fresh where !topicsDone.contains(article.topic) {
+            topicsDone.insert(article.topic)
+            let count = fresh.filter { $0.topic == article.topic }.count
+
+            let content = UNMutableNotificationContent()
+            content.title = article.topic
+            content.subtitle = count > 1 ? "\(count) new stories" : "New story"
+            content.body = article.title
+            content.sound = .default
+            content.threadIdentifier = "topic-\(article.topic)"
+            let request = UNNotificationRequest(identifier: "sunrise-press-topic-\(article.id)",
+                                                content: content, trigger: nil)
+            try? await UNUserNotificationCenter.current().add(request)
+        }
     }
 }

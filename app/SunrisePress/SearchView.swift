@@ -61,6 +61,7 @@ struct SearchView: View {
                     StoryCard(article: article, isRead: library.isRead(article))
                 }
                 .buttonStyle(PressableStyle())
+                .storyMenu(article)
             }
         }
     }
@@ -140,11 +141,12 @@ struct EditionView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 14) {
                 if let edition {
-                    ForEach(library.visible(edition.articles)) { article in
+                    ForEach(Relevance.ranked(library.visible(edition.articles), for: library)) { article in
                         NavigationLink(value: article) {
                             StoryCard(article: article, isRead: library.isRead(article))
                         }
                         .buttonStyle(PressableStyle())
+                        .storyMenu(article)
                     }
                 } else {
                     ContentUnavailableView("Not available", systemImage: "calendar.badge.exclamationmark")

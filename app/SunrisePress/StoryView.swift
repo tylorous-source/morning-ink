@@ -25,8 +25,8 @@ struct StoryView: View {
                 header
 
                 Picker("Show", selection: $mode.animation(.easeInOut(duration: 0.2))) {
-                    Text("Summary").tag(Mode.summary)
-                    Text(article.fullText ? "Full article" : "Excerpt").tag(Mode.full)
+                    Text("Summary · \(article.summaryReadMinutes) min").tag(Mode.summary)
+                    Text(article.fullText ? "Full · \(article.fullReadMinutes) min" : "Excerpt").tag(Mode.full)
                 }
                 .pickerStyle(.segmented)
 
@@ -40,6 +40,7 @@ struct StoryView: View {
                 .tint(palette.blueWord)
 
                 originalLink
+                shareRow
                 legend
                 relatedPart
             }
@@ -122,13 +123,11 @@ struct StoryView: View {
             }
             .accessibilityLabel(library.isSaved(article) ? "Remove from Saved" : "Save")
 
-            if let link = article.link {
-                ShareLink(item: link) {
-                    Image(systemName: "square.and.arrow.up")
-                        .foregroundStyle(palette.ink)
-                }
-                .accessibilityLabel("Share link")
+            ShareStoryButton(article: article) {
+                Image(systemName: "square.and.arrow.up")
+                    .foregroundStyle(palette.ink)
             }
+            .accessibilityLabel("Share")
         }
     }
 
@@ -249,6 +248,18 @@ struct StoryView: View {
         }
     }
 
+    /// A clear Share button at the end of the story, where people decide to pass it on.
+    private var shareRow: some View {
+        ShareStoryButton(article: article) {
+            Label("Share this story", systemImage: "square.and.arrow.up")
+                .font(.subheadline.weight(.semibold))
+                .foregroundStyle(palette.accent)
+                .frame(maxWidth: .infinity)
+                .padding(.vertical, 12)
+                .background(palette.accent.opacity(0.12), in: Capsule())
+        }
+    }
+
     private var legend: some View {
         HStack(spacing: 18) {
             HStack(spacing: 6) {
@@ -273,7 +284,7 @@ struct StoryView: View {
 
     @ViewBuilder
     private var relatedPart: some View {
-        let related = store.related(to: article)
+        let related = library.visible(store.related(to: article))
         if !related.isEmpty {
             VStack(alignment: .leading, spacing: 12) {
                 SectionLabel(text: "Related stories")
