@@ -12,7 +12,8 @@ struct HomeView: View {
     @State private var readerStories: [PeopleStory] = []
 
     private var todays: [Article] {
-        library.visible(store.edition?.articles ?? [])
+        // Your favourite topics first (learned from what you read, save and like).
+        library.personalised(library.visible(store.edition?.articles ?? []))
     }
 
     private var shown: [Article] {

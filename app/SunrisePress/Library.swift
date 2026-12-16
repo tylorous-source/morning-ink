@@ -12,6 +12,9 @@ final class Library {
     private(set) var hiddenTopics: Set<String> = []
     private(set) var streak = 0
     private(set) var lastReadDay: String?
+    /// How much you like each topic: reading +1, saving +2, liking +3.
+    /// Your favourite topics go to the front of Home. Kept only on this iPhone.
+    private(set) var topicScores: [String: Int] = [:]
 
     private struct Snapshot: Codable {
         var saved: [Article]
@@ -20,6 +23,7 @@ final class Library {
         var hiddenTopics: [String]
         var streak: Int
         var lastReadDay: String?
+        var topicScores: [String: Int]?
     }
 
     private var file: URL {
@@ -37,11 +41,13 @@ final class Library {
         hiddenTopics = Set(snapshot.hiddenTopics)
         streak = snapshot.streak
         lastReadDay = snapshot.lastReadDay
+        topicScores = snapshot.topicScores ?? [:]
     }
 
     private func persist() {
         let snapshot = Snapshot(saved: saved, liked: liked, readIDs: Array(readIDs),
-                                hiddenTopics: Array(hiddenTopics), streak: streak, lastReadDay: lastReadDay)
+                                hiddenTopics: Array(hiddenTopics), streak: streak, lastReadDay: lastReadDay,
+                                topicScores: topicScores)
         if let data = try? JSONEncoder.news.encode(snapshot) {
             try? data.write(to: file, options: .atomic)
         }
@@ -56,6 +62,7 @@ final class Library {
             saved.remove(at: index)
         } else {
             saved.insert(article, at: 0)
+            topicScores[article.topic, default: 0] += 2
         }
         persist()
     }
@@ -69,6 +76,7 @@ final class Library {
             liked.remove(at: index)
         } else {
             liked.insert(article, at: 0)
+            topicScores[article.topic, default: 0] += 3
         }
         persist()
     }
@@ -79,6 +87,9 @@ final class Library {
 
     /// Called when a story is opened. Also keeps the reading streak going.
     func markRead(_ article: Article) {
+        if !readIDs.contains(article.id) {
+            topicScores[article.topic, default: 0] += 1
+        }
         readIDs.insert(article.id)
         let today = DayString.today
         if lastReadDay != today {
@@ -111,5 +122,23 @@ final class Library {
 
     func visible(_ articles: [Article]) -> [Article] {
         articles.filter { !hiddenTopics.contains($0.topic) }
+    }
+
+    /// Puts stories from your favourite topics first, like a social feed.
+    /// Stories with the same score keep the edition's own order.
+    func personalised(_ articles: [Article]) -> [Article] {
+        articles.enumerated()
+            .sorted { a, b in
+                let scoreA = topicScores[a.element.topic] ?? 0
+                let scoreB = topicScores[b.element.topic] ?? 0
+                return scoreA != scoreB ? scoreA > scoreB : a.offset < b.offset
+            }
+            .map(\.element)
+    }
+
+    /// Starts the "favourite topics" learning again from nothing.
+    func resetTopicScores() {
+        topicScores = [:]
+        persist()
     }
 }

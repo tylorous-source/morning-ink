@@ -114,6 +114,13 @@ struct SettingsView: View {
                     .font(.footnote)
                     .foregroundStyle(palette.muted)
             }
+            if !library.topicScores.isEmpty {
+                Button {
+                    library.resetTopicScores()
+                } label: {
+                    Label("Forget my favourite topics", systemImage: "arrow.counterclockwise")
+                }
+            }
             ForEach(store.allTopics, id: \.self) { topic in
                 Toggle(topic, isOn: Binding(
                     get: { !library.isHidden(topic) },
@@ -123,7 +130,7 @@ struct SettingsView: View {
         } header: {
             Text("Topics to show")
         } footer: {
-            Text("Switch off a topic to hide its stories everywhere in the app.")
+            Text("Switch off a topic to hide its stories everywhere in the app. Topics you read, save and like most move to the front of Home. This is worked out only on your iPhone.")
         }
         .listRowBackground(palette.card)
     }
