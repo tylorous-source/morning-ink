@@ -1,0 +1,279 @@
+{
+  "guardian:world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk": {
+    "core_idea": "Europe's protected nature areas are now much more likely to burn than 20 years ago, because of abandoned farmland, dried-out land and a hotter climate.",
+    "summary": "A Guardian analysis found that nearly a third of the land burned in Europe from 2020 to 2025 was inside conservation areas, up from 13% in the early 2000s. Experts say fewer farmers and grazing animals let dry plant matter build up, much protected land was drained long ago, and climate change brings hotter, drier fire weather. Rewilding supporters argue that bringing back wild grazing animals, rewetting land and mixing forests would lower the risk, rather than paying to revive old farming.",
+    "blue_words": [
+      {
+        "word": "biodiversity",
+        "definition": "the variety of plant and animal life in a place"
+      },
+      {
+        "word": "fuel load",
+        "definition": "the amount of dry plant material that can burn in a fire"
+      },
+      {
+        "word": "rewilding",
+        "definition": "letting land return to a natural state, often by bringing back wild animals"
+      },
+      {
+        "word": "monocultural",
+        "definition": "made up of just one kind of plant or tree"
+      },
+      {
+        "word": "depopulation",
+        "definition": "people moving away so an area has fewer residents"
+      },
+      {
+        "word": "hectares",
+        "definition": "a unit of land area; one hectare is 10,000 square metres"
+      },
+      {
+        "word": "biomass",
+        "definition": "the total amount of living or once-living plant material"
+      }
+    ],
+    "yellow_parts": [
+      "Areas protected for wildlife and biodiversity across Europe are more than twice as likely to burn as they were two decades ago, with nature-rich ecosystems disproportionately affected by wildfires in recent years.",
+      "Nearly a third of the area that burned between 2020 and 2025 was inside Europe’s conservation areas, according to a Guardian analysis of wildfire data.",
+      "Rural depopulation means flammable vegetation – or “fuel load”, as it is usually known – accumulates in some areas, while the hotter and drier conditions caused by the climate crisis are increasing the risk that fires spread rapidly and burn with greater intensity.",
+      "Conservation land comprises 20% of Europe’s natural land but accounted for 30% of the area burned since 2020."
+    ]
+  },
+  "guardian:environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists": {
+    "core_idea": "A study found that heatwave temperatures can make male zebrafish temporarily sterile, which scientists say is a warning for human male fertility as the world heats up.",
+    "summary": "Researchers at the University of East Anglia kept one group of zebrafish in normal water and another in hotter water for two weeks. The males' testes showed heavy genetic damage and stopped making sperm, while females used natural defences to protect their DNA. The scientists say similar fertility genes exist in humans, so people who can't escape extreme heat could be at risk.",
+    "blue_words": [
+      {
+        "word": "sterile",
+        "definition": "unable to have offspring"
+      },
+      {
+        "word": "genomes",
+        "definition": "the full set of an organism's genes"
+      },
+      {
+        "word": "extrapolate",
+        "definition": "to use known results to make a guess about something similar"
+      },
+      {
+        "word": "jumping genes",
+        "definition": "bits of DNA that can move around and cause mutations"
+      },
+      {
+        "word": "mutations",
+        "definition": "changes in DNA"
+      },
+      {
+        "word": "small RNAs",
+        "definition": "tiny molecules in cells that can block harmful genetic activity"
+      }
+    ],
+    "yellow_parts": [
+      "Heatwaves can render male zebrafish sterile, according to researchers who say their findings are a warning about the fertility of humans in a rapidly heating world.",
+      "Females, the study finds, are better able to protect their DNA, while males are more vulnerable to heat-related genetic damage.",
+      "“Females are much more resilient, whereas the males shut down and temporarily stop producing sperm,” said the lead author Dr Alice Godden."
+    ]
+  },
+  "guardian:technology/2026/dec/16/ai-hacking-australia-cyber-attacks-explained": {
+    "core_idea": "AI tools are helping hackers attack faster and at greater scale, and experts warn AI may soon break the encryption that now protects data like credit card details.",
+    "summary": "A wave of cyber-attacks has hit Australia, and the government and security experts are blaming AI tools that let attackers find weak spots very quickly. Encryption has so far kept things like card details safe, but tech companies say AI could break current encryption sooner than expected, so organisations are being urged to upgrade. Experts say there is no quick fix beyond strong security basics, and Australia's prime minister will hold a national cabinet meeting next week.",
+    "blue_words": [
+      {
+        "word": "agentic frameworks",
+        "definition": "software that uses several AI agents working on their own to carry out tasks"
+      },
+      {
+        "word": "encryption",
+        "definition": "scrambling data so only someone with the key can read it"
+      },
+      {
+        "word": "quantum computing",
+        "definition": "a new kind of very powerful computer still being developed"
+      },
+      {
+        "word": "cryptography",
+        "definition": "the science of keeping information secret with codes"
+      },
+      {
+        "word": "guardrails",
+        "definition": "rules or limits meant to keep something safe"
+      },
+      {
+        "word": "credentials",
+        "definition": "login details such as usernames and passwords"
+      },
+      {
+        "word": "threat actor",
+        "definition": "a person or group carrying out a cyber-attack"
+      }
+    ],
+    "yellow_parts": [
+      "As disruptive as the incidents have been, industry and experts are warning the current outages may pale in comparison with the security turmoil posed by developing threats to encryption technology, which could unlock previously inaccessible data, such as credit card details.",
+      "“Attackers are now using offensive agentic frameworks, and the volume of activity we track is doubling week on week.",
+      "Leading tech companies now indicate such encryption-breaking advancements could be done by AI, long before quantum computing becomes a reality. This adjusted timeline means companies are now being asked to speed up their plans for more advanced cryptography technology to replace current systems, as the ACSC already advised.",
+      "Winterford said there was no quick-fix solution to the issues being experienced by businesses, and anyone trying to sell a single tool to fix it should be ignored."
+    ]
+  },
+  "guardian:australia-news/2026/dec/16/anthony-albanese-calls-national-cabinet-meeting-amid-cyber-attack-crisis": {
+    "core_idea": "Prime Minister Anthony Albanese will call a national cabinet meeting next week about AI and the wave of cyber-attacks hitting Australian organisations.",
+    "summary": "Speaking from the G20 in Miami, Albanese said AI cannot simply be switched off but needs rules and guardrails. More organisations reported attacks, including Legal Aid NSW, where a staff member fell for a phishing call, plus NSW police, Austin Health and Origin. Police say criminals use AI to try tricks hundreds of times a minute, and the Greens called Albanese's support for Trump's stance on AI reckless.",
+    "blue_words": [
+      {
+        "word": "national cabinet",
+        "definition": "a meeting of the prime minister with the leaders of Australia's states and territories"
+      },
+      {
+        "word": "guardrails",
+        "definition": "rules or limits meant to keep something safe"
+      },
+      {
+        "word": "phishing",
+        "definition": "tricking someone into giving away access or information by pretending to be someone trusted"
+      },
+      {
+        "word": "exfiltration",
+        "definition": "secretly copying data out of a system"
+      },
+      {
+        "word": "virtual private server",
+        "definition": "a rented computer space on the internet that someone controls remotely"
+      },
+      {
+        "word": "weaponise",
+        "definition": "to turn something into a tool for attack"
+      }
+    ],
+    "yellow_parts": [
+      "Anthony Albanese will hold a meeting of the nation’s leaders to discuss artificial intelligence and the crippling cyber-attacks affecting Australia’s largest organisations.",
+      "Legal Aid NSW experienced a major cyber incident after a member of staff answered a phishing call from someone impersonating an IT worker, the agency revealed.",
+      "At least 30 companies and organisations have reported breaches due to cyber-attacks in the past two weeks, while government departments from different states have also been affected."
+    ]
+  },
+  "guardian:world/2026/dec/16/pike-river-mine-disaster-new-zealand-29-manslaughter-charges-ntwnfb": {
+    "core_idea": "New Zealand police have charged one person with 29 counts of manslaughter over the 2010 Pike River mine explosion, 16 years after it happened.",
+    "summary": "The 2010 blast killed 29 workers and was New Zealand's worst mining disaster in 100 years, but no one had been charged until now. Police reopened the case in 2018 and found new evidence about the cause after re-entering the mine tunnel. The accused person, whose name is suppressed for now, lives overseas and extradition is under way; the families who campaigned for years say they are elated.",
+    "blue_words": [
+      {
+        "word": "manslaughter",
+        "definition": "the crime of killing someone without planning to"
+      },
+      {
+        "word": "interim name suppression",
+        "definition": "a temporary court order keeping a person's name secret"
+      },
+      {
+        "word": "drift",
+        "definition": "a mining tunnel"
+      },
+      {
+        "word": "Extradition",
+        "definition": "sending an accused person from one country to another to face trial"
+      },
+      {
+        "word": "royal commission of inquiry",
+        "definition": "a high-level official investigation set up by the government"
+      },
+      {
+        "word": "methane",
+        "definition": "a gas that can explode in mines"
+      }
+    ],
+    "yellow_parts": [
+      "New Zealand police have laid 29 manslaughter charges against an individual over the Pike River mine disaster, one of the country’s worst mining tragedies, after a complex, eight-year investigation.",
+      "Until now, no one has been charged in connection to the deaths.",
+      "In the 48 days leading up to the disaster, workers had reported explosive levels of methane 21 times.",
+      "Extradition proceedings are now under way for the defendant, and it was unlikely anyone else would face charges, Chambers said."
+    ]
+  },
+  "guardian:technology/2026/dec/11/australia-cyber-attacks-everything-we-know-so-far-on-data-hacking-crisis": {
+    "core_idea": "A wave of cyber-attacks on at least 30 Australian businesses and several government bodies has exposed the personal data of tens of millions of people.",
+    "summary": "Since early December, hackers have hit companies including Woolworths, Australia Post, Bunnings and Monash IVF, plus government departments, Tafe NSW and Legal Aid NSW. Woolworths, with up to 14 million customers affected, had its website shut down after a second attack and is losing about $30m a day. The government has warned banks to move to stronger encryption, and the prime minister will hold a national cabinet meeting next week.",
+    "blue_words": [
+      {
+        "word": "dark web",
+        "definition": "a hidden part of the internet often used to sell stolen data"
+      },
+      {
+        "word": "post-quantum cryptography",
+        "definition": "new ways of encrypting data designed to resist very powerful future computers"
+      },
+      {
+        "word": "class action",
+        "definition": "a lawsuit brought by a large group of people together"
+      },
+      {
+        "word": "cybercriminals",
+        "definition": "people who commit crimes using computers"
+      },
+      {
+        "word": "unauthorised access",
+        "definition": "getting into a system or data without permission"
+      }
+    ],
+    "yellow_parts": [
+      "A wave of cyber-attacks targeting at least 30 Australian businesses and organisations, a number of government departments, and NSW police in recent weeks has exposed the personal data of tens of millions of Australians.",
+      "The supermarket giant, Woolworths, first notified the public on 4 December that cybercriminals had hacked its customer database, compromising the personal details of up to 14 million Australian customers, including Everyday Rewards members.",
+      "Woolworths is losing an estimated $30m a day as online shoppers go elsewhere and disrupted logistics hamper inventory levels."
+    ]
+  },
+  "bbc:cqdjvv8zgrzdo": {
+    "core_idea": "Twelve women have made new sexual misconduct claims against West Ham co-owner David Sullivan, which he denies.",
+    "summary": "Twelve women have accused billionaire businessman and West Ham co-owner David Sullivan of sexual abuse and predatory behaviour. He denies the claims.",
+    "blue_words": [
+      {
+        "word": "predatory",
+        "definition": "acting to take advantage of or harm others"
+      }
+    ],
+    "yellow_parts": [
+      "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies."
+    ]
+  },
+  "bbc:cmwy943w1dryo": {
+    "core_idea": "The UK prime minister's office has started an inquiry after a memo from the UK ambassador about Trump was leaked.",
+    "summary": "The Times reported details of a memo sent to Prime Minister Andy Burnham by the UK's ambassador in Washington. Downing Street has launched an inquiry into how it leaked.",
+    "blue_words": [
+      {
+        "word": "memo",
+        "definition": "a short official note sent within an organisation"
+      },
+      {
+        "word": "ambassador",
+        "definition": "a country's top official representative in another country"
+      }
+    ],
+    "yellow_parts": [
+      "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador."
+    ]
+  },
+  "bbc:cqkgr5yeze9po": {
+    "core_idea": "Trump closed the G20 summit in Miami saying Putin wants a deal on Ukraine but Zelensky does not.",
+    "summary": "The two-day G20 summit at Trump's Miami golf resort has ended. The war in Ukraine dominated the talks, while there was little progress on rules for AI.",
+    "blue_words": [
+      {
+        "word": "summit",
+        "definition": "a meeting of world leaders"
+      },
+      {
+        "word": "regulation",
+        "definition": "official rules controlling something"
+      }
+    ],
+    "yellow_parts": [
+      "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation."
+    ]
+  },
+  "bbc:cqze74l94p3ko": {
+    "core_idea": "Trump has agreed to answer questions under oath in his defamation lawsuit against the BBC.",
+    "summary": "Lawyers reached an agreement on Tuesday for Trump to give sworn evidence in his defamation case against the BBC. He is expected to sit for this from 19 January.",
+    "blue_words": [
+      {
+        "word": "deposition",
+        "definition": "answering lawyers' questions under oath before a trial"
+      }
+    ],
+    "yellow_parts": [
+      "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday."
+    ]
+  }
+}
