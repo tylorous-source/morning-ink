@@ -71,11 +71,6 @@ struct ReaderRoot: View {
             HomeView()
                 .tabItem { Label("Home", systemImage: "sunrise") }
                 .tag(0)
-            if Server.shared.isConfigured {
-                PeopleView()
-                    .tabItem { Label("People", systemImage: "person.2") }
-                    .tag(4)
-            }
             SearchView()
                 .tabItem { Label("Search", systemImage: "magnifyingglass") }
                 .tag(1)

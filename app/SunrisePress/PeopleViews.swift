@@ -68,95 +68,16 @@ struct LikeCount: View {
     }
 }
 
-// MARK: - The "From the people" tab
+// MARK: - Reader story cards
 
-struct PeopleView: View {
-    @Environment(Account.self) private var account
-    @Environment(PublicLikes.self) private var likes
-    @Environment(\.palette) private var palette
-
-    @State private var stories: [PeopleStory] = []
-    @State private var problem: String?
-    @State private var loading = false
-    @State private var showSignIn = false
-
-    var body: some View {
-        NavigationStack {
-            ScrollView {
-                VStack(alignment: .leading, spacing: 16) {
-                    VStack(alignment: .leading, spacing: 6) {
-                        SectionLabel(text: "By the people, for the people")
-                        Text("From the people")
-                            .font(palette.logo)
-                            .foregroundStyle(palette.ink)
-                        Text("Stories written by Sunrise Press readers. Each one is checked before it's published.")
-                            .font(.subheadline)
-                            .foregroundStyle(palette.muted)
-                    }
-                    .padding(.top, 12)
-
-                    if let problem {
-                        NoticeBanner(text: problem, systemImage: "wifi.exclamationmark", tint: .orange)
-                    }
-                    if !account.isSignedIn {
-                        Button { showSignIn = true } label: {
-                            NoticeBanner(text: "Sign in to like and report stories.", systemImage: "person.crop.circle")
-                        }
-                        .buttonStyle(.plain)
-                    }
-
-                    if stories.isEmpty && loading {
-                        ProgressView().frame(maxWidth: .infinity).padding(.top, 60)
-                    } else if stories.isEmpty {
-                        ContentUnavailableView("No stories yet", systemImage: "person.2",
-                                               description: Text("Stories from readers will appear here."))
-                            .padding(.top, 30)
-                    }
-
-                    ForEach(stories) { story in
-                        NavigationLink(value: story) {
-                            PeopleStoryCard(story: story,
-                                            likeCount: likes.count(story.item),
-                                            liked: likes.isLiked(story.item))
-                        }
-                        .buttonStyle(PressableStyle())
-                    }
-                }
-                .padding(.horizontal, 16)
-                .padding(.bottom, 32)
-            }
-            .scrollIndicators(.hidden)
-            .background(palette.background.ignoresSafeArea())
-            .toolbar(.hidden, for: .navigationBar)
-            .navigationDestination(for: PeopleStory.self) { story in
-                PeopleStoryView(storyID: story.id)
-            }
-            .refreshable { await load() }
-            .task { await load() }
-            .sheet(isPresented: $showSignIn) { SignInView() }
-        }
-    }
-
-    private func load() async {
-        loading = true
-        defer { loading = false }
-        do {
-            stories = try await Server.shared.peopleFeed()
-            problem = nil
-            await likes.load(stories.map(\.item))
-        } catch {
-            problem = error.localizedDescription
-        }
-    }
-}
-
-/// A card in the "From the people" list.
+/// A reader-written story card (Home and Write).
 struct PeopleStoryCard: View {
     @Environment(\.palette) private var palette
     let story: PeopleStory
     var likeCount = 0
     var liked = false
     var showStatus = false
+    var showTag = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
@@ -165,6 +86,14 @@ struct PeopleStoryCard: View {
                     .frame(height: 170)
             }
             VStack(alignment: .leading, spacing: 10) {
+                if showTag {
+                    HStack(spacing: 6) {
+                        Circle().fill(palette.accent).frame(width: 7, height: 7)
+                        Text("READER STORY · CHECKED").foregroundStyle(palette.accent)
+                    }
+                    .font(palette.label)
+                    .tracking(0.6)
+                }
                 HStack(spacing: 8) {
                     Avatar(userID: story.authorId, name: story.authorName, hasPhoto: story.authorHasPhoto, size: 24)
                     Text(story.authorName)
@@ -301,7 +230,7 @@ struct PeopleStoryView: View {
             }
 
             VStack(alignment: .leading, spacing: 12) {
-                Label("FROM THE PEOPLE", systemImage: "person.2.fill")
+                Label("READER STORY · CHECKED", systemImage: "person.fill.checkmark")
                     .font(palette.label)
                     .tracking(0.6)
                     .foregroundStyle(palette.accent)

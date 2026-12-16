@@ -3,7 +3,7 @@ import PhotosUI
 
 // MARK: - Publisher mode
 
-/// What you see in publisher mode: your stories, the review queue (editor only) and the people feed.
+/// What you see in publisher mode: your stories and the review queue (editor only).
 struct PublisherRoot: View {
     @Environment(Account.self) private var account
     @State private var tab = 0
@@ -18,9 +18,6 @@ struct PublisherRoot: View {
                     .tabItem { Label("Review", systemImage: "checkmark.seal") }
                     .tag(1)
             }
-            PeopleView()
-                .tabItem { Label("People", systemImage: "person.2") }
-                .tag(2)
         }
         .onChange(of: tab) { _, _ in Feedback.tap() }
     }

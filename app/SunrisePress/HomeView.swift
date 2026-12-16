@@ -4,9 +4,12 @@ import SwiftUI
 struct HomeView: View {
     @Environment(NewsStore.self) private var store
     @Environment(Account.self) private var account
+    @Environment(PublicLikes.self) private var likes
     @Environment(Library.self) private var library
     @Environment(\.palette) private var palette
     @State private var topic: String? = nil   // nil = all topics
+    /// Stories written by readers that passed the check. Shown under the news.
+    @State private var readerStories: [PeopleStory] = []
 
     private var todays: [Article] {
         library.visible(store.edition?.articles ?? [])
@@ -64,10 +67,17 @@ struct HomeView: View {
                     .ignoresSafeArea(edges: .top)
             }
             .background(palette.background.ignoresSafeArea())
-            .refreshable { await store.load() }
+            .refreshable {
+                await store.load()
+                await loadReaderStories()
+            }
+            .task { await loadReaderStories() }
             .toolbar(.hidden, for: .navigationBar)
             .navigationDestination(for: Article.self) { article in
                 StoryView(article: article)
+            }
+            .navigationDestination(for: PeopleStory.self) { story in
+                PeopleStoryView(storyID: story.id)
             }
         }
     }
@@ -102,6 +112,13 @@ struct HomeView: View {
             }
         }
         .padding(.top, 12)
+    }
+
+    private func loadReaderStories() async {
+        guard Server.shared.isConfigured,
+              let stories = try? await Server.shared.peopleFeed() else { return }
+        readerStories = Array(stories.prefix(20))
+        await likes.load(readerStories.map(\.item))
     }
 
     private func storyCountLine(_ edition: Edition) -> String {
@@ -157,6 +174,19 @@ struct HomeView: View {
                 ForEach(shown.dropFirst()) { article in
                     NavigationLink(value: article) {
                         StoryCard(article: article, isRead: library.isRead(article))
+                    }
+                    .buttonStyle(PressableStyle())
+                }
+            }
+
+            // Reader stories sit under the news, in "All" only (they have no topic).
+            if topic == nil {
+                ForEach(readerStories) { story in
+                    NavigationLink(value: story) {
+                        PeopleStoryCard(story: story,
+                                        likeCount: likes.count(story.item),
+                                        liked: likes.isLiked(story.item),
+                                        showTag: true)
                     }
                     .buttonStyle(PressableStyle())
                 }
