@@ -1,516 +1,533 @@
 {
   "schema_version": 1,
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T06:10:59Z",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T05:42:04Z",
   "model": "Claude (Morning Ink nightly task)",
   "articles": [
     {
-      "id": "guardian:environment/2026/dec/15/calls-for-burnham-covid-style-briefing-climate-crisis",
-      "source": "guardian",
-      "source_name": "The Guardian",
-      "section": "Environment",
-      "title": "Burnham urged to hold Covid-style briefing on scale of climate crisis",
-      "byline": "Pippa Neill Environment reporter",
-      "url": "https://www.theguardian.com/environment/2026/dec/15/calls-for-burnham-covid-style-briefing-climate-crisis",
-      "image_url": "https://media.guim.co.uk/76f9cf951e3029405318d7a197578ebef3ef54bb/477_0_3341_2673/500.jpg",
-      "published_at": "2026-12-15T06:00:14Z",
-      "full_text": true,
-      "paragraphs": [
-        "The government must “level with people” about the scale of the threat posed by climate and nature breakdown, MPs have said.",
-        "Seventy-five cross-party MPs have written to the prime minister calling on him to hold a Covid-style briefing on the threat posed by the climate and nature crisis.",
-        "This year is on track to be the hottest on record, with temperatures expected to finish at about 1.5C above preindustrial levels, while the Met Office has forecast 2027 to be even hotter.",
-        "This summer’s record-breaking climate crisis-induced heatwaves resulted in more than 5,200 heat-related deaths in England alone.",
-        "With large parts of England still in drought and the UK recording its worst harvest since records began, MPs want the government to be honest about the scale of the threat.",
-        "The letter cites the government’s own natural security assessment, prepared with the Joint Intelligence Committee, which concluded that every critical ecosystem, including the Amazon, was on a pathway to collapse, with direct consequences for the UK.",
-        "“We believe the best way to create space for the action urgently needed is a government briefing like those held during Covid-19, introduced by you [the prime minister] and delivered by independent experts – and broadcast across all major TV and radio networks,” the letter says.",
-        "The letter is coordinated by the team behind the People’s Emergency Briefing, a 50-minute film outlining the urgent threats that climate and nature breakdown poses to food security, the economy and public health. The film has so far been screened almost 7,000 times.",
-        "The film was created and crowdfunded by the team behind a “first-of-its-kind national emergency briefing” in November 2025. Nine experts gave stark assessments in Central Hall in Westminster of the scale of the changes needed in the UK to adapt to the rapidly changing climate and ecological landscape.",
-        "In Tuesday’s letter the Labour MP Richard Burgon said: “If we’re being honest, climate change is not just another problem, it’s the stage on which the future of humanity will be played out.",
-        "“I think the government really needs to level with people about the dangers of climate change and how we can act to protect people and limit the impact.”",
-        "Polling commissioned by the producers of the People’s Emergency Briefing found that nine out of 10 people felt motivated to act after watching it.",
-        "Burgon added: “Governments around the world, including our government, should not only be open and transparent, they should trust the public to have the information, and then trust that people will then make the decisions needed and support the action needed for the majority of humanity, including in this country.”",
-        "The Liberal Democrat MP Roz Savage, who hosted a debate last month about calls for the government to hold a televised climate and nature briefing, said she “passionately believes people need to be made aware of what’s going on so we can all do something to prepare for an uncertain future”.",
-        "During the debate, the climate minister Katie White said she agreed with the National Emergency Briefing team that we must be “honest with people about the risks posed by the climate and nature crisis”.",
-        "“People deserve to understand what is happening to our climate and nature and to feel part of the solution,” she said.",
-        "The government has been contacted for comment."
-      ],
-      "core_idea": "Seventy-five MPs want the prime minister to give a TV briefing, like those during Covid, about how serious the climate and nature crisis is.",
-      "summary": "Seventy-five MPs from different parties wrote to the prime minister asking for a Covid-style briefing on climate and nature, delivered by independent experts and shown on all major TV and radio channels. They point to a record-hot year, more than 5,200 heat deaths in England this summer, drought and the worst UK harvest on record. The letter also cites the government's own security assessment, which found every critical ecosystem is on a path to collapse. The government has been asked to comment.",
-      "reading_minutes": 2,
-      "blue_words": [
-        {
-          "word": "preindustrial",
-          "definition": "the time before factories and coal power, used as the baseline for measuring warming"
-        },
-        {
-          "word": "drought",
-          "definition": "a long period with too little rain"
-        },
-        {
-          "word": "Joint Intelligence Committee",
-          "definition": "the UK group that brings together spy and security agencies to assess threats"
-        },
-        {
-          "word": "ecosystem",
-          "definition": "a community of living things and the place they live in, working together"
-        },
-        {
-          "word": "crowdfunded",
-          "definition": "paid for by many people each giving small amounts of money"
-        },
-        {
-          "word": "cross-party",
-          "definition": "involving members of different political parties"
-        }
-      ],
-      "yellow_parts": [
-        "Seventy-five cross-party MPs have written to the prime minister calling on him to hold a Covid-style briefing on the threat posed by the climate and nature crisis.",
-        "This summer’s record-breaking climate crisis-induced heatwaves resulted in more than 5,200 heat-related deaths in England alone.",
-        "The letter cites the government’s own natural security assessment, prepared with the Joint Intelligence Committee, which concluded that every critical ecosystem, including the Amazon, was on a pathway to collapse, with direct consequences for the UK."
-      ]
-    },
-    {
-      "id": "guardian:world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster",
+      "id": "guardian:world/2026/dec/18/womens-shelters-afd-state-fear-funding",
       "source": "guardian",
       "source_name": "The Guardian",
       "section": "World news",
-      "title": "Saxony-Anhalt’s far-right government moves to exit German public broadcaster",
+      "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
       "byline": "Kate Connolly in Berlin",
-      "url": "https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster",
-      "image_url": "https://media.guim.co.uk/63be805408191f47018e4042fdab9297efb6260e/500_192_4340_3472/500.jpg",
-      "published_at": "2026-12-15T06:00:14Z",
+      "url": "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
+      "image_url": "https://media.guim.co.uk/0029dc91eed1d28ed1c388a3e38d85a4cc870e48/661_0_6630_5304/500.jpg",
+      "published_at": "2026-12-18T05:00:03Z",
       "full_text": true,
       "paragraphs": [
-        "The new far-right leaders of Saxony-Anhalt hope to start the process of withdrawing the east German state from the regional public broadcaster this week in a move the nationalist Alternative für Deutschland (AfD) wants to be repeated across the country.",
-        "The parliament of Saxony-Anhalt is scheduled to debate and vote on a motion filed last week by the AfD, which has taken power in the small eastern state under the former fragrance salesman Ulrich Siegmund, marking the first time a far-right party has headed a regional government in the country since 1945.",
-        "The motion recommends the establishment of ‌a commission to examine the legal and practical logistics around abolishing the agreement between Germany’s 16 federal states that regulates public service broadcasting.",
-        "The AfD in Saxony-Anhalt has promised to overhaul the areas of legislation in its power, including policing, domestic intelligence, the school system and the media. It has long described the public broadcaster as biased and during the campaign Siegmund vowed to “finally pull the plug on this woke, anti-German and manipulative influence”.",
-        "The motion is the first step towards the AfD’s election promise to get rid of the broadcast licenceö fee which funds Germany’s broadcasters. The monthly fee across Germany is €18.36 (£15.30) for every household, regardless of how many devices there are, and even if there is no TV or radio in the property. The AfD has long criticised the fee as a “forced tax”, winning popular support for its calls for it to be cut.",
-        "Siegmund has repeatedly accused the regional broadcaster, Mitteldeutscher Rundfunk (Central German Broadcasting or MDR), which serves Saxony-Anhalt and the neighbouring states of Saxony and Thuringia, of being partisan, economically reckless and oversized.",
-        "Related: Saying the quiet bit out loud: AfD’s blood-and-soil outbursts have not inhibited its rise to power",
-        "The party has said it would like to “cut it down to size”, in effect halving it, according to the AfD’s own wishes, or to replace it with what it has referred to as its own “Grundfunk” – a “basic broadcast service” and a play on the word Rundfunk or broadcaster.",
-        "Siegmund is expected to make a speech on public broadcasting this week before the vote in parliament.",
-        "The broadcaster has said it is prepared to take legal steps against the move. It faces a loss of €150m (£125m) a year if the withdrawal takes place.",
-        "In August, shortly before the state election in which the AfD clinched 44% of the vote, MDR launched a “blackout” campaign across its television, radio and online outlets to demonstrate what its audiences could experience if the AfD followed through on its threat.",
-        "The popular regional news magazine Sachsen Anhalt heute (Saxony-Anhalt today) was replaced by a black screen with white text reading: “As you can see, you see nothing.”",
-        "If the state parliament passes the motion, the termination could be expected to take effect on 31 December 2029.",
-        "As a minority government with 39 out of 83 seats, the AfD will need votes from another party or parties to pass the motion.",
-        "The tiny far-left BSW, the only party in the parliament which has not ruled out cooperating with the AfD, has indicated it will back the motion.",
-        "The BSW’s Thomas Schulze said on Monday ⁠the party supported public broadcasting “without reservation” but said the current form did not work. “An increasing number of people feel patronised or lectured to by public service broadcasters, rather than simply informed,” he told journalists in the state capital, Magdeburg.",
-        "“We view the termination of the interstate media treaties as a necessary step – a means to finally address long-overdue reforms ‌in a serious manner,” he added.",
-        "In large-scale demonstrations across Germany at the weekend in which participants expressed their dismay at the AfD’s gains in Saxony-Anhalt, much was made of the threat the party poses to the protection of media freedom.",
-        "Media representatives, trade unions and journalist bodies have signed petitions and threatened legal challenges. Mika Beuster, the head of the German Journalists’ Association (DJV), accused the AfD of “bringing an axe down on broadcasting” and deliberately seeking to undermine a pillar of democracy.",
-        "Tobias Rausch, the president of the Saxony-Anhalt parliament and the AfD’s media policy spokesperson, has said the proposed withdrawal from MDR would not happen quickly but would “send a signal”, predicting that a “basic broadcasting service” could be set up within two years. He said the lessons learned would be used to reshape other broadcasting structures across Germany if the AfD, which is now the strongest party in Germany, won the power to do so.",
-        "In response to the AfD’s move, more than 100 media organisations have signed the Leipzig Appeal for the Freedom and Independence of the Media, a declaration calling for free and independent media to be upheld. Its authors draw parallels between the present threat to media freedom and “the darkest chapters of German history” in the Nazi era, as well as the history of the communist GDR, when “political interference, conformity and propaganda” were used to “threaten and destroy freedom and human dignity”."
+        "Women’s shelters in the east German state of Saxony-Anhalt have said their futures remain in doubt despite its far-right premier appearing to reverse a plan to freeze their funding after a torrent of criticism and a warning he would be “a danger to women” if it went ahead.",
+        "Ulrich Siegmund, the new state leader for the Alternative für Deutschland (AfD), announced a budget freeze as soon as the party came to power last week. Police and schools would be exempt, but not Saxony-Anhalt’s 19 shelters for women and children fleeing violence, the party indicated.",
+        "Siegmund told the state parliament this week that future decisions needed to be based on “what our actual needs are”. He added: “The fact [is] that we are dealing with an above-average share of people with a migration background in these shelters.”",
+        "A swift public outcry ensued, with women’s rights campaigners saying the move would be an abdication of the state’s legal duties. Karin Prien, the federal family minister, made an unusual intervention into state affairs, warning Siegmund he would be a “danger to women” if his budget freeze forced shelters to close.",
+        "Siegmund issued a video statement to his social media followers on Wednesday evening saying the shelters would be kept open – without going into detail as to how – and condemning the reaction as “hysterical”.",
+        "“A massive wave of hysteria and fearmongering is being whipped up – completely unnecessarily,” he said, adding his government remained committed to supporting women’s shelters. “Naturally, the necessary funds will be provided to ensure their continued existence,” Siegmund said.",
+        "Those running the shelters remain unconvinced. Already struggling for funds before the AfD took power, they say they are on the verge of having to shut centres and affiliated counselling services and verbal agreements about continued funding are not assurance enough.",
+        "Organisers of at least one centre have said they may be forced to turn women away and discharge people living there before Christmas. Last year, Saxony-Anhalt’s shelters admitted 496 women and 455 children.",
+        "In an attempt to tide the shelters over until the financial situation is clearer or the federal government steps in, some advocates have launched crowdfunding appeals.",
+        "The association Frauenhauskoordinierung (women’s shelter coordination, FHK), which provides professional support to women’s shelters and specialised counselling centres across Germany, condemned the way statistics on shelter residents were repeatedly used by the AfD to portray violence against women as a “migration problem”. The anti-immigration party has vowed to carry out more deportations while in office.",
+        "One representative of the AfD in Saxony-Anhalt, Felix Zietmann, said this week that shelter occupancy was linked to migration, blaming immigrants for allegedly filling “German women’s shelters”.",
+        "Karin Tschernich-Weiske, an MP from the conservative Christian Democratic Union party, urged the Saxony-Anhalt finance minister, Peter Kurth, to release the funds, saying: “It’s about protecting women and children, not about the citizenship of perpetrators.”",
+        "Campaigners say there were 142,800 female victims of intimate partner violence across Germany in 2025.",
+        "Nationwide, according to police statistics, about 69% of victims and 64% of suspected perpetrators had German citizenship. In Saxony-Anhalt, about 84% of victims and 82% of suspects were German nationals.",
+        "According to FHK, 36% of women in Germany’s shelters in 2023 held German citizenship. Advocates point out migrant or refugee women are more likely to need shelter accommodation as they are less likely to have a family or social networks to support them.",
+        "As a signatory to the Istanbul convention to prevent and combat violence against women, Germany is obliged to provide women with adequate safe accommodation, regardless of their nationality or origin."
       ],
-      "core_idea": "The far-right AfD, now running the German state of Saxony-Anhalt, wants to start pulling the state out of its public broadcaster.",
-      "summary": "The AfD took power in Saxony-Anhalt, the first time a far-right party has led a German regional government since 1945. Its parliament will vote this week on setting up a commission to look at leaving the agreement that governs public broadcasting, a first step toward ending the licence fee. The broadcaster MDR could lose €150m a year and says it may go to court, and more than 100 media groups have signed a declaration defending media freedom. If the motion passes, the exit could take effect on 31 December 2029.",
-      "reading_minutes": 4,
+      "core_idea": "Women's shelters in the German state of Saxony-Anhalt still fear closure, even though its new far-right leader now says their funding will continue.",
+      "summary": "After the AfD party took power in Saxony-Anhalt, its leader Ulrich Siegmund froze the state budget without exempting women's shelters, and linked shelter use to migration. After strong public criticism, he said the shelters would stay open but gave no details. Shelter staff say spoken promises are not enough, some may turn women away before Christmas, and campaigners have started crowdfunding. Germany is legally bound to give women safe shelter whatever their nationality.",
+      "reading_minutes": 3,
       "blue_words": [
         {
-          "word": "public broadcaster",
-          "definition": "a TV and radio service paid for by the public, meant to serve everyone rather than make a profit"
+          "word": "budget freeze",
+          "definition": "a stop on new government spending until further notice"
         },
         {
-          "word": "motion",
-          "definition": "a formal proposal that a parliament debates and votes on"
+          "word": "abdication",
+          "definition": "failing or refusing to carry out a duty"
         },
         {
-          "word": "minority government",
-          "definition": "a government whose party holds fewer than half the seats in parliament"
+          "word": "fearmongering",
+          "definition": "deliberately spreading fear, often to win support"
         },
         {
-          "word": "Rundfunk",
-          "definition": "German word for broadcasting or broadcaster"
+          "word": "crowdfunding appeals",
+          "definition": "requests for many members of the public to donate small amounts of money"
         },
         {
-          "word": "partisan",
-          "definition": "strongly favouring one political side"
+          "word": "intimate partner violence",
+          "definition": "violence by a current or former husband, wife, boyfriend or girlfriend"
         },
         {
-          "word": "GDR",
-          "definition": "the former communist East Germany"
+          "word": "Istanbul convention",
+          "definition": "a European treaty that commits countries to prevent and fight violence against women"
         }
       ],
       "yellow_parts": [
-        "The parliament of Saxony-Anhalt is scheduled to debate and vote on a motion filed last week by the AfD, which has taken power in the small eastern state under the former fragrance salesman Ulrich Siegmund, marking the first time a far-right party has headed a regional government in the country since 1945.",
-        "The broadcaster has said it is prepared to take legal steps against the move. It faces a loss of €150m (£125m) a year if the withdrawal takes place.",
-        "If the state parliament passes the motion, the termination could be expected to take effect on 31 December 2029.",
-        "In response to the AfD’s move, more than 100 media organisations have signed the Leipzig Appeal for the Freedom and Independence of the Media, a declaration calling for free and independent media to be upheld."
+        "Women’s shelters in the east German state of Saxony-Anhalt have said their futures remain in doubt despite its far-right premier appearing to reverse a plan to freeze their funding after a torrent of criticism and a warning he would be “a danger to women” if it went ahead.",
+        "Siegmund issued a video statement to his social media followers on Wednesday evening saying the shelters would be kept open – without going into detail as to how – and condemning the reaction as “hysterical”.",
+        "Already struggling for funds before the AfD took power, they say they are on the verge of having to shut centres and affiliated counselling services and verbal agreements about continued funding are not assurance enough.",
+        "As a signatory to the Istanbul convention to prevent and combat violence against women, Germany is obliged to provide women with adequate safe accommodation, regardless of their nationality or origin."
       ]
     },
     {
-      "id": "guardian:world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists",
+      "id": "guardian:uk-news/2026/dec/18/traffic-britain-motorways-peak-christmas",
       "source": "guardian",
       "source_name": "The Guardian",
-      "section": "World news",
-      "title": "Iran arrests militant hijab advocate in crackdown on perceived extremists",
-      "byline": "Patrick Wintour Diplomatic editor",
-      "url": "https://www.theguardian.com/world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists",
-      "image_url": "https://media.guim.co.uk/9cbe88b0f8a92dc7527f0d5dea3a47e73173f873/93_0_440_352/master/440.jpg",
-      "published_at": "2026-12-15T06:00:12Z",
+      "section": "UK news",
+      "title": "Traffic on UK roads expected to peak on Friday as Christmas getaway begins",
+      "byline": "Gwyn Topham Transport correspondent",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/18/traffic-britain-motorways-peak-christmas",
+      "image_url": "https://media.guim.co.uk/1e1436e5c53c2ab4dd335d14a567bfc1bc0de681/317_0_3278_2624/500.jpg",
+      "published_at": "2026-12-18T05:00:01Z",
       "full_text": true,
       "paragraphs": [
-        "A militant advocate of Iran’s compulsory hijab laws has been arrested for disturbing the peace in a sign that the country’s authorities are losing patience with perceived extremists at a time when they are seeking wartime consensus.",
-        "Mehri Talebi Darestani, a former official at the Tehran Headquarters for the Promotion of Virtue and Prevention of Vice, was arrested on Sunday for “propaganda activity” after she defied judicial instructions not to use social media to attack the government.",
-        "Her arrest came 10 days after she and a group of veiled women in Mashad were charged with causing a disturbance after they staged a protest over women wearing loosely fitted scarves when they attended a football match at the Iman Reza stadium in Tehran.",
-        "Darestani, who announced plans in 2024 to open a “clinic” to treat women who defied Iran’s hijab laws, had started to blend her support for the strict wearing of the scarf with broader attacks on the government.",
-        "After her summons, she went on social media with hashtags such as “dictatorship of the joint government of [president] Pezeshkian and Ghalibaf [the speaker of the parliament]” and calling for the former’s resignation.",
-        "Related: Iranian singer and four others receive lashes after performance without hijab",
-        "She has become a regular participant in gatherings of hijabi women outside parliament, a noisy opponent of negotiations with the west and a prominent speaker at recent demonstrations demanding the release of the hardline MP Hamid Rasaei.",
-        "Wearing the hijab is a contested issue in Iran, and enforcement is sporadic and unpredictable.",
-        "Darestani had said the proposed “hijab clinics” would provide psychological, counselling and support services to women who “desire” to observe the hijab and “may have encountered challenges in this regard due to social pressures or environmental influences”. The government distanced itself from her announcement.",
-        "The arrest comes as the authorities have allowed women to acquire motorcycle driving licences for the first time, regardless of the power of their vehicle’s engine, a move which has prompted outrage among hardliners.",
-        "The conservative MP Mehdi Kouchakzadeh claimed the move would lead to the drinking of alcohol and prostitution.",
-        "The Tehran-based human rights activist Golshan Fathi has filed a criminal complaint against Kouchakzadeh for his “insulting and defaming” remarks against women.",
-        "An online campaign has also been launched to collect signatures protesting against his remarks and demanding an apology."
+        "Drivers have been warned to prepare for heavy traffic on Friday, which is predicted to be the busiest day of the Christmas season on Britain’s roads as getaway trips coincide with the last big commute.",
+        "Almost 25m cars are expected to be on the roads, according to motoring organisation estimates, while departures are forecast to peak at some airports.",
+        "Roads are likely to be at their busiest on Friday afternoon, with long delays forecast on motorways around big cities.",
+        "The RAC said this Christmas was expected to be the second busiest it has recorded for leisure trips – lower only than last year – with 34.9m such drives planned in the week leading up to Christmas Eve.",
+        "According to the AA’s surveys, 24.9m cars will be driven on Friday. The worst of the traffic is expected on the M4/M5 interchange near Bristol; the M25 near Heathrow airport and around Bluewater, Kent; the M6 and M42 near Birmingham; the M60 near the Trafford Centre, Manchester; the M1 near Meadowhall, Sheffield; and the M8 between Glasgow and Edinburgh.",
+        "Inrix, a transport analytics company, has also highlighted congestion hotspots on the M20 westbound in Kent, with long queues forecast on Friday.",
+        "The RAC said getaway journeys would peak again on 23 December and Christmas Eve.",
+        "The heavy traffic is forecast despite many drivers surveyed reporting concerns over the price of fuel since the Iran war. Pump prices have fallen in recent weeks, but the cost of a litre of petrol is still about 13p more than a year ago.",
+        "The budget airline easyJet said its busiest day of the holiday period would be Friday, with more than 1,800 flights.",
+        "London Heathrow expects its departures to peak from Friday over the weekend, with arrivals at their highest the following weekend. The airport said New York and Delhi would be among its busiest routes in December.",
+        "Getaway train travel is likely to peak this weekend, with train services on some of Great Britain’s busiest railway lines significantly disrupted by engineering works later in the holiday period.",
+        "Trains do not run on Christmas Day and there are few services on Boxing Day. Some works will close lines on Christmas Eve.",
+        "Owing to work on the lines leading into London Paddington, most trains from London to Wales and the west of England will start and finish at Reading, with some services diverting around Oxford to London Euston, from 27 December to 4 January.",
+        "Birmingham New Street, the busiest station outside London, will be closed for five days until 29 December.",
+        "Part of the east coast mainline between London, north-east England and Scotland will be closed on Christmas Eve.",
+        "Direct trains from London Liverpool Street to parts of Essex and Norfolk will also be affected during the holidays, with the closure of the eastern mainline around Forest Gate until 3 January.",
+        "The closure of Huddersfield station for six weeks from Christmas Day will delay TransPennine services between Leeds and Manchester.",
+        "Network Rail said the festive period was one of the few opportunities to carry out longer engineering projects at the busiest stations, and most of the railway would be open.",
+        "Anit Chandarana, its system operator director, said: “We have worked to keep services running wherever we can on the busiest travel days and to provide alternative journey options where work affects the usual route.”",
+        "Coach operators will provide more long-distance services during the holiday period. National Express said it would run more than 340 services from 94 locations, including airports, on Christmas Day. It will add more than 50,000 extra seats across its network over the holidays to meet added demand owing to rail closures.",
+        "The Department for Transport has granted an extra £5m to 50 local authorities to provide extra buses, including night buses in some urban areas, on New Year’s Eve.",
+        "Transport for London services will run every day bar Christmas Day, with a reduced tube and bus service on Boxing Day."
       ],
-      "core_idea": "Iran has arrested a hardline campaigner for strict hijab rules, a sign the authorities are losing patience with extremists who attack the government.",
-      "summary": "Mehri Talebi Darestani, a former official who pushed hard for compulsory hijab, was arrested for \"propaganda activity\" after ignoring orders not to attack the government on social media. Ten days earlier she had been charged over a protest about women's loose scarves at a football match. The arrest comes as Iran lets women get motorcycle licences for the first time, which has angered hardliners.",
-      "reading_minutes": 2,
+      "core_idea": "Friday is expected to be the busiest day of the Christmas season on Britain's roads, with rail works adding to holiday travel problems.",
+      "summary": "Motoring groups expect almost 25 million cars on UK roads on Friday, as holiday trips overlap with the last big commute, with the worst delays on motorways near big cities. Airports and airlines also expect their busiest days now. Later in the holidays, engineering works will close or disrupt several major rail lines and stations, so coach firms are adding extra services. Road traffic is expected to peak again on 23 December and Christmas Eve.",
+      "reading_minutes": 3,
       "blue_words": [
         {
-          "word": "hijab",
-          "definition": "a headscarf worn by some Muslim women; in Iran wearing it is required by law"
+          "word": "getaway",
+          "definition": "the rush of people leaving home to travel for a holiday"
         },
         {
-          "word": "militant",
-          "definition": "aggressive and extreme in supporting a cause"
+          "word": "interchange",
+          "definition": "a road junction where motorways meet and connect"
         },
         {
-          "word": "consensus",
-          "definition": "broad agreement among people"
+          "word": "congestion hotspots",
+          "definition": "places where traffic jams are most likely to build up"
         },
         {
-          "word": "sporadic",
-          "definition": "happening only now and then, not regularly"
+          "word": "engineering works",
+          "definition": "repair and building work on railway tracks and stations"
         },
         {
-          "word": "hardliners",
-          "definition": "people who hold strict, uncompromising views"
-        },
-        {
-          "word": "summons",
-          "definition": "an official order to appear before a court or authority"
+          "word": "transport analytics",
+          "definition": "studying travel data to understand and predict traffic"
         }
       ],
       "yellow_parts": [
-        "A militant advocate of Iran’s compulsory hijab laws has been arrested for disturbing the peace in a sign that the country’s authorities are losing patience with perceived extremists at a time when they are seeking wartime consensus.",
-        "Wearing the hijab is a contested issue in Iran, and enforcement is sporadic and unpredictable.",
-        "The arrest comes as the authorities have allowed women to acquire motorcycle driving licences for the first time, regardless of the power of their vehicle’s engine, a move which has prompted outrage among hardliners."
+        "Drivers have been warned to prepare for heavy traffic on Friday, which is predicted to be the busiest day of the Christmas season on Britain’s roads as getaway trips coincide with the last big commute.",
+        "According to the AA’s surveys, 24.9m cars will be driven on Friday.",
+        "Getaway train travel is likely to peak this weekend, with train services on some of Great Britain’s busiest railway lines significantly disrupted by engineering works later in the holiday period.",
+        "Network Rail said the festive period was one of the few opportunities to carry out longer engineering projects at the busiest stations, and most of the railway would be open."
       ]
     },
     {
-      "id": "guardian:environment/2026/dec/15/country-diary-oh-to-have-the-return-of-deep-snow-not-just-slush",
+      "id": "guardian:environment/2026/dec/18/woman-bitten-by-crocodile-attack-fitzroy-island-qld",
       "source": "guardian",
       "source_name": "The Guardian",
       "section": "Environment",
-      "title": "Country diary: Oh, to have the return of deep snow – not just slush | Mark Cocker",
-      "byline": "Mark Cocker",
-      "url": "https://www.theguardian.com/environment/2026/dec/15/country-diary-oh-to-have-the-return-of-deep-snow-not-just-slush",
-      "image_url": "https://media.guim.co.uk/d690cd410c452503886d1aa6313bf099c5e8f1ff/424_0_4080_3264/500.jpg",
-      "published_at": "2026-12-15T05:30:12Z",
+      "title": "Rare crocodile attack at Queensland’s popular Fitzroy Island leaves woman in hospital",
+      "byline": "Petra Stock",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/woman-bitten-by-crocodile-attack-fitzroy-island-qld",
+      "image_url": "https://media.guim.co.uk/3a71f9172318c84f5d357ce2554e3f488d293ca1/89_0_4680_3745/500.jpg",
+      "published_at": "2026-12-18T04:22:24Z",
       "full_text": true,
       "paragraphs": [
-        "So far this winter we’ve had 2cm of slush on one night. The last serious snowfall (about 15cm) in Buxton was in January 2025. To recall an occasion when snow was the height of your car roof, we’d have to go back to 2013. I know this stuff off pat; in fact, all Buxtonians treasure these snow stories as part of our common heritage.",
-        "What most Buxtonians probably don’t know, however, nor anyone else under 90 years of age, is how the town had an official history as a planned winter resort. Publicity pumped out on railway posters and press advertisements sold Buxton as – wait for it – “The Davos of England”.",
-        "Any such comparison now looks ridiculous in the light of the Swiss town’s elevated place as capitalism-central. Yet you will find meticulous chapter and verse on this strange, unimaginable history in Mike Willis’s excellent book Echoes of an Icy Past: The Lost Winter Resort of Buxton.",
-        "He recounts how the average per annum was 30 days of deep snow. Local parks or the town centre had curling rinks, ice-skating ponds, ice-hockey pitches, toboggan runs and ski slopes. One of the favourite means of getting around town, even for local delivery services, was horse-drawn sleigh. What’s so compelling about the book’s many old images is the sheer numbers of people engaged in these winter activities. We really loved and made the most of our microclimate.",
-        "An issue that the book brings into focus is the way in which our collective imaginations were once shaped on a much more local basis. This is stark in the 1636 poem by the philosopher Thomas Hobbes, who referred to the Derbyshire hills as “th’ English Alps”. People coming from southern England couldn’t get over how barren it was in the High Peak, how dangerous. Daniel Defoe referred to Kinder Scout, a few miles north of here, as a “waste and howling wilderness”, the language that we’d reserve today for Svalbard or Greenland.",
-        "Willis’s research on this lost past is important, but its real significance possibly lies in the future, when people cannot even imagine what snow is, how it smells, feels or sounds, and engage with it only as an extinct experience.",
-        "• Under the Changing Skies: The Best of the Guardian’s Country Diary, 2018-2024, is available now at guardianbookshop.com"
+        "A woman is recovering in hospital after being bitten by a crocodile at Fitzroy Island, in what the tourism industry says is the first recorded incident at the popular destination.",
+        "The woman was bitten by a juvenile saltwater crocodile while swimming at Welcome Bay, about 20km east of Cairns, at around 1pm on Thursday, according to the Fitzroy Island Resort.",
+        "“The swimmer sustained injuries that are non-life threatening. Resort staff provided immediate first aid, and emergency services were contacted straight away,” the resort said in a statement. She was in a stable condition in the Cairns hospital on Friday.",
+        "Mark Olsen, the chief executive of Tourism Tropical North Queensland, described the it as “a really unusual incident”.",
+        "“Never before have we had an incident like this,” he said. “We were surprised to see that for the very first time we’ve seen an interaction [between crocodiles and humans] on either Fitzroy or Green Island.”",
+        "He said the tourism industry was “shocked” and “saddened” by the incident, and would continue to improve communication to ensure “our visitors and our locals are getting the information they need to stay safe in the water”.",
+        "Between December 1985 and 2026, there have been 37 non-fatal attacks and 16 fatal attacks by saltwater crocodiles on humans in Queensland, according to government data. According to Olsen, none had been recorded on Fitzroy Island until this week.",
+        "A crocodile in waters off Fitzroy Island has since been removed by rangers, and rehomed in accordance with the state’s management plan, a spokesperson for the environment department said.",
+        "However, the plan noted that removing crocodiles did “not guarantee the safety of recreational users of waterways”.",
+        "“No amount of crocodile removal can guarantee an area is crocodile free and make water based recreational activities completely safe. Crocodiles are a highly mobile species capable of travelling many kilometres in a day and could enter an area without necessarily being seen.”",
+        "Simon Booth, the director of Croc & Co consultancy, said crocodile populations had recovered across northern Australia since legal protections were introduced in the 1970s, and people needed to be aware of the risks when entering the water.",
+        "In Queensland, some animals had moved out to coral cays and islands, attracted by the rich biodiversity and available food sources, or in search of new territories as rivers and inland areas became more populated. Those same places were often popular swimming spots for people, he said. “Unfortunately crocodiles and humans don’t mix particularly well.”",
+        "Crocodiles were often territorial and could bite as a defensive response, or as a predatory response to test if something was edible, he said.",
+        "“You might have a saltwater crocodile sitting on the bottom of the water, and a snorkeler or someone unknowingly swims over the top or in close proximity to it. Or they’re also attracted by the movement and splashing in the water and they’ll just go in and have an investigative bite.”",
+        "Related: Disbelief as crocodile captured in Newcastle creek thousands of kilometres from natural habitat",
+        "Crocodiles were part of the natural environment and a significant drawcard for the tourism industry, Booth said. While there were proactive management strategies available, such as satellite tagging or translocation, as well as reducing attractants in tourist areas (such as fishing equipment or seafood waste), public education and personal responsibility remained important, he said.",
+        "“It is really important that people understand the risks, follow advice, [and] make appropriate decisions about what they’re doing in and around the water in crocodile habitats.”",
+        "Olsen said a crocodile had been seen in the area on 3 November, but it was observed for seven days and not seen again. Signage went up around the island on Thursday, discouraging people from getting in the water.",
+        "He said the tourism industry took safety seriously, and would work with the Queensland Parks and Wildlife Service on proactive monitoring.",
+        "Anyone who sees a crocodile was encouraged to report it via the QWildlife app, online or by calling 1300 130 372 so rangers could promptly respond."
       ],
-      "core_idea": "Buxton, once sold as an English winter resort full of snow, now barely gets slush, and a new book records that lost snowy past.",
-      "summary": "The writer notes that Buxton has had only 2cm of slush this winter, and its last big snowfall was in January 2025. A book by Mike Willis shows the town was once marketed as \"The Davos of England\", with about 30 days of deep snow a year and rinks, toboggan runs and ski slopes. The writer suggests the book may matter most in a future where people can no longer imagine snow.",
-      "reading_minutes": 2,
+      "core_idea": "A woman was bitten by a young crocodile while swimming at Queensland's Fitzroy Island, the first recorded attack at the popular tourist spot.",
+      "summary": "A juvenile saltwater crocodile bit a woman swimming at Welcome Bay on Fitzroy Island near Cairns; her injuries are not life-threatening and she is stable in hospital. Rangers have since removed a crocodile, but officials warn that removal can never make the water fully safe. An expert says crocodile numbers have recovered since they were protected in the 1970s, and some now move to islands where people swim. Warning signs are up and the public is asked to report any crocodile sightings.",
+      "reading_minutes": 3,
       "blue_words": [
         {
-          "word": "Davos",
-          "definition": "a famous Swiss mountain town known for skiing and big business meetings"
+          "word": "juvenile",
+          "definition": "young, not yet fully grown"
         },
         {
-          "word": "microclimate",
-          "definition": "the local weather of a small area that differs from the wider region"
+          "word": "non-life threatening",
+          "definition": "serious enough to need care, but not likely to kill"
         },
         {
-          "word": "curling",
-          "definition": "a sport where players slide heavy stones across ice toward a target"
+          "word": "coral cays",
+          "definition": "small, low sandy islands that form on top of coral reefs"
         },
         {
-          "word": "per annum",
-          "definition": "each year"
+          "word": "biodiversity",
+          "definition": "the variety of plant and animal life in a place"
         },
         {
-          "word": "off pat",
-          "definition": "known by heart, ready to repeat"
+          "word": "drawcard",
+          "definition": "something that attracts visitors"
+        },
+        {
+          "word": "translocation",
+          "definition": "moving an animal from one place to another"
+        },
+        {
+          "word": "investigative bite",
+          "definition": "a bite an animal makes to test what something is"
         }
       ],
       "yellow_parts": [
-        "So far this winter we’ve had 2cm of slush on one night.",
-        "He recounts how the average per annum was 30 days of deep snow.",
-        "Willis’s research on this lost past is important, but its real significance possibly lies in the future, when people cannot even imagine what snow is, how it smells, feels or sounds, and engage with it only as an extinct experience."
+        "A woman is recovering in hospital after being bitten by a crocodile at Fitzroy Island, in what the tourism industry says is the first recorded incident at the popular destination.",
+        "A crocodile in waters off Fitzroy Island has since been removed by rangers, and rehomed in accordance with the state’s management plan, a spokesperson for the environment department said.",
+        "No amount of crocodile removal can guarantee an area is crocodile free and make water based recreational activities completely safe.",
+        "Simon Booth, the director of Croc & Co consultancy, said crocodile populations had recovered across northern Australia since legal protections were introduced in the 1970s, and people needed to be aware of the risks when entering the water."
       ]
     },
     {
-      "id": "guardian:world/2026/dec/15/nigeria-conflict-related-deaths",
+      "id": "guardian:world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
       "source": "guardian",
       "source_name": "The Guardian",
       "section": "World news",
-      "title": "Nigeria’s annual death toll from conflict has hit 15,400. How can it turn the tide?",
-      "byline": "Eromo Egbejule in Abidjan",
-      "url": "https://www.theguardian.com/world/2026/dec/15/nigeria-conflict-related-deaths",
-      "image_url": "https://media.guim.co.uk/6d6f4822ec5af20d0c4b67c5feced10c6b9f8ed1/644_0_6440_5152/500.jpg",
-      "published_at": "2026-12-15T05:00:12Z",
+      "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
+      "byline": "Amy Hawkins in Beijing",
+      "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
+      "image_url": "https://media.guim.co.uk/86680c4249b667ca7b33d93262604760372b43a8/229_0_1554_1244/500.jpg",
+      "published_at": "2026-12-18T03:33:59Z",
       "full_text": true,
       "paragraphs": [
-        "Between 3 and 5 December, attackers described by survivors as ethnic Fulanis stormed several communities in the town of Barkin Ladi in Nigeria’s Plateau state, killing 72 people and burning hundreds of houses. Five security operatives were among those killed, the Nigerian presidency said.",
-        "At the hospital where they were receiving treatment, several survivors said they sought help from soldiers in Plateau as they fled during the gunfire but it never came.",
-        "“As this attack was going on, we didn’t see the presence of any security personnel to come to our rescue,” one survivor, Emmanuel John, told Associated Press. “And those nearby, when contacted, complained they couldn’t come because they didn’t have enough mobilisation and fuel.”",
-        "More than 15,400 Nigerians died as a result of conflict in the 12 months up to November 2026, according to the global violence monitor Armed Conflict Location and Event Data, making Nigeria the world’s second deadliest conflict-hit country after war-torn Ukraine. Conflicted-related deaths surpassed the combined figures for Syria, Yemen and Iraq for the second year running.",
-        "On 8 December, five weeks before a general election in which he will seek another term, Nigeria’s president, Bola Tinubu, signed into law a constitutional amendment that his administration hopes will finally drive down the rampant insecurity bedevilling Africa’s most populous nation.",
-        "The law is aimed at boosting Nigeria’s police numbers by authorising states to create their own police forces. Nigeria’s police-to-citizen ratio is half the global average; 220 million people are protected by approximately half a million police officers. They and about 300,000 troops are controlled directly from the capital, Abuja, far from the areas where non-state actors thrive.",
-        "Confidence McHarry, a Lagos-based geopolitical analyst, said: “On paper it’s a good idea because Nigeria is a federal country. I think we are the only federal society in the world that does not have a decentralised police.”",
-        "There is general consensus among politicians that the time has come to end decades of centralised policing, though Tinubu acknowledged that the law was insufficient.",
-        "“Fellow Nigerians, let no one mistake this moment for the finish line,” he said after signing the bill. “[This] is only the beginning; what remains is swift and disciplined execution.”",
-        "As if to prove his point, within hours of the signing, gunmen known locally as bandits killed at least 12 people and abducted 17 others in an attack in Sokoto state.",
-        "Tinubu was elected president in 2023 after promising to fight the insecurity that was widespread under his predecessor. But the multifaceted crisis has worsened in many hotspots and shows no signs of letting up.",
-        "Scores of bandit gangs roam “ungoverned spaces” in remote rural areas, mostly in the north-west; there is a festering herder-farmer crisis in the country’s centre; and several jihadist groups in the north-east have displaced millions of citizens. In the south, secessionist militia, street cults and highway kidnappers are running riot.",
-        "Rufai Oseni, a broadcaster and commentator with Arise TV, said: “We are fast becoming a country of warlords … I just hope we don’t get to the path of [DR] Congo,” drawing parallels with the central African state that has at least 120 recognised militia groups.",
-        "In the last year, Tinubu has expanded the army and doubled the salaries of low-ranking officers, some of whom earned as little as $36 (£27.80) a month. He has also approved recruitment for the police and forest guards. A few victories against terrorist camps have boosted troops’ morale but the gains are still slow.",
-        "Homegrown solutions including elders brokering peace deals and armed vigilante groups supplementing security agencies’ works have often proved unsustainable. In parts of Benue state, some farmers now work with guns in one hand and hoes in the other to protect themselves from lurking invaders.",
-        "As was the case at the last three general elections, insecurity has become a central talking point in the run-up to January’s vote.",
-        "McHarry is concerned that cash-strapped states already struggling to pay civil service salaries or build infrastructure may find it hard to fund their own police forces.",
-        "“You’d be hard-pressed to find six states that can be able to fund their own [police] without extra sub-venture from the centre,” he said. “I think the federal government knows this, but it seems politically viable to push ahead with it. They’re putting every concern about practicality into the bin.”",
-        "Critics also question whether state assemblies, which routinely fall in line with the wishes of governors, who already operate like demigods, can meaningfully check the misuse of local police for personal or political causes.",
-        "When Nigeria gained independence in 1960, two of its three regions retained colonial-era local police forces alongside the federal service; while a fourth region created three years later rejected the model. When a political crisis erupted in the western region in 1962, local officers carried out arbitrary arrests and suppressed opposition rallies, worsening election violence that culminated in Nigeria’s first military coup in 1966.",
-        "Max Siollun, a British-Nigeria historian, said: “Let us see how state police controlled by the governor and made up of state indigenes will react when governor is about to lose an election [and] when state indigenes fight people from another state.”"
+        "The US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to irritate Beijing.",
+        "After a dinner between the US and Chinese presidents in Miami on Tuesday, China’s ministry of foreign affairs described Trump as saying: “The United States does not support the views and actions of the leader of the Taiwan region.”",
+        "The comments prompted outrage in Taipei, which accused Beijing of “deliberately distorting the facts” regarding US policy on the self-governing island.",
+        "Related: Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims",
+        "A US state department official said in a statement on Friday: “We do not intend to ​disclose the president’s private conversations, but that is an inaccurate quote from ​China’s foreign ministry.",
+        "“Our policy on Taiwan has not changed,” the official said. “We continue standing with friends and allies ​across the Indo-Pacific to advance our shared prosperity, security and values – that ​includes Taiwan.”",
+        "Trump said after his dinner with Xi that Taiwan was discussed “very little” in the meeting.",
+        "Taiwan is a self-governing island of more than 20 million people that China claims as part of its territory. The US does not have formal diplomatic relations with Taiwan but is bound by law to provide it with the means to defend itself against a possible Chinese incursion, most notably through arms sales.",
+        "Beijing has long urged the US to stop or limit weapons sales to Taiwan. Trump has described the issue as a “very good negotiating chip” for Washington with Beijing.",
+        "Trump and Xi have met four times this year, an unusually frequent schedule for the leaders of the world’s two superpowers. China had framed the meetings as bringing a “strategic stability” to the US-China relationship. Beijing has also described the Taiwan issue as “the most important issue in China-US relations” and has urged Washington to reduce its arms sales to Taipei.",
+        "The US says its policy on Taiwan remains unchanged. Trump has been more focused on securing wins from China in terms of trade, rare earths, AI and diplomacy in the Middle East.",
+        "But this year’s meetings have produced few tangible breakthroughs. The US and China are expected to agree to an extension to the truce in the trade war, which is due to expire on 10 January.",
+        "With Reuters"
       ],
-      "core_idea": "Conflict killed more than 15,400 Nigerians in a year, and a new law letting states form their own police is the president's main answer.",
-      "summary": "Nigeria is now the world's second deadliest conflict-hit country after Ukraine, with bandits, jihadists, herder-farmer clashes and militias across different regions. Five weeks before an election, President Bola Tinubu signed a law letting states create their own police forces, because the country has half the global average of police per person. Critics worry poor states can't pay for them and that governors could misuse them, as happened with local police in the 1960s.",
-      "reading_minutes": 4,
-      "blue_words": [
-        {
-          "word": "Fulanis",
-          "definition": "a large ethnic group in West Africa, many of whom are cattle herders"
-        },
-        {
-          "word": "constitutional amendment",
-          "definition": "a change to a country's founding set of laws"
-        },
-        {
-          "word": "bandits",
-          "definition": "armed gangs that rob, kill and kidnap"
-        },
-        {
-          "word": "non-state actors",
-          "definition": "armed groups that are not part of any government"
-        },
-        {
-          "word": "jihadist",
-          "definition": "describing groups that use violence in the name of their version of Islam"
-        },
-        {
-          "word": "secessionist",
-          "definition": "wanting a region to break away and form its own country"
-        },
-        {
-          "word": "vigilante",
-          "definition": "ordinary people who take up policing themselves without legal authority"
-        },
-        {
-          "word": "decentralised",
-          "definition": "spread out and run locally instead of from one central place"
-        }
-      ],
-      "yellow_parts": [
-        "More than 15,400 Nigerians died as a result of conflict in the 12 months up to November 2026, according to the global violence monitor Armed Conflict Location and Event Data, making Nigeria the world’s second deadliest conflict-hit country after war-torn Ukraine.",
-        "The law is aimed at boosting Nigeria’s police numbers by authorising states to create their own police forces.",
-        "McHarry is concerned that cash-strapped states already struggling to pay civil service salaries or build infrastructure may find it hard to fund their own police forces.",
-        "Critics also question whether state assemblies, which routinely fall in line with the wishes of governors, who already operate like demigods, can meaningfully check the misuse of local police for personal or political causes."
-      ]
-    },
-    {
-      "id": "guardian:world/2026/dec/15/japan-kanji-of-the-year-2026-arashi-meaning-storm",
-      "source": "guardian",
-      "source_name": "The Guardian",
-      "section": "World news",
-      "title": "In year marked by tumult, Japan chooses its kanji of the year: storm",
-      "byline": "Kate Lamb",
-      "url": "https://www.theguardian.com/world/2026/dec/15/japan-kanji-of-the-year-2026-arashi-meaning-storm",
-      "image_url": "https://media.guim.co.uk/6a150e4d2e208fa549cc24f4efa367a0762cad25/576_0_4965_3972/500.jpg",
-      "published_at": "2026-12-15T02:33:36Z",
-      "full_text": true,
-      "paragraphs": [
-        "In a year marked by tumult – record rain, cyber-attacks, diplomatic spats, and the break-up of a beloved boyband – Japan has chosen its character of the year: Arashi, meaning “storm” or “rough weather”.",
-        "Each year the Japanese public votes on which kanji, the Chinese pictorial script that Japan adopts as shorthand for certain words, best encapsulates the mood of the annum, with arashi the resounding winner in 2026.",
-        "The character received 45,473 votes in the annual poll run by the Japan Kanji Aptitude Testing Foundation, more than double the number for the second-most voted character.",
-        "Voters said that record rainfall, damage from multiple typhoons and the impact on daily life caused by rising prices and inflation had contributed to the general stormy mood.",
-        "Related: Japan PM’s pledge to ‘work, work, work, work, and work’ wins catchphrase of year",
-        "On Monday, members of the public gathered at Kyoto’s Kiyomizu-dera Buddhist temple to watch the chief priest unveil the character, writing it in black ink of a large calligraphy board in front of a crowd.",
-        "Arashi is also the name of the five-member male idol group, which disbanded this year after 26 years. The well-known group held its final concert in Tokyo this May.",
-        "Other Japanese voters said the word was even a reference to the competitive figure skating duo Riku Miura and Ryuichi Kihara, who won Japan its first-ever pairs gold at the Milano Cortina Olympics this year.",
-        "Ko, which translates as “high” was the second-most voted word with 17,076 votes and was chosen to reflect rising inflation and interested rates.",
-        "In third place this year was the word ame, meaning rain, a common theme in what has been a year where rainfall broke records across Japan. The word for “leak” also made it into the top 10, a reference to the rain and also data leaks.",
-        "With the Japanese zeitgeist attuned to turmoil, the characters for “destruction”, “disaster” and “change” were also among the top 10 most chosen terms this year.",
-        "Earlier this month Oxford University Press named “slopaganda” its word or phrase of the year, while ‘agency’ was crowned Merriam-Webster’s word of the year."
-      ],
-      "core_idea": "Japan's public voted \"arashi\", meaning storm, as the kanji that best sums up 2026.",
-      "summary": "Arashi won the yearly vote with 45,473 votes, more than double the runner-up. Voters linked it to record rain, typhoons and rising prices, and also to the breakup of the boyband Arashi and an Olympic figure skating win. Other top picks included \"high\" for inflation and \"rain\".",
+      "core_idea": "The US says China misquoted Donald Trump as saying America does not support Taiwan's leader, and insists its Taiwan policy has not changed.",
+      "summary": "After a dinner between Trump and Xi Jinping in Miami, China's foreign ministry quoted Trump as saying the US did not support the views of Taiwan's leader, which angered Taiwan. A US state department official called the quote inaccurate and said US policy on Taiwan is unchanged. The US is bound by law to help Taiwan defend itself, mainly through arms sales, which China wants reduced. The US and China are expected to extend their trade war truce, which ends on 10 January.",
       "reading_minutes": 2,
       "blue_words": [
         {
-          "word": "kanji",
-          "definition": "Chinese characters used in Japanese writing"
+          "word": "self-governing",
+          "definition": "running its own affairs and government"
         },
         {
-          "word": "encapsulates",
-          "definition": "sums up in a short form"
+          "word": "formal diplomatic relations",
+          "definition": "official ties between two governments, such as embassies"
         },
         {
-          "word": "annum",
-          "definition": "year"
+          "word": "incursion",
+          "definition": "an invasion or attack into someone else's territory"
         },
         {
-          "word": "zeitgeist",
-          "definition": "the general mood or spirit of a time"
+          "word": "negotiating chip",
+          "definition": "something used to bargain for gains in talks"
         },
         {
-          "word": "calligraphy",
-          "definition": "the art of beautiful handwriting with a brush or pen"
+          "word": "strategic stability",
+          "definition": "a calm, predictable relationship between rival powers"
         },
         {
-          "word": "typhoons",
-          "definition": "very strong tropical storms in the western Pacific"
+          "word": "truce",
+          "definition": "an agreement to stop fighting for a time"
         }
       ],
       "yellow_parts": [
-        "In a year marked by tumult – record rain, cyber-attacks, diplomatic spats, and the break-up of a beloved boyband – Japan has chosen its character of the year: Arashi, meaning “storm” or “rough weather”.",
-        "The character received 45,473 votes in the annual poll run by the Japan Kanji Aptitude Testing Foundation, more than double the number for the second-most voted character.",
-        "Voters said that record rainfall, damage from multiple typhoons and the impact on daily life caused by rising prices and inflation had contributed to the general stormy mood."
+        "The US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to irritate Beijing.",
+        "After a dinner between the US and Chinese presidents in Miami on Tuesday, China’s ministry of foreign affairs described Trump as saying: “The United States does not support the views and actions of the leader of the Taiwan region.”",
+        "The US does not have formal diplomatic relations with Taiwan but is bound by law to provide it with the means to defend itself against a possible Chinese incursion, most notably through arms sales.",
+        "The US and China are expected to agree to an extension to the truce in the trade war, which is due to expire on 10 January."
       ]
     },
     {
-      "id": "bbc:c5y4jzjxy7wko",
-      "source": "bbc",
-      "source_name": "BBC News",
-      "section": null,
-      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-      "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12cc/live/a45be200-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
-      "published_at": "2026-12-15T04:15:13Z",
-      "full_text": false,
+      "id": "guardian:technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "Technology",
+      "title": "What’s the latest update on the Woolworths cyber-attack? And is Coles going to cope with a Christmas rush?",
+      "byline": "Luca Ittimani and Stephanie Convery",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
+      "image_url": "https://media.guim.co.uk/d68dcc3084d34d5d2cd271afd709eeda6d95c213/671_0_5000_4000/500.jpg",
+      "published_at": "2026-12-18T03:04:53Z",
+      "full_text": true,
       "paragraphs": [
-        "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event."
+        "Woolworths has now been offline for more than week as one of the worst-affected victims of a cyber-hacking wave that has swept Australia.",
+        "More than 60 companies and government agencies have reported cyber-attacks so far in December, but the supermarket giant is the only business to take down services for an extended period.",
+        "So how long will Woolworths’ online services be broken? And when is it coming back, and what should customers do about Christmas shopping?",
+        "The second of two cyber-attacks took down some of Woolworths’ key internal digital systems, leaving online shopping services unavailable and staff forced to switch to analogue systems.",
+        "Food supplies were also affected, with stores in south-east Queensland and South Australia experiencing some shortages.",
+        "There were gaps in fresh food and meat supply to Melbourne and Sydney, affecting fruit and vegetables, meat and deli products, dairy and eggs. The company said supply to regional New South Wales and Victoria was improving, while staples such as milk, eggs and poultry were being sent directly to stores to lift supply, skipping its warehouses entirely",
+        "Staff told Guardian Australia that some stores’ cool rooms were empty, with limited stock going straight to the shop floor once it arrived.",
+        "Customers can shop in-store as usual, and the company has encouraged customers to use DoorDash to get produce delivered.",
+        "Big W, the discount department store chain owned by Woolworths, has also shut down its online shopping.",
+        "Woolworths’ Everyday Rewards was operating on Friday, so customers could earn loyalty points, but its website and app remained offline.",
+        "The company said online shopping would not be available until the new year, leaving those who rely on Woolworths’ deliveries for Christmas to make alternative plans.",
+        "Woolworths’ chief executive, Amanda Bardwell, said on Thursday that online shopping was likely to return in early 2027, but she couldn’t provide a specific date on when business would return to usual.",
+        "“I would say weeks and ideally well before Easter, that’s for sure,” Bardwell told Nine’s Today program in response to a question about when services would be restored.",
+        "Coles, the other of Australia’s two dominant supermarkets, has warned customers to do their shopping early to avoid a Christmas crunch.",
+        "Its online shopping services are still active and stores are not facing supply issues.",
+        "Customers have been urged to do their Christmas grocery shopping this weekend, with the supermarket’s chief operations officer warning it may not be able to keep up if shoppers start swarming from 22 December onwards. Christmas home delivery slots are already being allocated.",
+        "Market analysts have predict Coles will pick up about half of Woolworths’ lost sales, with smaller grocers left to meet the rest of the unmet demand.",
+        "Coles faced its own hack in November but none of its services were affected.",
+        "The federal government has urged Australians to stick to their normal routines and avoid stockpiling food.",
+        "The home affairs minister, Tony Burke, said on Thursday that Australians should “only buy what they require” from supermarkets.",
+        "“We’re asking people to be responsible,” Burke said.",
+        "“It is very important that Australians deal with this calmly, it is very important that Australians keep themselves to what they need. It will have a direct impact on their neighbours, if we start seeing sorts of purchases which are not required.”",
+        "Related: The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
+        "In New Zealand, government advice is for residents to stock up on three days’ worth of food, toilet paper and cash due to the “cascading effects” of possible disaster. The UK has offered similar advice.",
+        "The Reserve Bank of Australia has declined to back its New Zealand counterpart’s request that households open a second bank account in case of cyber-attacks.",
+        "A number of the 60-odd companies affected by cyber-attacks in December are retailers, but shopping at these stores remained online as of Friday.",
+        "In the majority of cases, companies said that hackers had not been able to access customers’ payment details. The exception was outdoor equipment retailer 4WD Supacentre, which said cybercriminals may have captured some of its customers’ payment details from the period 30 November to 9 December.",
+        "A swathe of businesses had their customers’ information exposed during an attack on third-party marketing platform Yotpo, which runs customer rewards programs, product ratings and reviews.",
+        "Some merchants suggested their customers’ data was affected even though the brand was no longer using Yotpo’s platform, indicating that the third-party provider had not deleted customers’ personal information."
       ],
-      "core_idea": "Trump says ending the war in Ukraine needs both sides to act, as G20 talks in Miami reach their last day.",
-      "summary": "Trump said \"it takes two to tango\" to end the war in Ukraine after Putin addressed the G20. Tuesday is the final day of talks in Miami. After that the UK takes over the G20 presidency for next year.",
-      "reading_minutes": 1,
+      "core_idea": "Woolworths' online shopping will stay down until the new year after a cyber-attack, while rival Coles urges customers to shop early for Christmas.",
+      "summary": "Woolworths has been offline for over a week after a cyber-attack hit key internal systems, causing food shortages in some areas and shutting online shopping at Woolworths and Big W. Its chief executive says online shopping should return in early 2027, possibly weeks away. Coles is still working normally but warns it may not keep up if people rush from 22 December, and the government is asking Australians not to stockpile. More than 60 Australian organisations have reported cyber-attacks this December.",
+      "reading_minutes": 3,
       "blue_words": [
         {
-          "word": "G20",
-          "definition": "a group of the world's 20 biggest economies whose leaders meet each year"
+          "word": "analogue systems",
+          "definition": "non-digital ways of working, such as paper and manual processes"
         },
         {
-          "word": "presidency",
-          "definition": "the role of leading and hosting the group for a year"
+          "word": "cool rooms",
+          "definition": "large refrigerated storage rooms for fresh food"
+        },
+        {
+          "word": "stockpiling",
+          "definition": "buying and storing large amounts of something in case of shortage"
+        },
+        {
+          "word": "cascading effects",
+          "definition": "a chain of problems where one failure causes others"
+        },
+        {
+          "word": "third-party",
+          "definition": "an outside company that provides a service to another business"
         }
       ],
       "yellow_parts": [
-        "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event."
+        "Woolworths has now been offline for more than week as one of the worst-affected victims of a cyber-hacking wave that has swept Australia.",
+        "The second of two cyber-attacks took down some of Woolworths’ key internal digital systems, leaving online shopping services unavailable and staff forced to switch to analogue systems.",
+        "The company said online shopping would not be available until the new year, leaving those who rely on Woolworths’ deliveries for Christmas to make alternative plans.",
+        "Customers have been urged to do their Christmas grocery shopping this weekend, with the supermarket’s chief operations officer warning it may not be able to keep up if shoppers start swarming from 22 December onwards."
       ]
     },
     {
-      "id": "bbc:cky86z8jyp3zo",
-      "source": "bbc",
-      "source_name": "BBC News",
-      "section": null,
-      "title": "Burnham and Johnson in row over UK's position on Ukraine",
-      "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/cky86z8jyp3zo",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c69/live/c2cbc660-f82c-11f1-bbd8-0b4d8c18bdd2.jpg",
-      "published_at": "2026-12-15T05:50:23Z",
-      "full_text": false,
+      "id": "guardian:world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "World news",
+      "title": "Two Iranian men jailed for spying on UK-based journalists",
+      "byline": "Guardian staff and agencies",
+      "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
+      "image_url": "https://media.guim.co.uk/2e6d983f6c2897583dadca33166d287d9bc40b73/0_0_5906_4724/500.jpg",
+      "published_at": "2026-12-18T01:34:24Z",
+      "full_text": true,
       "paragraphs": [
-        "A two-word phrase is at the heart of the back and forth between the UK's current and former prime minister, writes BBC political editor Chris Mason."
+        "Two Iranian men were jailed on Thursday for spying on journalists in Britain on behalf of Iran’s ⁠Revolutionary Guards.",
+        "Mostafa Sepahvand, 41, ⁠and Farhad Manesh, ​46, were convicted last month of carrying out surveillance on journalists who worked for London-based Iran International, a Persian-language television station critical of Tehran, between August 2024 ⁠and March last year.",
+        "Sepahvand was also convicted of planning a violent attack on one or more of their targets. He was jailed for nine years at London’s Old Bailey court while ⁠Manesh was sentenced to four years in prison.",
+        "Related: Iranian ambassador summoned by foreign secretary after man charged with spying on UK staff",
+        "Police said Sepahvand was directed by the Revolutionary Guards or “middlemen” for the Iranian ​intelligence and had recruited Manesh. Their activities were unmasked ‌by a covert operation by counter-terrorism ‌detectives and operatives from MI5.",
+        "“These men are facing lengthy prison sentences and it shows how carrying ‌out criminal work on behalf of the Iranian state is a fool’s errand,” senior national coordinator for counter-terrorism policing Vicki Evans said.",
+        "The defendants visited addresses linked to their targets, took photos and videos and used platforms such as ChatGPT to research them online. The pair came to the UK illegally between 2016 and 2022 – Sepahvand in the back of a lorry and Manesh in a small boat.",
+        "They appear to be part of a growing new tactic used by hostile states in which “proxies” are hired to work for foreign security forces, with often little idea who they are targeting or why.",
+        "London has repeatedly accused Iran of being responsible for malign activity in Britain, accusations Tehran has denied. Iran’s embassy in London said it categorically rejected the assertion the Iranian state was involved in the Sepahvand case.",
+        "Prime minister Andy Burnham has said Iran was “highly likely” to be behind ‌a suspected plot in September targeting RAF Fairford, an airbase used by the US for strikes on Iran, after which US president Donald Trump withdrew American B-1 bombers.",
+        "Earlier this month, ​a British-Iranian dual national was charged with spying on Foreign Office staff at the behest of an Iran-based handler, while the government also blamed Iranian state actors for a cyber-attack on industrial devices around the world in July.",
+        "The head of MI5, Ken McCallum, said in October that Iran-linked operations had led to more than 50 arrests in ⁠the last year and state threats had quadrupled in the last decade.",
+        "During his trial ​Sepahvand was heard asking for £150,000 ($199,000) to ​carry out a violent attack on ​at least one of their targets, which included two Iran International journalists and the chief executive ​of UK Lawyers for ‌Israel.",
+        "One of the ​targets said in a ​victim impact statement that he knew there was a longstanding threat from Iran but the discovery that there were operatives in Britain was terrifying.",
+        "The trial was the fourth case in Britain relating to Iran International since late 2023, with two Romanian men jailed in July for stabbing a journalist outside his home in 2024.",
+        "With Reuters"
       ],
-      "core_idea": "The current and former UK prime ministers, Burnham and Johnson, are arguing over Britain's position on Ukraine.",
-      "summary": "Burnham and Johnson are in a public row about the UK's stance on Ukraine. BBC political editor Chris Mason says a two-word phrase is at the centre of the dispute. This is only a short excerpt, so the full details are in the BBC article.",
-      "reading_minutes": 1,
+      "core_idea": "Two Iranian men were jailed in London for spying on journalists from an Iranian TV channel on behalf of Iran's Revolutionary Guards.",
+      "summary": "Mostafa Sepahvand and Farhad Manesh watched and researched journalists at Iran International, a London-based TV station critical of Iran's government. Sepahvand, who was also convicted of planning a violent attack, got nine years in prison and Manesh got four. Police say this is part of a growing tactic where hostile states hire 'proxies' to do their work, while Iran denies involvement. The head of MI5 says Iran-linked operations led to more than 50 arrests in the past year.",
+      "reading_minutes": 2,
       "blue_words": [
         {
-          "word": "political editor",
-          "definition": "the senior journalist who covers government and politics for a news outlet"
+          "word": "Revolutionary Guards",
+          "definition": "a powerful branch of Iran's armed forces"
+        },
+        {
+          "word": "surveillance",
+          "definition": "secretly watching and tracking people"
+        },
+        {
+          "word": "covert operation",
+          "definition": "a secret investigation carried out without the targets knowing"
+        },
+        {
+          "word": "proxies",
+          "definition": "people hired to act for someone else, often hiding who is really behind it"
+        },
+        {
+          "word": "malign activity",
+          "definition": "harmful or hostile actions"
+        },
+        {
+          "word": "victim impact statement",
+          "definition": "a statement in court describing how a crime affected the victim"
         }
       ],
       "yellow_parts": [
-        "A two-word phrase is at the heart of the back and forth between the UK's current and former prime minister, writes BBC political editor Chris Mason."
+        "Two Iranian men were jailed on Thursday for spying on journalists in Britain on behalf of Iran’s ⁠Revolutionary Guards.",
+        "He was jailed for nine years at London’s Old Bailey court while ⁠Manesh was sentenced to four years in prison.",
+        "They appear to be part of a growing new tactic used by hostile states in which “proxies” are hired to work for foreign security forces, with often little idea who they are targeting or why.",
+        "The head of MI5, Ken McCallum, said in October that Iran-linked operations had led to more than 50 arrests in ⁠the last year and state threats had quadrupled in the last decade."
       ]
     },
     {
-      "id": "bbc:cqe87xknz10wo",
+      "id": "bbc:c50mddrpy3j4o",
       "source": "bbc",
       "source_name": "BBC News",
       "section": null,
-      "title": "Social care failings in England enough to make blood boil, says government review",
+      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
       "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad33/live/8126dfa0-f7f6-11f1-955c-975520b26ff2.jpg",
-      "published_at": "2026-12-15T00:41:44Z",
+      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
+      "published_at": "2026-12-17T20:47:12Z",
       "full_text": false,
       "paragraphs": [
-        "Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul."
+        "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate."
       ],
-      "core_idea": "A government review found devastating failures in England's social care system and says it needs a radical overhaul.",
-      "summary": "An interim report from the Casey Commission says failings in England's social care are bad enough to \"make blood boil\". It calls for a radical overhaul of the system. This is a first report, with a final one still to come.",
+      "core_idea": "The prime minister plans to replace the House of Lords with an indirectly elected senate, and Buckingham Palace has raised concerns.",
+      "summary": "The prime minister's 10-year plan includes scrapping the House of Lords and replacing it with a senate that is indirectly elected. Buckingham Palace has raised concerns about the details. The prime minister says he is confident he can address them.",
       "reading_minutes": 1,
       "blue_words": [
         {
-          "word": "social care",
-          "definition": "help with daily living for older or disabled people, outside of hospitals"
+          "word": "indirectly elected",
+          "definition": "chosen by elected officials rather than voted for by the public"
         },
         {
-          "word": "interim report",
-          "definition": "an early report given before the final one is finished"
-        },
-        {
-          "word": "overhaul",
-          "definition": "a complete repair or redesign"
+          "word": "senate",
+          "definition": "an upper house of parliament that reviews laws"
         }
       ],
       "yellow_parts": [
-        "Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul."
+        "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate."
       ]
     },
     {
-      "id": "bbc:ckn90ww23xg9o",
+      "id": "bbc:cry866qv85q1o",
       "source": "bbc",
       "source_name": "BBC News",
       "section": null,
-      "title": "UK electric vehicle sales target to be cut by government",
+      "title": "What's in the prime minister's plan?",
       "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b5c/live/2ebef1e0-18bc-11f1-97ba-493bedc7637b.png",
-      "published_at": "2026-12-14T22:02:39Z",
+      "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6220/live/fe74ac80-fa21-11f1-b462-6bbda1ac84cb.jpg",
+      "published_at": "2026-12-17T14:24:29Z",
       "full_text": false,
       "paragraphs": [
-        "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission."
+        "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water."
       ],
-      "core_idea": "The UK government is going to lower its target for electric vehicle sales.",
-      "summary": "The government plans to cut its electric vehicle sales target. Under current rules, new petrol and diesel cars are due to be phased out by 2030, and all new cars must be zero emission by 2035.",
+      "core_idea": "The prime minister's plan sets out a vision for the UK covering housing, transport and water.",
+      "summary": "The prime minister has released a plan that he says gives a clear vision for the UK. It includes announcements on housing, transport and water.",
       "reading_minutes": 1,
       "blue_words": [
         {
-          "word": "zero emission",
-          "definition": "giving off no exhaust gases such as carbon dioxide while driving"
-        },
-        {
-          "word": "phased out",
-          "definition": "gradually stopped over a period of time"
+          "word": "clear vision",
+          "definition": "a plain, simple statement of long-term goals"
         }
       ],
       "yellow_parts": [
-        "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission."
+        "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water."
+      ]
+    },
+    {
+      "id": "bbc:cqj9mmre7v1mo",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
+      "published_at": "2026-12-17T23:57:19Z",
+      "full_text": false,
+      "paragraphs": [
+        "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+      ],
+      "core_idea": "The US Congress overrode Donald Trump's veto, so a new bill on releasing Epstein files is now law.",
+      "summary": "Trump vetoed a bill about new Epstein files, saying it put victims' privacy at risk and could expose officials to legal attack. Hours later Congress overrode his veto, a rare rebuke of the president. The bill has now become law.",
+      "reading_minutes": 1,
+      "blue_words": [
+        {
+          "word": "vetoed",
+          "definition": "officially rejected a bill so it cannot become law"
+        },
+        {
+          "word": "rebuke",
+          "definition": "a sharp public criticism"
+        }
+      ],
+      "yellow_parts": [
+        "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+      ]
+    },
+    {
+      "id": "bbc:c6n4kkwwvyl3o",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
+      "published_at": "2026-12-18T02:38:57Z",
+      "full_text": false,
+      "paragraphs": [
+        "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher."
+      ],
+      "core_idea": "Recent clashes with Congress show Trump what dealing with a hostile Congress will be like from next month.",
+      "summary": "Trump faced a fierce rebuke from Congress over an Epstein bill, and his commerce secretary was questioned for hours. The BBC's Anthony Zurcher says this is a preview of how an adversarial Congress will treat him from next month.",
+      "reading_minutes": 1,
+      "blue_words": [
+        {
+          "word": "adversarial",
+          "definition": "opposing and hostile"
+        },
+        {
+          "word": "grilled",
+          "definition": "questioned closely and at length"
+        }
+      ],
+      "yellow_parts": [
+        "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher."
       ]
     }
   ]
