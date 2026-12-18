@@ -3,6 +3,10 @@
 These are the instructions for the scheduled Claude task. It runs every day
 after the "fetch articles" GitHub Action has saved `raw/<date>.json`.
 
+Since the Claude API step was added, that Action normally writes
+`analysis/<date>.json` itself right after fetching. This task is now a
+backup: step 2 makes it stop when the notes already exist.
+
 ## Steps
 
 1. Make sure you have the latest `main` (`git checkout main && git pull`).

@@ -1,4 +1,4 @@
-name: Morning Ink 1 - fetch articles
+name: Morning Ink 1 - fetch articles and write notes
 
 on:
   schedule:
@@ -10,10 +10,16 @@ on:
     - cron: "37 5 * * *"    # backup, just before the nightly notes task
     - cron: "11 7 * * *"    # backup
     - cron: "41 9 * * *"    # last backup, before the evening notes check
-  workflow_dispatch: {}   # adds a "Run workflow" button for testing
+  workflow_dispatch:      # adds a "Run workflow" button for testing
+    inputs:
+      rewrite_notes:
+        description: "Write today's notes again with the Claude API, even if they exist"
+        type: boolean
+        default: false
 
 permissions:
-  contents: write         # lets the job save raw/<date>.json to the repo
+  contents: write         # lets the job save raw/ and analysis/ files to the repo
+  actions: write          # lets it start the "publish and email" workflow
 
 concurrency:
   group: morning-ink
@@ -22,7 +28,7 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
@@ -36,12 +42,10 @@ jobs:
           fi
 
       - uses: actions/setup-python@v5
-        if: steps.check.outputs.done != 'true'
         with:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-        if: steps.check.outputs.done != 'true'
 
       - name: Fetch today's Guardian and BBC articles
         if: steps.check.outputs.done != 'true'
@@ -58,3 +62,43 @@ jobs:
           git diff --cached --quiet || git commit -m "Articles for $(date -u +%F)"
           git pull --rebase
           git push
+
+      - name: Check if today's notes are still needed
+        id: notes
+        env:
+          HAS_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' }}
+          REWRITE: ${{ inputs.rewrite_notes == true }}
+        run: |
+          git pull --quiet
+          D=$(date -u +%F)
+          if [ "$HAS_KEY" != "true" ]; then
+            echo "No ANTHROPIC_API_KEY secret yet, so the scheduled Claude task writes the notes."
+          elif [ ! -f "raw/$D.json" ]; then
+            echo "No articles for $D yet."
+          elif [ -f "analysis/$D.json" ] && [ "$REWRITE" != "true" ]; then
+            echo "Notes for $D already exist, nothing to do."
+          else
+            echo "needed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Write today's notes with Claude (Opus 5.5)
+        if: steps.notes.outputs.needed == 'true'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python news_job.py notes
+
+      - name: Save the notes and start publishing
+        if: steps.notes.outputs.needed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          D=$(date -u +%F)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add analysis
+          git commit -m "Notes for $D"
+          git pull --rebase
+          git push
+          # A push made by an Action does not start other workflows by
+          # itself, so start "publish and email" directly.
+          gh workflow run publish.yml --ref main
