@@ -113,6 +113,20 @@ Without the three email secrets, everything works and the email is skipped.
 3. Tell me it's done, and I'll run the Claude step once by hand so you can see
    the whole thing work.
 
+## Dev mode and stage mode
+
+The file `MODE.txt` holds one word:
+
+- `dev`: no API key used and no cost. The scheduled Claude task writes the
+  notes on your subscription (about 05:40 UTC).
+- `stage`: GitHub writes the notes with the Claude API (Claude Opus 5.5)
+  right after fetching, about 30 cents a day. The scheduled task stays as a
+  backup and stops at once when the notes already exist.
+
+To switch, open `MODE.txt` on GitHub, click the pencil, change the word,
+and click **Commit changes**. The **Run workflow** checkbox "Write today's
+notes again with the Claude API" uses the API once, even in dev mode.
+
 ## Claude API key
 
 1. At platform.claude.com, sign in (or sign up), open **Settings → Billing**,
