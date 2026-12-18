@@ -10,7 +10,12 @@ on:
     - cron: "37 5 * * *"    # backup, just before the nightly notes task
     - cron: "11 7 * * *"    # backup
     - cron: "41 9 * * *"    # last backup, before the evening notes check
-  workflow_dispatch: {}   # adds a "Run workflow" button for testing
+  workflow_dispatch:      # adds a "Run workflow" button for testing
+    inputs:
+      rewrite_notes:
+        description: "Write today's notes again with the Claude API, even if they exist"
+        type: boolean
+        default: false
 
 permissions:
   contents: write         # lets the job save raw/ and analysis/ files to the repo
@@ -62,6 +67,7 @@ jobs:
         id: notes
         env:
           HAS_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' }}
+          REWRITE: ${{ inputs.rewrite_notes == true }}
         run: |
           git pull --quiet
           D=$(date -u +%F)
@@ -69,7 +75,7 @@ jobs:
             echo "No ANTHROPIC_API_KEY secret yet, so the scheduled Claude task writes the notes."
           elif [ ! -f "raw/$D.json" ]; then
             echo "No articles for $D yet."
-          elif [ -f "analysis/$D.json" ]; then
+          elif [ -f "analysis/$D.json" ] && [ "$REWRITE" != "true" ]; then
             echo "Notes for $D already exist, nothing to do."
           else
             echo "needed=true" >> "$GITHUB_OUTPUT"
