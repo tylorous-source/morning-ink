@@ -13,7 +13,7 @@ on:
   workflow_dispatch:      # adds a "Run workflow" button for testing
     inputs:
       rewrite_notes:
-        description: "Write today's notes again with the Claude API, even if they exist"
+        description: "Write today's notes again with the Claude API, even in dev mode"
         type: boolean
         default: false
 
@@ -71,8 +71,11 @@ jobs:
         run: |
           git pull --quiet
           D=$(date -u +%F)
-          if [ "$HAS_KEY" != "true" ]; then
-            echo "No ANTHROPIC_API_KEY secret yet, so the scheduled Claude task writes the notes."
+          MODE=$(tr -d '[:space:]' < MODE.txt 2>/dev/null || echo dev)
+          if [ "$MODE" != "stage" ] && [ "$REWRITE" != "true" ]; then
+            echo "Dev mode (MODE.txt says '$MODE'): no API key used, the scheduled Claude task writes the notes."
+          elif [ "$HAS_KEY" != "true" ]; then
+            echo "No ANTHROPIC_API_KEY secret, so the scheduled Claude task writes the notes."
           elif [ ! -f "raw/$D.json" ]; then
             echo "No articles for $D yet."
           elif [ -f "analysis/$D.json" ] && [ "$REWRITE" != "true" ]; then
