@@ -1,612 +1,544 @@
 {
   "schema_version": 1,
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T13:14:49Z",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T05:42:05Z",
   "model": "Claude (Morning Ink nightly task)",
   "articles": [
     {
-      "id": "guardian:world/2026/dec/18/womens-shelters-afd-state-fear-funding",
+      "id": "guardian:world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
       "source": "guardian",
       "source_name": "The Guardian",
       "section": "World news",
-      "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
-      "byline": "Kate Connolly in Berlin",
-      "url": "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
-      "image_url": "https://media.guim.co.uk/0029dc91eed1d28ed1c388a3e38d85a4cc870e48/661_0_6630_5304/500.jpg",
-      "published_at": "2026-12-18T05:00:03Z",
+      "title": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
+      "byline": "Shaun Walker",
+      "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+      "image_url": "https://media.guim.co.uk/491ca3176185cb8b62e761b97c03afda14a9ba3a/485_0_5000_4000/500.jpg",
+      "published_at": "2026-12-19T05:00:28Z",
       "full_text": true,
       "paragraphs": [
-        "Women’s shelters in the east German state of Saxony-Anhalt have said their futures remain in doubt despite its far-right premier appearing to reverse a plan to freeze their funding after a torrent of criticism and a warning he would be “a danger to women” if it went ahead.",
-        "Ulrich Siegmund, the new state leader for the Alternative für Deutschland (AfD), announced a budget freeze as soon as the party came to power last week. Police and schools would be exempt, but not Saxony-Anhalt’s 19 shelters for women and children fleeing violence, the party indicated.",
-        "Siegmund told the state parliament this week that future decisions needed to be based on “what our actual needs are”. He added: “The fact [is] that we are dealing with an above-average share of people with a migration background in these shelters.”",
-        "A swift public outcry ensued, with women’s rights campaigners saying the move would be an abdication of the state’s legal duties. Karin Prien, the federal family minister, made an unusual intervention into state affairs, warning Siegmund he would be a “danger to women” if his budget freeze forced shelters to close.",
-        "Siegmund issued a video statement to his social media followers on Wednesday evening saying the shelters would be kept open – without going into detail as to how – and condemning the reaction as “hysterical”.",
-        "“A massive wave of hysteria and fearmongering is being whipped up – completely unnecessarily,” he said, adding his government remained committed to supporting women’s shelters. “Naturally, the necessary funds will be provided to ensure their continued existence,” Siegmund said.",
-        "Those running the shelters remain unconvinced. Already struggling for funds before the AfD took power, they say they are on the verge of having to shut centres and affiliated counselling services and verbal agreements about continued funding are not assurance enough.",
-        "Organisers of at least one centre have said they may be forced to turn women away and discharge people living there before Christmas. Last year, Saxony-Anhalt’s shelters admitted 496 women and 455 children.",
-        "In an attempt to tide the shelters over until the financial situation is clearer or the federal government steps in, some advocates have launched crowdfunding appeals.",
-        "The association Frauenhauskoordinierung (women’s shelter coordination, FHK), which provides professional support to women’s shelters and specialised counselling centres across Germany, condemned the way statistics on shelter residents were repeatedly used by the AfD to portray violence against women as a “migration problem”. The anti-immigration party has vowed to carry out more deportations while in office.",
-        "One representative of the AfD in Saxony-Anhalt, Felix Zietmann, said this week that shelter occupancy was linked to migration, blaming immigrants for allegedly filling “German women’s shelters”.",
-        "Karin Tschernich-Weiske, an MP from the conservative Christian Democratic Union party, urged the Saxony-Anhalt finance minister, Peter Kurth, to release the funds, saying: “It’s about protecting women and children, not about the citizenship of perpetrators.”",
-        "Campaigners say there were 142,800 female victims of intimate partner violence across Germany in 2025.",
-        "Nationwide, according to police statistics, about 69% of victims and 64% of suspected perpetrators had German citizenship. In Saxony-Anhalt, about 84% of victims and 82% of suspects were German nationals.",
-        "According to FHK, 36% of women in Germany’s shelters in 2023 held German citizenship. Advocates point out migrant or refugee women are more likely to need shelter accommodation as they are less likely to have a family or social networks to support them.",
-        "As a signatory to the Istanbul convention to prevent and combat violence against women, Germany is obliged to provide women with adequate safe accommodation, regardless of their nationality or origin."
+        "For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public messaging from western and Russian politicians and intelligence officials about the potential for conflict.",
+        "In September, the Polish prime minister, Donald Tusk, said Russia was planning to launch imminent missile attacks on Nato states, citing intelligence reports, while in October, the British defence secretary, Wes Streeting, said his country could face war by 2030.",
+        "This came at the end of a year in which Russia’s sabotage operations in Europe intensified: a drone packed with explosives was found at Leipzig airport, apparently planted there by operatives with links to Russian military intelligence. The threat of war has even brought down a government, with the Latvian government falling in May after Ukrainian drones subjected to Russian jamming veered off course and slammed into an oil storage facility.",
+        "At the G20 earlier this week, the Russian foreign minister, Sergei Lavrov, smiled while chatting with JD Vance and Marco Rubio at an evening reception. But the jolly images of Lavrov, and Vladimir Putin’s video address to the summit, will hardly have reassured European politicians, who fear Moscow is preparing to expand the conflict in Ukraine and push Europe’s security to the brink. Indeed, many fear Putin may want to use the window while Trump is in the White House to test Nato’s article 5.",
+        "Russia, for its part, has claimed the west is about to launch an attack, with top officials including Putin referencing an implausible transcript of a purported call between Emmanuel Macron and Andy Burnham as “proof” that Europe wants to seize the Russian exclave of Kaliningrad and crush Russia militarily. On Thursday, the Russian defence minister, Andrei Belousov, said Nato was preparing an attack on Russia “by 2030”. More credibly, a recent report in the Dutch newspaper De Volkskrant revealed an alleged secret intelligence alliance of several European countries involved in offensive cyber operations against Russia.",
+        "The Russian president is convinced that European countries are active participants in the Ukraine war, through providing weapons, advisers and intelligence to Kyiv, according to one source close to the Kremlin. “So he thinks Russia has the moral right to carry out war against the west. OK, you don’t admit you are backing Ukraine, we won’t admit the drones in Leipzig. They see it as absolute reciprocity. I’m not sure if many Europeans understand just how dangerous the moment we are in now is.”",
+        "Most observers assess Russian tanks rolling into Nato territory any time soon to be an implausible scenario, but towards the end of the summer, the CIA briefed European intelligence partners on reports about a growing threat of Russia carrying out a small-scale incursion to test Nato’s boundaries.",
+        "“It could involve a limited incursion, false-flag provocations, a massive influence campaign,” Michal Koudelka, the head of the Czech Republic’s BIS security service, said in September, suggesting that such an operation could take place in a matter of months. Others disagreed. “We don’t see indications of an imminent attack,” said Normunds Mežviets, the director general of the VDD, Latvia’s security service. He suggested that increased signs of an attack could simply be part of Russia’s attempts to spread anxiety in European capitals.",
+        "Related: Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
+        "It is telling that even those with access to the intelligence have disagreed on how to interpret it. Perhaps the most difficult task for western intelligence agencies is to work out which parts of Moscow’s response are posturing and which reflect genuine plans or fears.",
+        "“It’s a tough judgment to make: what are the questions on which they are genuinely concerned, and in what areas are their aggressive signals more strategic? It’s part of their deterrence strategy to posture quite aggressively,” said Matti Pesu of the Finnish Institute of International Affairs in Helsinki.",
+        "In some European capitals, intelligence agencies say attempts by politicians to match Russia’s forceful rhetoric could prove counterproductive, risking a situation reminiscent of the 1983 cold war standoff, when the Soviet leadership was convinced that Nato exercises were a prelude to an attack on Moscow.",
+        "“There is a danger of misunderstanding, and of escalation against escalation. We have a big job constantly talking about this to policymakers,” said one intelligence official. They conceded that it was a tough task to find the right line between standing up to Moscow while at the same time getting across that Europe has no desire for escalation.",
+        "The official said the Russian elite had perceived some recent European statements as threats, a conclusion drawn from both the public messaging of Russian officials and visible “in the intelligence” about private conversations.",
+        "These fears have prompted some more careful political language in recent weeks and may be behind the pronouncements by the MI6 chief, Blaise Metreweli, and the prime minister, Andy Burnham, that Britain is not planning the “strategic defeat” of Russia, but merely wants to push Russia out of Ukraine.",
+        "Moscow has been particularly concerned about plans to close the Baltic Sea to shipping, according to the Wall Street Journal, which reported that a recent call to Putin by the leaders of Finland and Norway was partly aimed at reassuring the Russian leader that no such plan existed. There is also concern about the position of Kaliningrad, the exclave surrounded by the Nato members Poland and Lithuania. “There is extreme paranoia regarding everything in Kaliningrad,” said the intelligence official.",
+        "A security official from a different European country disagreed, saying the idea that Russia feared an attack and thus required escalation was part of a Kremlin ploy to freak Europe out. “We don’t see that they have any real fears about a western attack against them,” said the official.",
+        "Kaliningrad has come into focus over recent weeks after Ukrainian officials said Russia planned to station 40,000 extra troops there, and increased activity by Russian military cargo planes was noted. But Konrad Muzyka, a Polish military analyst, said it was “highly unlikely” that Russia could deploy anything like 40,000 troops to the region, and said the increased traffic could simply be an attempt by Moscow to project strength. “Russian threat perception is something that remains hard to understand. Are they genuinely worried or is it a psychological operation or an informational operation?” he said.",
+        "Most observers agree that Russia is likely to continue – and escalate – its “grey zone” tactics of sabotage and assassinations, particularly focused on the defence industry. The drone at Leipzig airport was believed to have targeted a cargo plane with Ukrainian military supplies. Defence industry executives in some countries have been put under police protection amid reported assassination threats from Russia. The goal of the campaign, western officials believe, is to cause direct damage to Ukrainian support infrastructure and also to fray western support for Ukraine by showing societies and their leaders that it has a cost.",
+        "The real danger may come not from a planned invasion but from a cycle of mutual escalation. Russian sources claim a Ukrainian attack that ends up having mass civilian casualties could prompt escalation against Kyiv’s western backers. European sources fear the increasing brazenness of Russia’s sabotage campaign could cause mass casualties and spark a panic over how to respond.",
+        "“We have to start reasoning as if Leipzig was a success,” said one intelligence official. “How would the political crisis have looked? We’re really close to that, it could happen tomorrow.”",
+        "Additional reporting by Pjotr Sauer"
       ],
-      "core_idea": "Women’s shelters in the German state of Saxony-Anhalt still fear they may close, even though the far-right AfD state leader has backed away from freezing their funding.",
-      "summary": "After taking power last week, AfD state leader Ulrich Siegmund announced a budget freeze that did not spare the state’s 19 women’s shelters, and he linked shelter use to migrants. After public anger, including a warning from the federal family minister, he said in a video that the shelters would stay open but did not explain how. Shelter workers say spoken promises are not enough, some may have to turn women away before Christmas, and advocates have started crowdfunding to keep them going. Critics also point out that most victims and suspects in the state are German, and that Germany must provide safe housing for all women under an international agreement.",
-      "reading_minutes": 3,
+      "core_idea": "Europe fears a wider conflict with Russia, but intelligence agencies disagree about how real the danger is and what Russia will do next.",
+      "summary": "For the first time since the cold war, a broad European war with Russia is a top political worry, after a year of Russian sabotage such as an explosive drone found at Leipzig airport. Some spy chiefs warn Russia could test Nato with a small incursion, while others see no signs of an imminent attack. Officials struggle to tell which Russian signals are posturing and which reflect real plans or fears. Many think the biggest risk is a cycle of escalation, for example if sabotage caused mass casualties.",
+      "reading_minutes": 5,
       "blue_words": [
         {
-          "word": "far-right",
-          "definition": "Holding very strongly nationalist and conservative political views."
+          "word": "exclave",
+          "definition": "A piece of a country cut off from the main part and surrounded by other countries."
         },
         {
-          "word": "premier",
-          "definition": "The head of government of a German state."
-        },
-        {
-          "word": "abdication",
-          "definition": "Giving up or failing to carry out a duty or responsibility."
-        },
-        {
-          "word": "migration background",
-          "definition": "Having moved to the country from abroad, or having parents who did."
-        },
-        {
-          "word": "fearmongering",
-          "definition": "Deliberately spreading fear or alarm."
-        },
-        {
-          "word": "crowdfunding appeals",
-          "definition": "Requests for many members of the public to give small amounts of money, often online."
-        },
-        {
-          "word": "intimate partner violence",
-          "definition": "Abuse or violence by a current or former romantic partner."
-        },
-        {
-          "word": "signatory",
-          "definition": "A country that has formally signed and agreed to an international agreement."
-        }
-      ],
-      "yellow_parts": [
-        "Women’s shelters in the east German state of Saxony-Anhalt have said their futures remain in doubt despite its far-right premier appearing to reverse a plan to freeze their funding after a torrent of criticism and a warning he would be “a danger to women” if it went ahead.",
-        "Already struggling for funds before the AfD took power, they say they are on the verge of having to shut centres and affiliated counselling services and verbal agreements about continued funding are not assurance enough.",
-        "Nationwide, according to police statistics, about 69% of victims and 64% of suspected perpetrators had German citizenship.",
-        "As a signatory to the Istanbul convention to prevent and combat violence against women, Germany is obliged to provide women with adequate safe accommodation, regardless of their nationality or origin."
-      ]
-    },
-    {
-      "id": "guardian:uk-news/2026/dec/18/traffic-britain-motorways-peak-christmas",
-      "source": "guardian",
-      "source_name": "The Guardian",
-      "section": "UK news",
-      "title": "Traffic on UK roads expected to peak on Friday as Christmas getaway begins",
-      "byline": "Gwyn Topham Transport correspondent",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/18/traffic-britain-motorways-peak-christmas",
-      "image_url": "https://media.guim.co.uk/1e1436e5c53c2ab4dd335d14a567bfc1bc0de681/317_0_3278_2624/500.jpg",
-      "published_at": "2026-12-18T05:00:01Z",
-      "full_text": true,
-      "paragraphs": [
-        "Drivers have been warned to prepare for heavy traffic on Friday, which is predicted to be the busiest day of the Christmas season on Britain’s roads as getaway trips coincide with the last big commute.",
-        "Almost 25m cars are expected to be on the roads, according to motoring organisation estimates, while departures are forecast to peak at some airports.",
-        "Roads are likely to be at their busiest on Friday afternoon, with long delays forecast on motorways around big cities.",
-        "The RAC said this Christmas was expected to be the second busiest it has recorded for leisure trips – lower only than last year – with 34.9m such drives planned in the week leading up to Christmas Eve.",
-        "According to the AA’s surveys, 24.9m cars will be driven on Friday. The worst of the traffic is expected on the M4/M5 interchange near Bristol; the M25 near Heathrow airport and around Bluewater, Kent; the M6 and M42 near Birmingham; the M60 near the Trafford Centre, Manchester; the M1 near Meadowhall, Sheffield; and the M8 between Glasgow and Edinburgh.",
-        "Inrix, a transport analytics company, has also highlighted congestion hotspots on the M20 westbound in Kent, with long queues forecast on Friday.",
-        "The RAC said getaway journeys would peak again on 23 December and Christmas Eve.",
-        "The heavy traffic is forecast despite many drivers surveyed reporting concerns over the price of fuel since the Iran war. Pump prices have fallen in recent weeks, but the cost of a litre of petrol is still about 13p more than a year ago.",
-        "The budget airline easyJet said its busiest day of the holiday period would be Friday, with more than 1,800 flights.",
-        "London Heathrow expects its departures to peak from Friday over the weekend, with arrivals at their highest the following weekend. The airport said New York and Delhi would be among its busiest routes in December.",
-        "Getaway train travel is likely to peak this weekend, with train services on some of Great Britain’s busiest railway lines significantly disrupted by engineering works later in the holiday period.",
-        "Trains do not run on Christmas Day and there are few services on Boxing Day. Some works will close lines on Christmas Eve.",
-        "Owing to work on the lines leading into London Paddington, most trains from London to Wales and the west of England will start and finish at Reading, with some services diverting around Oxford to London Euston, from 27 December to 4 January.",
-        "Birmingham New Street, the busiest station outside London, will be closed for five days until 29 December.",
-        "Part of the east coast mainline between London, north-east England and Scotland will be closed on Christmas Eve.",
-        "Direct trains from London Liverpool Street to parts of Essex and Norfolk will also be affected during the holidays, with the closure of the eastern mainline around Forest Gate until 3 January.",
-        "The closure of Huddersfield station for six weeks from Christmas Day will delay TransPennine services between Leeds and Manchester.",
-        "Network Rail said the festive period was one of the few opportunities to carry out longer engineering projects at the busiest stations, and most of the railway would be open.",
-        "Anit Chandarana, its system operator director, said: “We have worked to keep services running wherever we can on the busiest travel days and to provide alternative journey options where work affects the usual route.”",
-        "Coach operators will provide more long-distance services during the holiday period. National Express said it would run more than 340 services from 94 locations, including airports, on Christmas Day. It will add more than 50,000 extra seats across its network over the holidays to meet added demand owing to rail closures.",
-        "The Department for Transport has granted an extra £5m to 50 local authorities to provide extra buses, including night buses in some urban areas, on New Year’s Eve.",
-        "Transport for London services will run every day bar Christmas Day, with a reduced tube and bus service on Boxing Day."
-      ],
-      "core_idea": "Friday is expected to be the busiest day of the Christmas season on Britain’s roads, while rail engineering works will disrupt train travel later in the holidays.",
-      "summary": "Almost 25m cars are expected on UK roads on Friday as holiday trips mix with the last big work commute, with the worst delays on motorways near big cities. Airports such as Heathrow and airline easyJet also expect Friday to be one of their busiest days. Road trips will peak again on 23 December and Christmas Eve. Engineering works will close or disrupt several major rail lines and stations over the holidays, so coach companies and extra local buses will help fill the gap.",
-      "reading_minutes": 3,
-      "blue_words": [
-        {
-          "word": "getaway",
-          "definition": "Trips people take when leaving home for the holidays."
-        },
-        {
-          "word": "commute",
-          "definition": "The regular trip people make to and from work."
-        },
-        {
-          "word": "interchange",
-          "definition": "A place where two motorways meet and connect."
-        },
-        {
-          "word": "analytics",
-          "definition": "The study of data to find patterns, such as traffic trends."
-        },
-        {
-          "word": "congestion hotspots",
-          "definition": "Places where traffic jams are especially likely."
-        },
-        {
-          "word": "engineering works",
-          "definition": "Repair and building work on railway tracks and stations."
-        },
-        {
-          "word": "mainline",
-          "definition": "A major railway route between big cities."
-        },
-        {
-          "word": "local authorities",
-          "definition": "Local councils that run services in a town or area."
-        }
-      ],
-      "yellow_parts": [
-        "Drivers have been warned to prepare for heavy traffic on Friday, which is predicted to be the busiest day of the Christmas season on Britain’s roads as getaway trips coincide with the last big commute.",
-        "The RAC said this Christmas was expected to be the second busiest it has recorded for leisure trips – lower only than last year – with 34.9m such drives planned in the week leading up to Christmas Eve.",
-        "Getaway train travel is likely to peak this weekend, with train services on some of Great Britain’s busiest railway lines significantly disrupted by engineering works later in the holiday period.",
-        "Network Rail said the festive period was one of the few opportunities to carry out longer engineering projects at the busiest stations, and most of the railway would be open."
-      ]
-    },
-    {
-      "id": "guardian:environment/2026/dec/18/woman-bitten-by-crocodile-attack-fitzroy-island-qld",
-      "source": "guardian",
-      "source_name": "The Guardian",
-      "section": "Environment",
-      "title": "Rare crocodile attack at Queensland’s popular Fitzroy Island leaves woman in hospital",
-      "byline": "Petra Stock",
-      "url": "https://www.theguardian.com/environment/2026/dec/18/woman-bitten-by-crocodile-attack-fitzroy-island-qld",
-      "image_url": "https://media.guim.co.uk/3a71f9172318c84f5d357ce2554e3f488d293ca1/89_0_4680_3745/500.jpg",
-      "published_at": "2026-12-18T04:22:24Z",
-      "full_text": true,
-      "paragraphs": [
-        "A woman is recovering in hospital after being bitten by a crocodile at Fitzroy Island, in what the tourism industry says is the first recorded incident at the popular destination.",
-        "The woman was bitten by a juvenile saltwater crocodile while swimming at Welcome Bay, about 20km east of Cairns, at around 1pm on Thursday, according to the Fitzroy Island Resort.",
-        "“The swimmer sustained injuries that are non-life threatening. Resort staff provided immediate first aid, and emergency services were contacted straight away,” the resort said in a statement. She was in a stable condition in the Cairns hospital on Friday.",
-        "Mark Olsen, the chief executive of Tourism Tropical North Queensland, described the it as “a really unusual incident”.",
-        "“Never before have we had an incident like this,” he said. “We were surprised to see that for the very first time we’ve seen an interaction [between crocodiles and humans] on either Fitzroy or Green Island.”",
-        "He said the tourism industry was “shocked” and “saddened” by the incident, and would continue to improve communication to ensure “our visitors and our locals are getting the information they need to stay safe in the water”.",
-        "Between December 1985 and 2026, there have been 37 non-fatal attacks and 16 fatal attacks by saltwater crocodiles on humans in Queensland, according to government data. According to Olsen, none had been recorded on Fitzroy Island until this week.",
-        "A crocodile in waters off Fitzroy Island has since been removed by rangers, and rehomed in accordance with the state’s management plan, a spokesperson for the environment department said.",
-        "However, the plan noted that removing crocodiles did “not guarantee the safety of recreational users of waterways”.",
-        "“No amount of crocodile removal can guarantee an area is crocodile free and make water based recreational activities completely safe. Crocodiles are a highly mobile species capable of travelling many kilometres in a day and could enter an area without necessarily being seen.”",
-        "Simon Booth, the director of Croc & Co consultancy, said crocodile populations had recovered across northern Australia since legal protections were introduced in the 1970s, and people needed to be aware of the risks when entering the water.",
-        "In Queensland, some animals had moved out to coral cays and islands, attracted by the rich biodiversity and available food sources, or in search of new territories as rivers and inland areas became more populated. Those same places were often popular swimming spots for people, he said. “Unfortunately crocodiles and humans don’t mix particularly well.”",
-        "Crocodiles were often territorial and could bite as a defensive response, or as a predatory response to test if something was edible, he said.",
-        "“You might have a saltwater crocodile sitting on the bottom of the water, and a snorkeler or someone unknowingly swims over the top or in close proximity to it. Or they’re also attracted by the movement and splashing in the water and they’ll just go in and have an investigative bite.”",
-        "Related: Disbelief as crocodile captured in Newcastle creek thousands of kilometres from natural habitat",
-        "Crocodiles were part of the natural environment and a significant drawcard for the tourism industry, Booth said. While there were proactive management strategies available, such as satellite tagging or translocation, as well as reducing attractants in tourist areas (such as fishing equipment or seafood waste), public education and personal responsibility remained important, he said.",
-        "“It is really important that people understand the risks, follow advice, [and] make appropriate decisions about what they’re doing in and around the water in crocodile habitats.”",
-        "Olsen said a crocodile had been seen in the area on 3 November, but it was observed for seven days and not seen again. Signage went up around the island on Thursday, discouraging people from getting in the water.",
-        "He said the tourism industry took safety seriously, and would work with the Queensland Parks and Wildlife Service on proactive monitoring.",
-        "Anyone who sees a crocodile was encouraged to report it via the QWildlife app, online or by calling 1300 130 372 so rangers could promptly respond."
-      ],
-      "core_idea": "A woman was bitten by a young saltwater crocodile at Fitzroy Island near Cairns, the first recorded crocodile attack at this popular spot.",
-      "summary": "A woman swimming at Welcome Bay on Fitzroy Island was bitten by a young saltwater crocodile on Thursday, and she is now in stable condition in a Cairns hospital. Tourism leaders say this is the first attack ever recorded there. A crocodile has since been removed by rangers, but officials warn that removal cannot make the water fully safe because crocodiles travel far. Experts say crocodile numbers have grown since they were protected in the 1970s, so people need to understand the risks, follow advice and report any crocodile they see.",
-      "reading_minutes": 3,
-      "blue_words": [
-        {
-          "word": "juvenile",
-          "definition": "Young, not yet fully grown."
-        },
-        {
-          "word": "coral cays",
-          "definition": "Small, low islands made of sand and broken coral."
-        },
-        {
-          "word": "biodiversity",
-          "definition": "The many different kinds of plants and animals living in a place."
-        },
-        {
-          "word": "territorial",
-          "definition": "Likely to defend an area it treats as its own."
-        },
-        {
-          "word": "drawcard",
-          "definition": "Something that attracts visitors."
-        },
-        {
-          "word": "satellite tagging",
-          "definition": "Fitting an animal with a device so its movements can be tracked by satellite."
-        },
-        {
-          "word": "translocation",
-          "definition": "Moving an animal from one place to another."
-        },
-        {
-          "word": "attractants",
-          "definition": "Things that draw animals to an area, such as seafood waste or fishing gear."
-        }
-      ],
-      "yellow_parts": [
-        "A woman is recovering in hospital after being bitten by a crocodile at Fitzroy Island, in what the tourism industry says is the first recorded incident at the popular destination.",
-        "Between December 1985 and 2026, there have been 37 non-fatal attacks and 16 fatal attacks by saltwater crocodiles on humans in Queensland, according to government data.",
-        "A crocodile in waters off Fitzroy Island has since been removed by rangers, and rehomed in accordance with the state’s management plan, a spokesperson for the environment department said.",
-        "Simon Booth, the director of Croc & Co consultancy, said crocodile populations had recovered across northern Australia since legal protections were introduced in the 1970s, and people needed to be aware of the risks when entering the water."
-      ]
-    },
-    {
-      "id": "guardian:world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
-      "source": "guardian",
-      "source_name": "The Guardian",
-      "section": "World news",
-      "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
-      "byline": "Amy Hawkins in Beijing",
-      "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
-      "image_url": "https://media.guim.co.uk/86680c4249b667ca7b33d93262604760372b43a8/229_0_1554_1244/500.jpg",
-      "published_at": "2026-12-18T03:33:59Z",
-      "full_text": true,
-      "paragraphs": [
-        "The US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to irritate Beijing.",
-        "After a dinner between the US and Chinese presidents in Miami on Tuesday, China’s ministry of foreign affairs described Trump as saying: “The United States does not support the views and actions of the leader of the Taiwan region.”",
-        "The comments prompted outrage in Taipei, which accused Beijing of “deliberately distorting the facts” regarding US policy on the self-governing island.",
-        "Related: Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims",
-        "A US state department official said in a statement on Friday: “We do not intend to ​disclose the president’s private conversations, but that is an inaccurate quote from ​China’s foreign ministry.",
-        "“Our policy on Taiwan has not changed,” the official said. “We continue standing with friends and allies ​across the Indo-Pacific to advance our shared prosperity, security and values – that ​includes Taiwan.”",
-        "Trump said after his dinner with Xi that Taiwan was discussed “very little” in the meeting.",
-        "Taiwan is a self-governing island of more than 20 million people that China claims as part of its territory. The US does not have formal diplomatic relations with Taiwan but is bound by law to provide it with the means to defend itself against a possible Chinese incursion, most notably through arms sales.",
-        "Beijing has long urged the US to stop or limit weapons sales to Taiwan. Trump has described the issue as a “very good negotiating chip” for Washington with Beijing.",
-        "Trump and Xi have met four times this year, an unusually frequent schedule for the leaders of the world’s two superpowers. China had framed the meetings as bringing a “strategic stability” to the US-China relationship. Beijing has also described the Taiwan issue as “the most important issue in China-US relations” and has urged Washington to reduce its arms sales to Taipei.",
-        "The US says its policy on Taiwan remains unchanged. Trump has been more focused on securing wins from China in terms of trade, rare earths, AI and diplomacy in the Middle East.",
-        "But this year’s meetings have produced few tangible breakthroughs. The US and China are expected to agree to an extension to the truce in the trade war, which is due to expire on 10 January.",
-        "With Reuters"
-      ],
-      "core_idea": "The US says China misquoted Trump about Taiwan after a meeting with Xi Jinping, and insists its Taiwan policy has not changed.",
-      "summary": "After Trump and Xi Jinping had dinner in Miami, China’s foreign ministry said Trump told Xi the US does not support the views and actions of Taiwan’s leader, which angered Taiwan. A US state department official called that quote inaccurate and said US policy on Taiwan has not changed. This matters because China claims Taiwan, while the US is bound by law to help Taiwan defend itself, mainly through arms sales. The US and China are expected to agree to extend their trade war truce, which is due to end on 10 January.",
-      "reading_minutes": 2,
-      "blue_words": [
-        {
-          "word": "self-governing",
-          "definition": "running its own affairs and government"
-        },
-        {
-          "word": "diplomatic relations",
-          "definition": "official ties between countries, such as embassies and recognition"
+          "word": "article 5",
+          "definition": "The Nato rule that an attack on one member counts as an attack on all."
         },
         {
           "word": "incursion",
-          "definition": "a sudden attack or entry into another place’s territory"
+          "definition": "A sudden, limited move into another country's territory."
         },
         {
-          "word": "negotiating chip",
-          "definition": "something one side can offer or hold back to get a better deal"
+          "word": "false-flag provocations",
+          "definition": "Attacks staged to look as if someone else carried them out, to stir up trouble."
         },
         {
-          "word": "strategic stability",
-          "definition": "a calm, steady relationship between powerful countries that lowers the risk of conflict"
+          "word": "posturing",
+          "definition": "Acting tough to send a message, without really meaning to act."
         },
         {
-          "word": "rare earths",
-          "definition": "a group of special metals used in electronics and other modern technology"
+          "word": "grey zone",
+          "definition": "Hostile actions such as sabotage that stay below the level of open war."
         },
         {
-          "word": "truce",
-          "definition": "an agreement to stop fighting for a period of time"
-        },
-        {
-          "word": "Indo-Pacific",
-          "definition": "the large region around the Indian and Pacific oceans, including Asia"
+          "word": "deterrence",
+          "definition": "Stopping an enemy from acting by making them fear the response."
         }
       ],
       "yellow_parts": [
-        "The US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to irritate Beijing.",
-        "The comments prompted outrage in Taipei, which accused Beijing of “deliberately distorting the facts” regarding US policy on the self-governing island.",
-        "“Our policy on Taiwan has not changed,” the official said.",
-        "The US does not have formal diplomatic relations with Taiwan but is bound by law to provide it with the means to defend itself against a possible Chinese incursion, most notably through arms sales."
+        "For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public messaging from western and Russian politicians and intelligence officials about the potential for conflict.",
+        "It is telling that even those with access to the intelligence have disagreed on how to interpret it.",
+        "The real danger may come not from a planned invasion but from a cycle of mutual escalation."
       ]
     },
     {
-      "id": "guardian:technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
+      "id": "guardian:science/2026/dec/19/what-happened-next-six-people-on-their-life-changing-eclipse-experiences-from-marriage-to-giving-birth",
       "source": "guardian",
       "source_name": "The Guardian",
-      "section": "Technology",
-      "title": "What’s the latest update on the Woolworths cyber-attack? And is Coles going to cope with a Christmas rush?",
-      "byline": "Luca Ittimani and Stephanie Convery",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
-      "image_url": "https://media.guim.co.uk/d68dcc3084d34d5d2cd271afd709eeda6d95c213/671_0_5000_4000/500.jpg",
-      "published_at": "2026-12-18T03:04:53Z",
+      "section": "Science",
+      "title": "What happened next: six people on their life-changing eclipse experiences – from marriage to giving birth",
+      "byline": "As told to Lucy Knight",
+      "url": "https://www.theguardian.com/science/2026/dec/19/what-happened-next-six-people-on-their-life-changing-eclipse-experiences-from-marriage-to-giving-birth",
+      "image_url": "https://media.guim.co.uk/c59664dfccd986b6c746d148ff60efb3b0e04c2d/500_0_5000_4000/500.jpg",
+      "published_at": "2026-12-19T05:00:27Z",
       "full_text": true,
       "paragraphs": [
-        "Woolworths has now been offline for more than week as one of the worst-affected victims of a cyber-hacking wave that has swept Australia.",
-        "More than 60 companies and government agencies have reported cyber-attacks so far in December, but the supermarket giant is the only business to take down services for an extended period.",
-        "So how long will Woolworths’ online services be broken? And when is it coming back, and what should customers do about Christmas shopping?",
-        "The second of two cyber-attacks took down some of Woolworths’ key internal digital systems, leaving online shopping services unavailable and staff forced to switch to analogue systems.",
-        "Food supplies were also affected, with stores in south-east Queensland and South Australia experiencing some shortages.",
-        "There were gaps in fresh food and meat supply to Melbourne and Sydney, affecting fruit and vegetables, meat and deli products, dairy and eggs. The company said supply to regional New South Wales and Victoria was improving, while staples such as milk, eggs and poultry were being sent directly to stores to lift supply, skipping its warehouses entirely",
-        "Staff told Guardian Australia that some stores’ cool rooms were empty, with limited stock going straight to the shop floor once it arrived.",
-        "Customers can shop in-store as usual, and the company has encouraged customers to use DoorDash to get produce delivered.",
-        "Big W, the discount department store chain owned by Woolworths, has also shut down its online shopping.",
-        "Woolworths’ Everyday Rewards was operating on Friday, so customers could earn loyalty points, but its website and app remained offline.",
-        "The company said online shopping would not be available until the new year, leaving those who rely on Woolworths’ deliveries for Christmas to make alternative plans.",
-        "Woolworths’ chief executive, Amanda Bardwell, said on Thursday that online shopping was likely to return in early 2027, but she couldn’t provide a specific date on when business would return to usual.",
-        "“I would say weeks and ideally well before Easter, that’s for sure,” Bardwell told Nine’s Today program in response to a question about when services would be restored.",
-        "Coles, the other of Australia’s two dominant supermarkets, has warned customers to do their shopping early to avoid a Christmas crunch.",
-        "Its online shopping services are still active and stores are not facing supply issues.",
-        "Customers have been urged to do their Christmas grocery shopping this weekend, with the supermarket’s chief operations officer warning it may not be able to keep up if shoppers start swarming from 22 December onwards. Christmas home delivery slots are already being allocated.",
-        "Market analysts have predict Coles will pick up about half of Woolworths’ lost sales, with smaller grocers left to meet the rest of the unmet demand.",
-        "Coles faced its own hack in November but none of its services were affected.",
-        "The federal government has urged Australians to stick to their normal routines and avoid stockpiling food.",
-        "The home affairs minister, Tony Burke, said on Thursday that Australians should “only buy what they require” from supermarkets.",
-        "“We’re asking people to be responsible,” Burke said.",
-        "“It is very important that Australians deal with this calmly, it is very important that Australians keep themselves to what they need. It will have a direct impact on their neighbours, if we start seeing sorts of purchases which are not required.”",
-        "Related: The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
-        "In New Zealand, government advice is for residents to stock up on three days’ worth of food, toilet paper and cash due to the “cascading effects” of possible disaster. The UK has offered similar advice.",
-        "The Reserve Bank of Australia has declined to back its New Zealand counterpart’s request that households open a second bank account in case of cyber-attacks.",
-        "A number of the 60-odd companies affected by cyber-attacks in December are retailers, but shopping at these stores remained online as of Friday.",
-        "In the majority of cases, companies said that hackers had not been able to access customers’ payment details. The exception was outdoor equipment retailer 4WD Supacentre, which said cybercriminals may have captured some of its customers’ payment details from the period 30 November to 9 December.",
-        "A swathe of businesses had their customers’ information exposed during an attack on third-party marketing platform Yotpo, which runs customer rewards programs, product ratings and reviews.",
-        "Some merchants suggested their customers’ data was affected even though the brand was no longer using Yotpo’s platform, indicating that the third-party provider had not deleted customers’ personal information."
+        "Jerry Bone, 30, Essex",
+        "My now-husband Jamie and I were planning to get married at some point in 2026. We’ve always had a common interest in following solar and lunar eclipses, so we were keen to make an event out of it. At first, we thought we’d travel to one of the Spanish islands for it, where the eclipse would have been total, then we discovered it was going to be about 90% in Essex, where we live. So we booked the wedding on the same day and killed two birds with one stone.",
+        "Our wedding venue had a big flower meadow, which we knew would be perfect for viewing the eclipse. So on the night of our wedding, just after the ceremony, the whole wedding party went up to this field. Luckily, we had ordered loads of glasses online before there was a shortage, so everyone could view the eclipse.",
+        "Gathered with my friends and family as the sky went hazy and dark, it felt quite surreal, a bit of a dreamland. Everyone I loved was there, everyone had had a couple of drinks, and it was just magical.",
+        "There was a meteor shower on the same night as well. So around midnight, on our way back to the hotel, we all laid on a grass verge next to the venue and watched the shooting stars. It was quite an astronomical wedding, which made the whole day feel more special. And it felt quite nice that the day wasn’t just about me, there was something else to focus on. It was incredible we could all do it together.",
+        "Ele Ossola-Torr, 41, London",
+        "I was 39 weeks pregnant on 12 August, the eclipse day. I was incredibly exhausted, and it was really, really hot. I was trying to do at least one walk a day, but that day I was not in the mood whatsoever. But my husband, Jonny, persuaded me to walk to our local park, where people were getting ready for the eclipse.",
+        "It was gorgeous to see so many people out with their picnic blankets and chairs. We didn’t have any glasses, so of course we didn’t look at the eclipse, but we were still amazed. I even made a joke: “Imagine if the baby arrives now!”",
+        "Then I started to have little cramps. This was my first child, so I didn’t really know what a contraction was. But we went home, and I wasn’t feeling very well at all, so I went to bed. Then, at 2am, my waters broke. We tried to call a cab to the hospital because we knew there were no parking spaces there for patients, but no cab took our calls. In the end my husband drove, with me in the passenger seat with a towel between my legs, and after a 32-hour labour, our baby was born.",
+        "I want to believe that something kicked off because of the power of the eclipse that night – that my body or the baby might have felt it and was ready to be born. I’m not religious in any way, but I do believe that we are all connected somehow to nature and the stars and the moon.",
+        "Heather Joyce, 62, Paris",
+        "During the eclipse, my family and I were up on our terrace, looking at these little half-moony things in the colander and dancing as the light dimmed. There wasn’t a totality from Paris, but all the birds stopped singing and it was beautiful. It felt really good to be home, having just got back from a trip to Devon to visit my mum, Mags. She was in the late stage of dementia with Lewy bodies, which is a bit different to Alzheimer’s – it really affects you physically.",
+        "After the eclipse, we went inside, sat down to eat, and the phone rang. It was my stepsister. “She’s gone,” she said. Staff at my mum’s care home had gone in to see her just before the eclipse, and she was fine, settling down. Then they went in after the eclipse, and she had died. It was the day before what would have been her 87th birthday. As one of the lovely carers at the home said: “The eclipse took her away.”",
+        "The eclipse turned into this massively symbolic moment for me. An eclipse is a good metaphor for a dementia patient – the illness eclipses the person that they were. With my mum’s passing, I’ve been able to re-evaluate her whole life and see her as a person, not just as my mum, who I had a pretty conflicting relationship with. Big natural events also remind us of our need to feel small sometimes, and can help us remember to stop getting above ourselves and worrying so much. I had taken a two-decade break from my career as a performer to raise my two kids, but over the past two years I have been writing songs about my mum’s dementia journey. With the eclipse and my mum’s passing I realised I need to just get out there, so I have started gigging again.",
+        "My mum had been a paediatric nurse and touched so many people with her work. She was someone who had been so dynamic and determined and forceful. Even in her death she had style. If you’re going to lose all your dignity with a horrific form of dementia, you may as well let the eclipse take you away. I mean, that’s pretty epic, isn’t it?",
+        "Thiago Lourenço Christofoletti, 46, São Carlos",
+        "Observing the skies has been a love of mine since I was a child – my friends and I had an astronomy club. As an adult I became an astronomy teacher before I moved into the technology industry. I have an old friend and astronomy mentor, João Paulo, who I hadn’t seen in almost a decade, because he lives in Germany, and I’m in Brazil.",
+        "He called me before the eclipse and said: “I’ll soon be turning 60. And I have never seen a total eclipse.” That was a heartbreaking story for me, because he’s a genius at teaching astronomy. So the pair of us decided to reunite in Zaragoza [in Spain] to see it.",
+        "It was an extraordinary experience. A total eclipse is so exciting, and being there with my mentor and friend was unforgettable. When it appeared in the sky, we both started a mix of crying and laughing. My friend kept repeating: “Nobody told me it would be like this!” Despite all the things we had studied about the universe, we were not expecting that beautiful image. It was so much better than photos. It was an emotional moment, and sharing it made our friendship stronger.",
+        "Rosalyn Psallidas, 80, Athens-based retired teacher",
+        "It was my 80th birthday on 11 August, the day before the eclipse. My son Stephen, who lives in Newcastle, asked if I wanted to celebrate by going to Palma, Mallorca. I readily agreed.",
+        "Up early on eclipse day, we set out in the wooden carriages of the historic train line that took us to the town of Sóller. A tram ride took us close to some cliffs that we had been told would have good viewpoints. As the time got closer, though, we discovered that the routes up were being closed due to overcrowding. So off we rushed, uphill – which was unfortunate for me, an arthritic 80-year-old. We reached a place that Stephen, an avid photographer, deemed an excellent vantage point – before he decided a spot slightly further up would be better if I felt I could make it.",
+        "It was worth the scramble along the rough, stony path – Stephen got his perfect shot, while I was welcomed into the shade of a tent set up by the family next to us. It turned out the mother was also celebrating a memorable decade-changing birthday, and I accepted a small prosecco to toast our age achievements and a sunshine wristband to wave and give thanks to the sun as it disappeared.",
+        "A hush descended as the sky began to turn darker. The most marvellous sight was the reflection of the crescent sun in the sea as it set. A sublime and mystical experience which we will never forget.",
+        "Silas Diedrich, 27, Berlin",
+        "Both my girlfriend, Charlott, and I are fascinated by science and natural phenomena, so we went to Mallorca to see it in full. I had been meaning to propose, and the opportunity to do it during the eclipse was one of a kind. So three months before our trip, I bought some rings.",
+        "The morning of eclipse day ended up being super stressful. It was too hot for regular bikes, so the plan was to e-bike to the start of a nice hiking trail and finish at a viewing point in the Serra de Tramuntana mountain range.",
+        "But when we wanted to leave, I realised that my e-bike’s motor hadn’t charged during the night. I thought, “OK, a cable might have come loose,” and I was trying to fix it, but I actually broke the bike even more. I was panicking, I really wanted this day to be perfect.",
+        "Luckily, our hotel had a spare e-bike, so we were able to ride to the hiking path as planned. We got to our destination well before the eclipse, and had a beautiful hour talking about how we met and our life together. Then the eclipse happened, and usually you would be able to see the corona – the ring of sunlight around the moon – but there was a cloud in front of it so it wasn’t clear. I asked my girlfriend, who was wearing her eclipse glasses: “Do you see the ring?” She said she couldn’t see anything with her glasses on. I said: “Then take them off.” And I was holding the engagement ring in my hands. She said yes.",
+        "There are some plans floating around for our wedding. By coincidence, both of our parents got married in the same church, so we might get married there too. To me, an eclipse is a metaphor for getting married: the sun and the moon aligning in the sky.",
+        "• Some people featured in this article responded to a Community callout. You can contribute here"
       ],
-      "core_idea": "Woolworths has been badly hit by a cyber-attack that shut down its online shopping and caused some food shortages, while Coles is asking shoppers to buy early so it can handle the Christmas rush.",
-      "summary": "A cyber-attack took down key Woolworths computer systems, so online shopping is unavailable and some stores have gaps in fresh food, meat, dairy and eggs. Woolworths is one of more than 60 companies and government agencies hit by attacks in December, but it is the only business to shut down services for a long time. Woolworths says online shopping will not return until the new year, so Coles has told customers to shop this weekend because it may not keep up from 22 December onwards. The government is asking people to buy only what they need and not stockpile food.",
-      "reading_minutes": 3,
+      "core_idea": "Six people describe how the August 2026 solar eclipse became tied to big moments in their lives, from weddings and a proposal to a birth and a death.",
+      "summary": "A couple in Essex held their wedding on eclipse day and watched it with their guests. A London woman went into labour that night, and a woman in Paris learned her mother with dementia had died during the eclipse. Others reunited with an old astronomy mentor in Spain, celebrated an 80th birthday in Mallorca, and proposed under the eclipse.",
+      "reading_minutes": 7,
       "blue_words": [
         {
-          "word": "analogue systems",
-          "definition": "Older, non-computer ways of working, such as paper records."
+          "word": "totality",
+          "definition": "The moment in a solar eclipse when the moon covers the sun completely."
         },
         {
-          "word": "staples",
-          "definition": "Basic everyday foods people buy often, like milk and eggs."
+          "word": "dementia with Lewy bodies",
+          "definition": "A type of dementia that affects thinking and also the body, such as movement."
         },
         {
-          "word": "loyalty points",
-          "definition": "Points customers earn when shopping that can be used for rewards."
+          "word": "corona",
+          "definition": "The ring of sunlight seen around the moon during a total eclipse."
         },
         {
-          "word": "stockpiling",
-          "definition": "Buying and storing much more than you need, in case of shortages."
+          "word": "metaphor",
+          "definition": "Something used to stand for or describe something else."
         },
         {
-          "word": "cascading effects",
-          "definition": "A chain of problems where one problem causes the next."
-        },
-        {
-          "word": "swathe",
-          "definition": "A large number or wide range."
-        },
-        {
-          "word": "third-party",
-          "definition": "An outside company that provides a service to another business."
+          "word": "vantage point",
+          "definition": "A spot that gives a good view."
         }
       ],
       "yellow_parts": [
-        "Woolworths has now been offline for more than week as one of the worst-affected victims of a cyber-hacking wave that has swept Australia.",
-        "More than 60 companies and government agencies have reported cyber-attacks so far in December, but the supermarket giant is the only business to take down services for an extended period.",
-        "The company said online shopping would not be available until the new year, leaving those who rely on Woolworths’ deliveries for Christmas to make alternative plans.",
-        "Market analysts have predict Coles will pick up about half of Woolworths’ lost sales, with smaller grocers left to meet the rest of the unmet demand."
+        "So we booked the wedding on the same day and killed two birds with one stone.",
+        "An eclipse is a good metaphor for a dementia patient – the illness eclipses the person that they were.",
+        "Despite all the things we had studied about the universe, we were not expecting that beautiful image.",
+        "To me, an eclipse is a metaphor for getting married: the sun and the moon aligning in the sky."
       ]
     },
     {
-      "id": "guardian:world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
+      "id": "guardian:world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire",
       "source": "guardian",
       "source_name": "The Guardian",
       "section": "World news",
-      "title": "Two Iranian men jailed for spying on UK-based journalists",
+      "title": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer ‘good chance’ for longer ceasefire",
       "byline": "Guardian staff and agencies",
-      "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
-      "image_url": "https://media.guim.co.uk/2e6d983f6c2897583dadca33166d287d9bc40b73/0_0_5906_4724/500.jpg",
-      "published_at": "2026-12-18T01:34:24Z",
+      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire",
+      "image_url": "https://media.guim.co.uk/8688e4a0265ca3036d7d994474cf502a0c2a2842/245_0_4513_3611/500.jpg",
+      "published_at": "2026-12-19T02:06:57Z",
       "full_text": true,
       "paragraphs": [
-        "Two Iranian men were jailed on Thursday for spying on journalists in Britain on behalf of Iran’s ⁠Revolutionary Guards.",
-        "Mostafa Sepahvand, 41, ⁠and Farhad Manesh, ​46, were convicted last month of carrying out surveillance on journalists who worked for London-based Iran International, a Persian-language television station critical of Tehran, between August 2024 ⁠and March last year.",
-        "Sepahvand was also convicted of planning a violent attack on one or more of their targets. He was jailed for nine years at London’s Old Bailey court while ⁠Manesh was sentenced to four years in prison.",
-        "Related: Iranian ambassador summoned by foreign secretary after man charged with spying on UK staff",
-        "Police said Sepahvand was directed by the Revolutionary Guards or “middlemen” for the Iranian ​intelligence and had recruited Manesh. Their activities were unmasked ‌by a covert operation by counter-terrorism ‌detectives and operatives from MI5.",
-        "“These men are facing lengthy prison sentences and it shows how carrying ‌out criminal work on behalf of the Iranian state is a fool’s errand,” senior national coordinator for counter-terrorism policing Vicki Evans said.",
-        "The defendants visited addresses linked to their targets, took photos and videos and used platforms such as ChatGPT to research them online. The pair came to the UK illegally between 2016 and 2022 – Sepahvand in the back of a lorry and Manesh in a small boat.",
-        "They appear to be part of a growing new tactic used by hostile states in which “proxies” are hired to work for foreign security forces, with often little idea who they are targeting or why.",
-        "London has repeatedly accused Iran of being responsible for malign activity in Britain, accusations Tehran has denied. Iran’s embassy in London said it categorically rejected the assertion the Iranian state was involved in the Sepahvand case.",
-        "Prime minister Andy Burnham has said Iran was “highly likely” to be behind ‌a suspected plot in September targeting RAF Fairford, an airbase used by the US for strikes on Iran, after which US president Donald Trump withdrew American B-1 bombers.",
-        "Earlier this month, ​a British-Iranian dual national was charged with spying on Foreign Office staff at the behest of an Iran-based handler, while the government also blamed Iranian state actors for a cyber-attack on industrial devices around the world in July.",
-        "The head of MI5, Ken McCallum, said in October that Iran-linked operations had led to more than 50 arrests in ⁠the last year and state threats had quadrupled in the last decade.",
-        "During his trial ​Sepahvand was heard asking for £150,000 ($199,000) to ​carry out a violent attack on ​at least one of their targets, which included two Iran International journalists and the chief executive ​of UK Lawyers for ‌Israel.",
-        "One of the ​targets said in a ​victim impact statement that he knew there was a longstanding threat from Iran but the discovery that there were operatives in Britain was terrifying.",
-        "The trial was the fourth case in Britain relating to Iran International since late 2023, with two Romanian men jailed in July for stabbing a journalist outside his home in 2024.",
-        "With Reuters"
+        "Ukraine’s president Volodymyr Zelenskyy has said upcoming ceasefires with Russia during Christmas and New Year offered a “good chance” to achieve a lasting truce in the war. The US-brokered temporary truces in Ukraine are set to coincide with Christmas Day on 25 December, Orthodox Christmas in January and the New Year. Previous short-lived truces in the war – such as to mark Orthodox Easter – have seen drop-offs in aerial attacks but were marred by accusations of widespread violations by both sides. “We believe there is every chance that this ceasefire will work,” Zelenskyy said. Russia said its military would abide by the truces, indicating the first would begin at 12:01am Moscow time on 24 December and end at 12:01am Moscow time on 26 December. The upcoming truce will also extend to the Black Sea in Ukraine’s south, Zelenskyy confirmed, a crucial maritime route for Ukrainian exports that has seen repeated Russian strikes on ports and ships.",
+        "Russia’s foreign ministry accused Ukraine on Friday of escalating tensions in the Black Sea, saying it was using a corridor meant for grain shipments ⁠to transport military cargoes. A statement ⁠on the ministry’s ​website said Russian diplomats at the UN submitted documents there that denounced the European Union and Britain for what Moscow said was their boarding of Russian vessels ⁠and escorting them to EU and British ports. Both Russia and Ukraine have attacked ships in the Black Sea on grounds that they were carrying cargo for military purposes. There was no immediate response from Kyiv to Moscow’s statement. Ukraine has argued that Russia is driving the escalation and said Ukrainian strikes in the Sea of Azov and Black Sea have targeted Russian military logistics, not civilian shipping.",
+        "Ukrainian drones have attacked the Kerch rail bridge linking the annexed Crimean peninsula to Russia, Moscow said, after similar strikes last month brought down the parallel roadway. The attacks led to a suspension of rail traffic but initial reports suggest the damage was not severe. Russia’s transport ministry said train traffic had been restarted after a halt of what appears to have been a few hours. The multibillion-dollar 12-mile (19km) bridge is seen as a symbol of Vladimir Putin’s rule over the occupied region, which was seized from Ukraine in 2014. Ukraine has targeted the bridge several times since Russia began its full-scale invasion in early 2022, infuriating the Kremlin and prompting the Russian president to threaten Kyiv with “much more painful” strikes in response.",
+        "Debris from ⁠Ukrainian drones damaged a multi-storey ⁠apartment building ⁠in ​the southern Russian city ⁠of Rostov-on-Don early on Saturday, prompting ⁠the evacuation of ​350 residents, ‌the ‌regional governor said. Yuri ‌Slyusar, writing on Telegram, said three apartment buildings were hit in ‌the attack. One person was ​injured and taken to hospital.",
+        "Valerii Zaluzhnyi, Ukraine’s popular former top military commander who was dismissed ⁠over differences with Zelenskyy, has resigned as ambassador to Britain, a ⁠top Ukrainian ⁠official ​said on Friday. Zaluzhnyi – associated with Kyiv’s successful 2022 counteroffensive that pushed back Russian forces – served as the country’s top military commander from July 2021 ⁠to February 2024. He was dismissed after a series of rifts ‌with the president and was replaced by Oleksandr Syrskyi, who was later himself replaced as commander. Zaluzhnyi was then named ambassador to London. He has throughout the war with Russia been considered a rival to Zelenskyy, and opinion polls show Zaluzhnyi remains popular ​among Ukrainians, ​though he has not ​publicly expressed an interest in running for ​office.",
+        "At least 35 Thai nationals have been recruited or deceived into fighting for Russia in its war against Ukraine, with one confirmed dead and another still missing, Thailand’s foreign minister, Sihasak Phuangketkeow, said on Friday. Bangkok has sought Moscow’s assistance in establishing the whereabouts of the individuals, Phuangketkeow said."
       ],
-      "core_idea": "Two Iranian men were sent to prison in Britain for spying on London-based journalists for Iran's Revolutionary Guards.",
-      "summary": "Mostafa Sepahvand and Farhad Manesh were jailed for watching and researching journalists at Iran International, a Persian-language TV station that criticises Iran's government. Sepahvand got nine years because he was also found guilty of planning a violent attack, and Manesh got four years. The case matters because British officials say Iran-linked threats in the UK are growing, often using hired 'proxies'. Iran denies any involvement.",
-      "reading_minutes": 2,
+      "core_idea": "Zelenskyy says short US-brokered holiday truces with Russia could lead to a longer ceasefire, even as attacks continue.",
+      "summary": "Short truces are planned for Christmas, Orthodox Christmas and New Year, and the first will run from 24 to 26 December, Moscow time, including the Black Sea. Past truces cut air attacks but both sides accused each other of breaking them. Meanwhile Ukrainian drones hit the Kerch rail bridge to Crimea and an apartment block in Rostov-on-Don. Former army chief Valerii Zaluzhnyi has resigned as Ukraine's ambassador to Britain.",
+      "reading_minutes": 3,
       "blue_words": [
         {
-          "word": "surveillance",
-          "definition": "Closely watching people, often in secret, to gather information about them."
+          "word": "truces",
+          "definition": "Agreements to stop fighting for a set time."
         },
         {
-          "word": "Revolutionary Guards",
-          "definition": "A powerful Iranian military and security force."
+          "word": "US-brokered",
+          "definition": "Arranged with the United States acting as go-between."
         },
         {
-          "word": "covert operation",
-          "definition": "A secret investigation carried out without the suspects knowing."
+          "word": "annexed",
+          "definition": "Taken over and claimed as part of another country's territory."
         },
         {
-          "word": "counter-terrorism",
-          "definition": "Work by police and security services to stop terrorist attacks and threats."
+          "word": "counteroffensive",
+          "definition": "A large attack launched to push back an enemy that attacked first."
         },
         {
-          "word": "proxies",
-          "definition": "People hired to act for someone else, here for a foreign state, often without knowing who is behind it."
-        },
-        {
-          "word": "malign",
-          "definition": "Harmful or meant to cause damage."
-        },
-        {
-          "word": "victim impact statement",
-          "definition": "A statement given in court by a victim describing how a crime affected them."
-        },
-        {
-          "word": "dual national",
-          "definition": "A person who is a citizen of two countries."
+          "word": "Orthodox Christmas",
+          "definition": "Christmas as kept by Orthodox churches, which falls in January."
         }
       ],
       "yellow_parts": [
-        "Two Iranian men were jailed on Thursday for spying on journalists in Britain on behalf of Iran’s ⁠Revolutionary Guards.",
-        "He was jailed for nine years at London’s Old Bailey court while ⁠Manesh was sentenced to four years in prison.",
-        "They appear to be part of a growing new tactic used by hostile states in which “proxies” are hired to work for foreign security forces, with often little idea who they are targeting or why."
+        "“We believe there is every chance that this ceasefire will work,” Zelenskyy said.",
+        "Russia’s transport ministry said train traffic had been restarted after a halt of what appears to have been a few hours.",
+        "Bangkok has sought Moscow’s assistance in establishing the whereabouts of the individuals, Phuangketkeow said."
       ]
     },
     {
-      "id": "bbc:c50mddrpy3j4o",
-      "source": "bbc",
-      "source_name": "BBC News",
-      "section": null,
-      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-      "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
-      "published_at": "2026-12-17T20:47:12Z",
-      "full_text": false,
+      "id": "guardian:world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "World news",
+      "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced ",
+      "byline": "Guardian staff and agencies",
+      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "image_url": "https://media.guim.co.uk/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/500.jpg",
+      "published_at": "2026-12-19T01:17:07Z",
+      "full_text": true,
       "paragraphs": [
-        "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate."
+        "Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un.",
+        "During a meeting at his Mar-a-Lago estate with president Lee Jae Myung, Trump repeated a threat he has made since his first term, but was more explicit – offering public comments that appeared to use removing US troops as a negotiating tactic with South Korea in hopes of reducing a trade deficit.",
+        "“Over the years, they ended up getting essentially free military – and massive deficits for the United States. So we have to get that straight,” Trump said, before adding, “We can’t do business with a country that’s going to have deficits and we take care of their military.”",
+        "Related: North and South Korea relations: what’s behind the tensions – in 30 seconds",
+        "“Hopefully we can work something out. And if we can’t, we’ll have to leave,” Trump said as Myung sat quietly beside him.",
+        "Asked about what removing US troops would mean in terms of a deterrent to North Korea invading its southern neighbour, Trump replied: “Well, they’ll have to think about that. They make a lot of money. They can pay us.”",
+        "Lee said his country was moving towards increasing defence spending to a target of 3.5% of its gross domestic product.",
+        "“I’d like to once again emphasise that the Republic of Korea is committed through its own national defence, that I believe that we will be able to discuss this in further detail today,” Lee said.",
+        "The US has about 28,500 troops in South Korea, and has stationed military forces there since the end of the 1950-53 war. The troops are frequently used in a variety of large-scale drills designed to sharpen skills and test their ability to operate effectively with their South Korean partners.",
+        "Congress has put restrictions on Trump’s ability to reduce troop levels in its annual defence policy bill – meaning major shifts could require approval from Congress.",
+        "The president’s comments on Friday followed his announcement moments earlier that he planned to meet with North Korean leader Kim “sometime next year”.",
+        "Trump said he did not know where the meeting would occur. He has suggested several times recently that such a meeting could be in the works, but such a meeting next year would put the two men face to face for the first time in more than seven years.",
+        "“I have a very good relationship with Kim Jong-un, and it’s a very good thing. It’s a very positive thing, and I guess a meeting is going to be scheduled sometime next year, myself and Kim Jong-un,” said Trump.",
+        "Trump has regularly boasted of his friendly relations with the reclusive North Korean leader, whom he last met in person at the heavily fortified demilitarised zone separating North and South Korea in June 2019.",
+        "Little came out of that dramatic encounter, which also marked the first time that a sitting US president walked on North Korean soil. Trump and Kim had met twice earlier in Trump’s first term.",
+        "So far in Trump’s second time in office, Kim has shown little appetite for reengaging directly with the US, which has attempted to persuade North Korea to denuclearise.",
+        "Kim has said discussions between North Korea and the US can resume if the US first respects North Korea’s status as a nuclear state and drops its “hostile policy” against the country.",
+        "Trump continues to have warm words for Kim, who has suspended diplomacy with South Korea. Lee vowed to pursue talks with North Korea when he took office last year, saying it was important to pursue communication as well as deterrence.",
+        "Trump first threatened to remove troops from South Korea during his first term as part of his efforts then to negotiate nuclear arms control with North Korea.",
+        "Trump’s renewed threats come after he ordered the Pentagon in August to scale back annual joint military exercises with South Korea, saying the ally declined to help with the war against Iran and citing his good relationship with North Korea’s leader.",
+        "Trump said in a social media post then that the exercises are not only costly but “send a signal that is totally inappropriate and hostile” to North Korea, which he said “has been unthreatening and respectful” during his time in the White House.",
+        "The 11 days of exercises involving 18,000 South Korean soldiers were designed to beef up readiness against North Korean threats.",
+        "With Agence France-Presse and the Associated Press"
       ],
-      "core_idea": "The Prime Minister plans to replace the House of Lords with an indirectly elected senate and says he can address Buckingham Palace's concerns about the plan.",
-      "summary": "According to the headline, the House of Lords would be scrapped under Burnham's 10-year plan and replaced with an indirectly elected senate. Buckingham Palace has raised concerns and is seeking assurances about the details. The Prime Minister says he is confident he can address those concerns. This short excerpt does not say what the concerns are or what happens next.",
-      "reading_minutes": 1,
+      "core_idea": "Trump told South Korea's president that US troops could leave unless South Korea cuts the US trade deficit and pays more for its defence.",
+      "summary": "Meeting Lee Jae Myung at Mar-a-Lago, Trump openly used the 28,500 US troops in South Korea as a bargaining chip over trade. Lee said South Korea is moving to raise defence spending to 3.5% of GDP. Congress has limited Trump's power to cut troop numbers, so big changes may need its approval. Trump also said he plans to meet North Korea's Kim Jong-un sometime next year.",
+      "reading_minutes": 3,
       "blue_words": [
         {
-          "word": "PM",
-          "definition": "Short for Prime Minister, the head of the UK government."
+          "word": "trade deficit",
+          "definition": "When a country buys more from another country than it sells to it."
         },
         {
-          "word": "Buckingham Palace",
-          "definition": "The King's official home, used here to mean the royal household and its officials."
+          "word": "deterrent",
+          "definition": "Something that discourages an enemy from attacking."
         },
         {
-          "word": "the Lords",
-          "definition": "The House of Lords, the UK Parliament's upper chamber, which reviews and helps shape laws."
+          "word": "gross domestic product",
+          "definition": "The total value of everything a country produces in a year."
         },
         {
-          "word": "indirectly elected",
-          "definition": "Chosen by people who were themselves elected, rather than voted in directly by the public."
+          "word": "demilitarised zone",
+          "definition": "A border strip where military forces are not allowed, here between North and South Korea."
         },
         {
-          "word": "senate",
-          "definition": "A law-making chamber, here the proposed body that would replace the House of Lords."
+          "word": "denuclearise",
+          "definition": "To give up nuclear weapons."
         }
       ],
       "yellow_parts": [
-        "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate."
+        "“Hopefully we can work something out. And if we can’t, we’ll have to leave,” Trump said as Myung sat quietly beside him.",
+        "Lee said his country was moving towards increasing defence spending to a target of 3.5% of its gross domestic product.",
+        "Congress has put restrictions on Trump’s ability to reduce troop levels in its annual defence policy bill – meaning major shifts could require approval from Congress."
       ]
     },
     {
-      "id": "bbc:cry866qv85q1o",
-      "source": "bbc",
-      "source_name": "BBC News",
-      "section": null,
-      "title": "What's in the prime minister's plan?",
-      "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6220/live/fe74ac80-fa21-11f1-b462-6bbda1ac84cb.jpg",
-      "published_at": "2026-12-17T14:24:29Z",
-      "full_text": false,
+      "id": "guardian:australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "Science",
+      "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
+      "byline": "Guardian staff",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
+      "image_url": "https://media.guim.co.uk/c6baf78604459d8fb5c9a31d3660562e2b810638/2549_920_4733_3787/500.jpg",
+      "published_at": "2026-12-19T00:16:00Z",
+      "full_text": true,
       "paragraphs": [
-        "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water."
+        "The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year, astronaut Katherine Bennell-Pegg, to the International Space Station.",
+        "The mission, which was slated for 2028, would have marked the first time a qualified astronaut has flown to space under the Australian flag.",
+        "The science minister, Tim Ayres, said “competing pressures” on the federal budget had complicated the government’s ESA offer.",
+        "“Unfortunately, the Australian government and the European Space Agency have not been able to reach a funding agreement for Katherine Bennell-Pegg to participate in the EPIC-1 mission,” he said.",
+        "“The government must manage competing pressures on the budget in a challenging fiscal environment and the offer made reflects that.”",
+        "The attorney-general, Michelle Rowland, told ABC Weekend Breakfast she appreciated that Australians would be “disappointed that this hasn’t been able to be achieved on this occasion”.",
+        "“But at the same time, I’ve seen the reports about the roughly $100 million that would have been required here.",
+        "“I know Australia put in its best efforts with the European Space Agency to reach an agreement, and that didn’t come to fruition on this occasion.”",
+        "Dan Lloyd, CEO of the Space Industry Association of Australia (SIAA) – the peak body representing Australia’s space industry – expressed his disappointment.",
+        "“The Space Industry Association of Australia (SIAA) is disappointed by the news that the Australian government has not yet found a path for Australian of the year Katherine Bennell-Pegg to inspire and drive Australian research and industry through a mission to the International Space Station,” he said.",
+        "Related: Astronaut Katherine Bennell-Pegg named Australian of the Year for 2026",
+        "“Investments in space and the hi-tech transformational technologies and capabilities it delivers are high return investments in the economy, resilience, national security and defence, with the Australian Space Agency’s own grant programs demonstrating a 7 to 1 return on investment.”",
+        "Noting the UK government has estimated that nearly 20% of a modern economy directly depends on space every day, Lloyd continued that space is “not a luxury”.",
+        "“It is the invisible utility that drives everyday navigation and transport, keeps our emergency services connected during bushfires, enables precision farming to help keep food costs down, and synchronises the banking networks Australians rely on every day.”",
+        "Lloyd continued that a serious mission for the first Australian-flagged astronaut to the ISS would be “the STEM and productivity catalyst Australia most needs to inspire a new generation of Australian scientists and engineers”.",
+        "“The substantial contributions from industry and philanthropists toward the mission illustrate widespread understanding and support for the mission.”",
+        "Lloyd said SIAA would continue to work with Australian and global players who recognise the importance of this mission for Australia to find the way forward, “including translating the ambition of the Statement on Space into a clear action and investment plan, to protect and enhance Australia’s future”.",
+        "The federal government also knocked back a seat for Bennell-Pegg on a commercial mission to the International Space Station in 2027, suggesting the flight with US company Vast Space cost too much.",
+        "The Vast Space mission was backed by a University of Western Australia campaign called “Fly Katherine”.",
+        "The “Fly Katherine” campaign said the Vast flight was ESA-supported and the group had worked hard to reduce the cost to taxpayers and increase the potential for research and industry payloads.",
+        "The ESA offer for Bennell-Pegg to join a future ISS mission garnered support from philanthropists and the Australian space industry, but has previously been described by the office of Ayres as “a very expensive undertaking” which no government alone could fund.",
+        "In October, Ayres said: “The government has been engaging extensively with the private sector, philanthropists and other levels of government to raise funding to support a space flight – which is a significant cost.",
+        "“We are grateful to the philanthropists who have committed over $6m in cash, plus in-kind support, and some indicative support from some state governments.”",
+        "Bennell-Pegg is director of space technology at the Australian Space Agency (ASA) and completed astronaut training with the ESA in 2024.",
+        "She is not the first Australian astronaut, but she is the first to qualify under the Australian flag. Andy Thomas and Paul Scully-Power, both Australian-born, went to space as US citizens on Nasa missions. Elaine Hyde, a dual Australian and US citizen, last year took a suborbital flight aboard Jeff Bezos’s Blue Origin NS-30.",
+        "In May, the ASA announced it had entered into “treaty-level discussions” with the ESA, which “would establish a formal framework for enhanced cooperation between Australia and Europe.",
+        "South Australia, where the ASA is headquartered, had publicly committed to supporting Bennell-Pegg’s space bid.",
+        "“South Australia stands ready to partner with the commonwealth in what should be a national endeavour,” the premier, Peter Malinauskus, said. “Katherine Bennell-Pegg has the potential to inspire a new generation to dream big and address the single biggest challenge to our economy which is productivity.",
+        "“Australia has a massive shortage of young people taking up the fields of science, technology, engineering and maths, and we need more of it if we’re going to grow the nation’s productivity … Nothing would motivate young people more to take up these fields of endeavour than seeing Australia’s first ever flagged astronaut in space.”",
+        "A campaign to secure Bennell-Pegg’s spaceflight mission was supported by entrepreneurs Dick Smith and Jim Whalley – who had each pledged $1m funding for the mission – and former prime minister Kevin Rudd, who said on social media that the “project makes long-term economic sense for Australia beyond the usual sensibilities of the Treasury bean counters”.",
+        "- with AAP"
       ],
-      "core_idea": "The prime minister has set out a plan that is said to give the UK a \"clear vision,\" covering housing, transport and water.",
-      "summary": "The prime minister has released a plan that claims to offer a \"clear vision\" for the UK. It includes announcements on housing, transport and water. This short excerpt does not give further details or say what happens next.",
-      "reading_minutes": 1,
+      "core_idea": "Australia and the European Space Agency failed to agree on funding, so Katherine Bennell-Pegg will not fly to the space station on the planned 2028 mission.",
+      "summary": "The mission would have made Bennell-Pegg the first qualified astronaut to fly under the Australian flag. The science minister blamed pressure on the federal budget; reports put the cost at about $100 million. The space industry and South Australia's premier said the flight would inspire young people into science and pay off for the economy. The government had earlier also turned down a commercial flight in 2027 as too costly.",
+      "reading_minutes": 4,
       "blue_words": [
         {
-          "word": "prime minister",
-          "definition": "The head of the UK government."
+          "word": "fiscal",
+          "definition": "To do with government money, taxes and spending."
         },
         {
-          "word": "clear vision",
-          "definition": "A plain, easy-to-understand idea of goals for the future."
+          "word": "peak body",
+          "definition": "The main group that speaks for a whole industry."
         },
         {
-          "word": "announcements",
-          "definition": "Official public statements about new plans or decisions."
+          "word": "STEM",
+          "definition": "Science, technology, engineering and maths."
+        },
+        {
+          "word": "philanthropists",
+          "definition": "Rich people who give money to good causes."
+        },
+        {
+          "word": "suborbital",
+          "definition": "A flight that reaches space but does not go all the way around the Earth."
         }
       ],
       "yellow_parts": [
-        "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water."
+        "The mission, which was slated for 2028, would have marked the first time a qualified astronaut has flown to space under the Australian flag.",
+        "“The government must manage competing pressures on the budget in a challenging fiscal environment and the offer made reflects that.”",
+        "The federal government also knocked back a seat for Bennell-Pegg on a commercial mission to the International Space Station in 2027, suggesting the flight with US company Vast Space cost too much."
       ]
     },
     {
-      "id": "bbc:cqj9mmre7v1mo",
-      "source": "bbc",
-      "source_name": "BBC News",
-      "section": null,
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-      "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
-      "published_at": "2026-12-17T23:57:19Z",
-      "full_text": false,
+      "id": "guardian:world/2026/dec/19/jost-kobusch-everest-climb-winter-solo-alpinist",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "World news",
+      "title": "‘The goal is to survive’: one man’s bid to climb Everest alone in the depths of winter",
+      "byline": "Mark Saunokonoko",
+      "url": "https://www.theguardian.com/world/2026/dec/19/jost-kobusch-everest-climb-winter-solo-alpinist",
+      "image_url": "https://media.guim.co.uk/a7a8930c66028a72804746e467e1899fad3d4ce4/0_374_1349_1078/500.jpg",
+      "published_at": "2026-12-19T00:15:21Z",
+      "full_text": true,
       "paragraphs": [
-        "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+        "Jost Kobusch is setting out to do what no mountaineer has achieved: climb Everest alone in winter.",
+        "Making the climb even harder, Kobusch won’t be aided by supplemental oxygen, and he will head up the rarely used, treacherous west ridge route. It is a perilous mission into extreme conditions up Everest’s 8,849 metres (29,032ft).",
+        "“The goal is to survive, and the summit is a bonus,” the 34-year-old German says.",
+        "Leaving base camp on 22 December, Kobusch hopes to summit six days later. He estimates a dangerous descent will take two days. Only 30 people have ever reached the summit via the west ridge, none in winter, and three of those died on the way down.",
+        "Some are inspired by his plan, others deem it foolhardy. Climbing legend Reinhold Messner, the first man to climb Everest without supplemental oxygen, has called it a PR stunt, because of the slim chances of success.",
+        "Kobusch says he wants to test his limits. But more than that, he loves to climb mountains alone. Winter on Everest, when -50C temperatures and 200km/h winds are possible, will guarantee both of those wishes.",
+        "Kobusch’s extreme winter project arises from a style of climbing known as alpinism. The philosophy of alpinism is centred on self-sufficiency on the mountain. Alpinists reject the commercialisation of mountaineering in the Himalayas – nowhere more so than Everest, where conga-line queues snake up the world’s tallest peak during a small window for climbing each May.",
+        "In 2026, Everest was summited a record 995 times, including 274 in one day. Most are clients of large siege-style expeditions. After typically paying anywhere between $45,000 to $100,000, they are provided with multiple, well-stocked camps up two routes (not the west ridge) lined with fixed ropes. They get supplemental oxygen, an array of logistics services and, critically, the help of expert Sherpa guides.",
+        "All that is the antithesis of the alpinists, such as Kobusch, who carry all their own food, shelter and equipment on their climbs.",
+        "“To me, alpinism is exploration. It’s that journey into the unknown,” says Kobusch. “If I knew I could do it, then what’s the point of doing it?”",
+        "He refuses to climb using supplemental oxygen – which, he claims, is performance-enhancing “doping” for climbers at high altitudes. “I want to know what I’m capable of. I want to adjust my skills to the environment and not the environment to my skills.”",
+        "Kobusch has attempted the solo winter climb in 2019, 2021 and 2024, but was pushed down by brutal weather conditions. His high mark is 7,540 metres. Each failure has taught him valuable lessons, he says.",
+        "Swedish climber Fredrik Strang summited Everest in 2006, and he has climbed seven peaks over 8,000 metres, a threshold called the “death zone” because of how the body starts to slowly shut down and die at that altitude.",
+        "Strang, 49, looks at modern expeditions on Everest with some disdain. Last year some climbers used special hypoxic tents and xenon gas to avoid the otherwise necessary weeks of acclimatisation before a summit attempt.",
+        "“I am honestly fed up with the 8,000-metre circus,” Strang says.",
+        "“The adventure spirit has [been] more or less eradicated in favour for predictability. People don’t order an adventure any more; they order get me to the top.”",
+        "These days, Strang chooses to climb alpine-style in remote areas of Nepal. In October, Strang and his climbing partner made first-ascents of three peaks in western Nepal. The silence, he says, was striking. “There’s nothing, there’s no audience.”",
+        "Strang is enthused by Kobusch’s winter climb. “This is exactly what we need – not the shortcuts, not the easy way [but] the hard way.”",
+        "Renowned British mountaineer Mick Fowler, whose climbing career has spanned 50 years, says technology and the internet has fundamentally changed mountaineering.",
+        "Google Earth, he says, has allowed people to explore peaks and potential climbing lines on their laptops at home, before they embark on their missions. Summit successes are posted on social media for the world to see.",
+        "“There are no secrets any more,” he says. “You used to have to put a lot of legwork in … and maybe that made it more rewarding, ultimately.",
+        "“What is adventure if it doesn’t have an uncertain outcome?”",
+        "Fowler has never been drawn to Everest or the world’s 13 other 8,000 metre peaks. His approach to climbing is best illustrated by the three Piolet d’Or awards he has won – an international climbing prize which recognises the style of an outstanding alpine ascent over the height of a prestige summit.",
+        "On Kobusch’s winter west ridge attempt, Fowler simply says: “It doesn’t sound very enjoyable,” and he points to frostbite risks and other heavy consequences.",
+        "Tshiring Jangbu Sherpa, who has summited Everest multiple times, describes the west ridge route as long, steep and “rarely climbed”, while Nepali climbing guide Vinayak Jaya Malla says any winter ascent “will be very hard” because of the bitter cold and ferocious winds.",
+        "Alan Arnette, a US mountaineer and prominent chronicler of Everest, says climbing in winter means there is “zero chance” of anyone coming to rescue Kobusch if anything goes wrong.",
+        "“It doesn’t get much more dangerous and risky,” Arnette says, adding that Kobusch’s decision to not use tanked oxygen means his body temperature will be colder because he will be drawing notably cooler atmospheric air into his lungs. “[Supplemental oxygen] keeps the body warmer and allows you to move faster. It improves your chances of accomplishing your objective.”",
+        "Everest’s statistics lay bare the difficulty of the task ahead for Kobusch.",
+        "Since 1953, Everest has been summited more than 14,800 times, but fewer than 1.5% of those ascents were made without using supplementary oxygen, and a meagre 15 people have managed it in winter, according to the Himalaya Database.",
+        "Kobusch, though, is undeterred.",
+        "“If you’re not getting scared, then the project isn’t big enough,” he says."
       ],
-      "core_idea": "Congress overrode President Trump's veto, so a new bill about the Epstein files became law.",
-      "summary": "President Trump vetoed a bill about the Epstein files. He said it put victims' privacy at risk and opened officials to legal \"attack\". Just hours later, the US Congress overrode his veto, so the bill became law. This was a rare rebuke of Trump.",
-      "reading_minutes": 1,
+      "core_idea": "German climber Jost Kobusch is trying to become the first person to climb Everest alone in winter, without extra oxygen, by the dangerous west ridge.",
+      "summary": "Kobusch plans to leave base camp on 22 December and reach the top six days later, facing possible -50C cold and 200km/h winds. He has tried three times before and turned back each time. Some climbers praise his old-style, self-reliant approach as a rebuke to crowded commercial Everest trips, while others call it a stunt or warn that no one could rescue him.",
+      "reading_minutes": 4,
       "blue_words": [
         {
-          "word": "rebuke",
-          "definition": "a strong public sign of disapproval or criticism"
+          "word": "supplemental oxygen",
+          "definition": "Bottled oxygen climbers breathe to cope with thin air high up."
         },
         {
-          "word": "vetoed",
-          "definition": "officially refused to approve a proposed law"
+          "word": "alpinism",
+          "definition": "A style of climbing where climbers carry everything themselves and rely on no outside help."
         },
         {
-          "word": "bill",
-          "definition": "a proposed law that lawmakers vote on"
+          "word": "siege-style expeditions",
+          "definition": "Big, heavily supported climbs with many stocked camps, fixed ropes and guides."
+        },
+        {
+          "word": "acclimatisation",
+          "definition": "Letting the body slowly get used to thin air at high altitude."
+        },
+        {
+          "word": "death zone",
+          "definition": "Heights above 8,000 metres where the body slowly starts to shut down."
+        },
+        {
+          "word": "hypoxic tents",
+          "definition": "Tents with low-oxygen air used to train the body for high altitude."
         }
       ],
       "yellow_parts": [
-        "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+        "Jost Kobusch is setting out to do what no mountaineer has achieved: climb Everest alone in winter.",
+        "Only 30 people have ever reached the summit via the west ridge, none in winter, and three of those died on the way down.",
+        "Since 1953, Everest has been summited more than 14,800 times, but fewer than 1.5% of those ascents were made without using supplementary oxygen, and a meagre 15 people have managed it in winter, according to the Himalaya Database."
       ]
     },
     {
-      "id": "bbc:c6n4kkwwvyl3o",
+      "id": "bbc:c60747znxpkro",
       "source": "bbc",
       "source_name": "BBC News",
       "section": null,
-      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+      "title": "Cambridge chancellor denies misconduct towards students after university investigation",
       "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
-      "published_at": "2026-12-18T02:38:57Z",
+      "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc37/live/8051ea10-fb30-11f1-94af-371b9db96123.jpg",
+      "published_at": "2026-12-19T03:02:12Z",
       "full_text": false,
       "paragraphs": [
-        "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher."
+        "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies."
       ],
-      "core_idea": "Trump recently faced tough pushback from Congress, which hints at how hard Congress may be on him starting next month.",
-      "summary": "Congress strongly criticized Trump over a bill about Epstein, and his commerce secretary was questioned for hours. The BBC's Anthony Zurcher says these events show what a Congress opposed to Trump will look like. This kind of conflict is expected next month.",
+      "core_idea": "Cambridge University says it investigated its chancellor, Lord Chris Smith, over claims of inappropriate relationships with students, which he denies.",
+      "summary": "Cambridge University has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\". He denies the claims. This is a short excerpt, so further details are not given here.",
       "reading_minutes": 1,
       "blue_words": [
         {
-          "word": "rebuke",
-          "definition": "Sharp criticism or disapproval."
-        },
-        {
-          "word": "commerce secretary",
-          "definition": "The government official in charge of business and trade matters."
-        },
-        {
-          "word": "grilled",
-          "definition": "Questioned closely and harshly for a long time."
-        },
-        {
-          "word": "adversarial",
-          "definition": "Acting as an opponent; working against someone."
+          "word": "peer",
+          "definition": "A member of the House of Lords."
         }
       ],
       "yellow_parts": [
-        "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher."
+        "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies."
+      ]
+    },
+    {
+      "id": "bbc:ck1l00re22gyo",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
+      "published_at": "2026-12-18T23:54:54Z",
+      "full_text": false,
+      "paragraphs": [
+        "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
+      ],
+      "core_idea": "Luigi Mangione was sentenced to more than 35 years in prison for killing healthcare boss Brian Thompson.",
+      "summary": "Mangione received a sentence of more than 35 years for the targeted killing of the healthcare CEO. Before sentencing, Thompson's family gave tearful testimony, and Mangione gave a detailed apology.",
+      "reading_minutes": 1,
+      "blue_words": [
+        {
+          "word": "testimony",
+          "definition": "A statement given in court."
+        },
+        {
+          "word": "targeted killing",
+          "definition": "A killing aimed at one chosen person, planned in advance."
+        }
+      ],
+      "yellow_parts": [
+        "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
+      ]
+    },
+    {
+      "id": "bbc:cwj3k3xz4rjzo",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/018d/live/a172abe0-fb48-11f1-857b-116d6e26972c.jpg",
+      "published_at": "2026-12-19T04:28:08Z",
+      "full_text": false,
+      "paragraphs": [
+        "The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him."
+      ],
+      "core_idea": "A court ruling on power of attorney has raised hopes that Sir Ranulph Fiennes' family can visit him, his sister-in-law says.",
+      "summary": "The explorer's sister-in-law told BBC Newsnight the ruling was a \"massive relief\". She said it raises hopes that the family will be able to visit him. This is a short excerpt, so the details of the case are not given here.",
+      "reading_minutes": 1,
+      "blue_words": [
+        {
+          "word": "court ruling",
+          "definition": "A decision made by a judge."
+        }
+      ],
+      "yellow_parts": [
+        "The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him."
+      ]
+    },
+    {
+      "id": "bbc:cmlydvp4wdw5o",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8c8/live/f72c0590-4f63-11f1-b55d-0f258dce1735.png",
+      "published_at": "2026-12-19T00:27:37Z",
+      "full_text": false,
+      "paragraphs": [
+        "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny."
+      ],
+      "core_idea": "Cast members of Married at First Sight UK are asking the TV regulator Ofcom to investigate the show.",
+      "summary": "Channel 4 cancelled the hit show after the BBC revealed rape allegations, which the men involved deny. Cast members now want Ofcom to look into it. This is a short excerpt, so more details are not given here.",
+      "reading_minutes": 1,
+      "blue_words": [
+        {
+          "word": "Ofcom",
+          "definition": "The UK regulator that oversees TV, radio and broadcasting."
+        },
+        {
+          "word": "allegations",
+          "definition": "Claims that someone did something wrong, not yet proven."
+        }
+      ],
+      "yellow_parts": [
+        "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny."
       ]
     }
   ]
