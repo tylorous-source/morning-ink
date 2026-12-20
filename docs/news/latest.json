@@ -1,544 +1,537 @@
 {
   "schema_version": 1,
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T05:42:05Z",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T05:42:08Z",
   "model": "Claude (Morning Ink nightly task)",
   "articles": [
     {
-      "id": "guardian:world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+      "id": "guardian:environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
       "source": "guardian",
       "source_name": "The Guardian",
-      "section": "World news",
-      "title": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
-      "byline": "Shaun Walker",
-      "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
-      "image_url": "https://media.guim.co.uk/491ca3176185cb8b62e761b97c03afda14a9ba3a/485_0_5000_4000/500.jpg",
-      "published_at": "2026-12-19T05:00:28Z",
+      "section": "Environment",
+      "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+      "byline": "Australian Associated Press and Kat Wong",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+      "image_url": "https://media.guim.co.uk/2779b51bbeeed458477a893a8d4bc6ee1d52447c/278_0_2777_2221/500.jpg",
+      "published_at": "2026-12-20T03:07:36Z",
       "full_text": true,
       "paragraphs": [
-        "For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public messaging from western and Russian politicians and intelligence officials about the potential for conflict.",
-        "In September, the Polish prime minister, Donald Tusk, said Russia was planning to launch imminent missile attacks on Nato states, citing intelligence reports, while in October, the British defence secretary, Wes Streeting, said his country could face war by 2030.",
-        "This came at the end of a year in which Russia’s sabotage operations in Europe intensified: a drone packed with explosives was found at Leipzig airport, apparently planted there by operatives with links to Russian military intelligence. The threat of war has even brought down a government, with the Latvian government falling in May after Ukrainian drones subjected to Russian jamming veered off course and slammed into an oil storage facility.",
-        "At the G20 earlier this week, the Russian foreign minister, Sergei Lavrov, smiled while chatting with JD Vance and Marco Rubio at an evening reception. But the jolly images of Lavrov, and Vladimir Putin’s video address to the summit, will hardly have reassured European politicians, who fear Moscow is preparing to expand the conflict in Ukraine and push Europe’s security to the brink. Indeed, many fear Putin may want to use the window while Trump is in the White House to test Nato’s article 5.",
-        "Russia, for its part, has claimed the west is about to launch an attack, with top officials including Putin referencing an implausible transcript of a purported call between Emmanuel Macron and Andy Burnham as “proof” that Europe wants to seize the Russian exclave of Kaliningrad and crush Russia militarily. On Thursday, the Russian defence minister, Andrei Belousov, said Nato was preparing an attack on Russia “by 2030”. More credibly, a recent report in the Dutch newspaper De Volkskrant revealed an alleged secret intelligence alliance of several European countries involved in offensive cyber operations against Russia.",
-        "The Russian president is convinced that European countries are active participants in the Ukraine war, through providing weapons, advisers and intelligence to Kyiv, according to one source close to the Kremlin. “So he thinks Russia has the moral right to carry out war against the west. OK, you don’t admit you are backing Ukraine, we won’t admit the drones in Leipzig. They see it as absolute reciprocity. I’m not sure if many Europeans understand just how dangerous the moment we are in now is.”",
-        "Most observers assess Russian tanks rolling into Nato territory any time soon to be an implausible scenario, but towards the end of the summer, the CIA briefed European intelligence partners on reports about a growing threat of Russia carrying out a small-scale incursion to test Nato’s boundaries.",
-        "“It could involve a limited incursion, false-flag provocations, a massive influence campaign,” Michal Koudelka, the head of the Czech Republic’s BIS security service, said in September, suggesting that such an operation could take place in a matter of months. Others disagreed. “We don’t see indications of an imminent attack,” said Normunds Mežviets, the director general of the VDD, Latvia’s security service. He suggested that increased signs of an attack could simply be part of Russia’s attempts to spread anxiety in European capitals.",
-        "Related: Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
-        "It is telling that even those with access to the intelligence have disagreed on how to interpret it. Perhaps the most difficult task for western intelligence agencies is to work out which parts of Moscow’s response are posturing and which reflect genuine plans or fears.",
-        "“It’s a tough judgment to make: what are the questions on which they are genuinely concerned, and in what areas are their aggressive signals more strategic? It’s part of their deterrence strategy to posture quite aggressively,” said Matti Pesu of the Finnish Institute of International Affairs in Helsinki.",
-        "In some European capitals, intelligence agencies say attempts by politicians to match Russia’s forceful rhetoric could prove counterproductive, risking a situation reminiscent of the 1983 cold war standoff, when the Soviet leadership was convinced that Nato exercises were a prelude to an attack on Moscow.",
-        "“There is a danger of misunderstanding, and of escalation against escalation. We have a big job constantly talking about this to policymakers,” said one intelligence official. They conceded that it was a tough task to find the right line between standing up to Moscow while at the same time getting across that Europe has no desire for escalation.",
-        "The official said the Russian elite had perceived some recent European statements as threats, a conclusion drawn from both the public messaging of Russian officials and visible “in the intelligence” about private conversations.",
-        "These fears have prompted some more careful political language in recent weeks and may be behind the pronouncements by the MI6 chief, Blaise Metreweli, and the prime minister, Andy Burnham, that Britain is not planning the “strategic defeat” of Russia, but merely wants to push Russia out of Ukraine.",
-        "Moscow has been particularly concerned about plans to close the Baltic Sea to shipping, according to the Wall Street Journal, which reported that a recent call to Putin by the leaders of Finland and Norway was partly aimed at reassuring the Russian leader that no such plan existed. There is also concern about the position of Kaliningrad, the exclave surrounded by the Nato members Poland and Lithuania. “There is extreme paranoia regarding everything in Kaliningrad,” said the intelligence official.",
-        "A security official from a different European country disagreed, saying the idea that Russia feared an attack and thus required escalation was part of a Kremlin ploy to freak Europe out. “We don’t see that they have any real fears about a western attack against them,” said the official.",
-        "Kaliningrad has come into focus over recent weeks after Ukrainian officials said Russia planned to station 40,000 extra troops there, and increased activity by Russian military cargo planes was noted. But Konrad Muzyka, a Polish military analyst, said it was “highly unlikely” that Russia could deploy anything like 40,000 troops to the region, and said the increased traffic could simply be an attempt by Moscow to project strength. “Russian threat perception is something that remains hard to understand. Are they genuinely worried or is it a psychological operation or an informational operation?” he said.",
-        "Most observers agree that Russia is likely to continue – and escalate – its “grey zone” tactics of sabotage and assassinations, particularly focused on the defence industry. The drone at Leipzig airport was believed to have targeted a cargo plane with Ukrainian military supplies. Defence industry executives in some countries have been put under police protection amid reported assassination threats from Russia. The goal of the campaign, western officials believe, is to cause direct damage to Ukrainian support infrastructure and also to fray western support for Ukraine by showing societies and their leaders that it has a cost.",
-        "The real danger may come not from a planned invasion but from a cycle of mutual escalation. Russian sources claim a Ukrainian attack that ends up having mass civilian casualties could prompt escalation against Kyiv’s western backers. European sources fear the increasing brazenness of Russia’s sabotage campaign could cause mass casualties and spark a panic over how to respond.",
-        "“We have to start reasoning as if Leipzig was a success,” said one intelligence official. “How would the political crisis have looked? We’re really close to that, it could happen tomorrow.”",
-        "Additional reporting by Pjotr Sauer"
+        "Prince William is expected to visit Australia next year for the first time in more than a decade after Sydney was unveiled as host city for the royal’s prestigious environmental prize.",
+        "William on Sunday revealed Sydney had been picked to host the 2027 Earthshot prize, an award founded by the prince that gives winners grants to continue their environmental work.",
+        "The event is being hailed as a special celebration of Australia, New Zealand and the Pacific Islands amid a global call to arms for environmental leadership.",
+        "William officially confirmed the news in a video posted online featuring Earthshot prize council member Cate Blanchett and ambassador Robert Irwin.",
+        "“I am delighted Sydney will be the 2027 host,” the prince said.",
+        "“The region is on the frontline of so many challenges our planet faces yet from Indigenous rangers protecting ancient deserts to communities reviving entire ocean ecosystems, people are rising to meet them.”",
+        "Australian pop star Kylie Minogue also makes an appearance alongside the Indigenous Desert Alliance CEO, Sam Murray, and Niue Ocean Wide Trust vice-chair, Coral Pasisi.",
+        "“I am utterly thrilled that you are coming to my home country,” Minogue said in response to William.",
+        "Irwin described the announcement as “the best news ever”.",
+        "William has not visited Australia since 2014, when he embarked on a 10-day tour through Brisbane, Sydney, Uluru, Canberra and Adelaide with wife Princess Catherine and their then-nine-month-old son Prince George.",
+        "But the 2027 Earthshot awards could bring them back down under.",
+        "During this year’s awards, which were held in India, William and Catherine toured sites in Mumbai and played street cricket with superstar Sachin Tendulkar.",
+        "The New Zealand-based Niue Ocean Wide Trust was the Earthshot 2026 winner in the Revive Our Oceans category, while Australia’s Indigenous Desert Alliance was a 2026 finalist in the Protect and Restore Nature category.",
+        "Related: Burnt fields, no crops and hospitals without water: El Niño-fuelled drought grips Pacific islands",
+        "Former New Zealand prime minister Jacinda Ardern, who now lives in Sydney, said she was also thrilled the prize is coming to the Pacific.",
+        "“Australia, New Zealand and the Pacific are home to extraordinary and innovative communities, NGOs, businesses, activists and individuals who live in a region facing the harsh realities of a changing climate,” she said.",
+        "For Fijian climate advocate and another Earthshot council member Ernest Gibson, the recognition is deeply personal.",
+        "“Our communities are on the front lines of the climate crisis,” he said.",
+        "“But they are also leading the way in finding the solutions, drawing on generations of knowledge, innovation and a determination to protect our future.”",
+        "The 2027 Earthshot prize awards night will see five winners each receive £1m (A$2m) to help scale their solutions.",
+        "The 2026 winners were the Niue Ocean Wide Trust, the government of Bhutan, Mahindra Last Mile Mobility, PFAS-Free France and Ørsted.",
+        "The November ceremony in Mumbai drew criticism after it was announced it would be held at a venue owned by the Indian conglomerate Reliance Industries, which runs the world’s biggest oil refinery and a controversial mega-zoo."
       ],
-      "core_idea": "Europe fears a wider conflict with Russia, but intelligence agencies disagree about how real the danger is and what Russia will do next.",
-      "summary": "For the first time since the cold war, a broad European war with Russia is a top political worry, after a year of Russian sabotage such as an explosive drone found at Leipzig airport. Some spy chiefs warn Russia could test Nato with a small incursion, while others see no signs of an imminent attack. Officials struggle to tell which Russian signals are posturing and which reflect real plans or fears. Many think the biggest risk is a cycle of escalation, for example if sabotage caused mass casualties.",
-      "reading_minutes": 5,
+      "core_idea": "Sydney will host Prince William's 2027 Earthshot environmental prize, likely bringing him back to Australia for the first time since 2014.",
+      "summary": "Prince William announced that Sydney will host the 2027 Earthshot prize, which he founded to give grants to people working on environmental problems. The event will celebrate Australia, New Zealand and the Pacific Islands, a region leaders describe as on the front line of climate change. Five winners will each get £1m. This year's ceremony in Mumbai was criticised because its venue belonged to a big oil refining company.",
+      "reading_minutes": 2,
       "blue_words": [
         {
-          "word": "exclave",
-          "definition": "A piece of a country cut off from the main part and surrounded by other countries."
+          "word": "Earthshot prize",
+          "definition": "An award started by Prince William that gives money to people and groups fixing environmental problems"
         },
         {
-          "word": "article 5",
-          "definition": "The Nato rule that an attack on one member counts as an attack on all."
+          "word": "ambassador",
+          "definition": "A well-known person who promotes an organisation or cause"
         },
         {
-          "word": "incursion",
-          "definition": "A sudden, limited move into another country's territory."
+          "word": "Indigenous rangers",
+          "definition": "First Nations people employed to look after land and nature on their country"
         },
         {
-          "word": "false-flag provocations",
-          "definition": "Attacks staged to look as if someone else carried them out, to stir up trouble."
+          "word": "ecosystems",
+          "definition": "Communities of living things and the places they live, working together"
         },
         {
-          "word": "posturing",
-          "definition": "Acting tough to send a message, without really meaning to act."
+          "word": "conglomerate",
+          "definition": "A big company made up of many different businesses"
         },
         {
-          "word": "grey zone",
-          "definition": "Hostile actions such as sabotage that stay below the level of open war."
-        },
-        {
-          "word": "deterrence",
-          "definition": "Stopping an enemy from acting by making them fear the response."
+          "word": "scale their solutions",
+          "definition": "Grow their projects so they help many more people or places"
         }
       ],
       "yellow_parts": [
-        "For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public messaging from western and Russian politicians and intelligence officials about the potential for conflict.",
-        "It is telling that even those with access to the intelligence have disagreed on how to interpret it.",
-        "The real danger may come not from a planned invasion but from a cycle of mutual escalation."
+        "William on Sunday revealed Sydney had been picked to host the 2027 Earthshot prize, an award founded by the prince that gives winners grants to continue their environmental work.",
+        "William has not visited Australia since 2014, when he embarked on a 10-day tour through Brisbane, Sydney, Uluru, Canberra and Adelaide with wife Princess Catherine and their then-nine-month-old son Prince George.",
+        "The 2027 Earthshot prize awards night will see five winners each receive £1m (A$2m) to help scale their solutions.",
+        "The November ceremony in Mumbai drew criticism after it was announced it would be held at a venue owned by the Indian conglomerate Reliance Industries, which runs the world’s biggest oil refinery and a controversial mega-zoo."
       ]
     },
     {
-      "id": "guardian:science/2026/dec/19/what-happened-next-six-people-on-their-life-changing-eclipse-experiences-from-marriage-to-giving-birth",
+      "id": "guardian:technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
       "source": "guardian",
       "source_name": "The Guardian",
-      "section": "Science",
-      "title": "What happened next: six people on their life-changing eclipse experiences – from marriage to giving birth",
-      "byline": "As told to Lucy Knight",
-      "url": "https://www.theguardian.com/science/2026/dec/19/what-happened-next-six-people-on-their-life-changing-eclipse-experiences-from-marriage-to-giving-birth",
-      "image_url": "https://media.guim.co.uk/c59664dfccd986b6c746d148ff60efb3b0e04c2d/500_0_5000_4000/500.jpg",
-      "published_at": "2026-12-19T05:00:27Z",
+      "section": "Technology",
+      "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+      "byline": "Josh Taylor",
+      "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+      "image_url": "https://media.guim.co.uk/016b42ef5b3365037da639af246c11a0b8ad800a/468_0_4680_3744/500.jpg",
+      "published_at": "2026-12-20T02:27:23Z",
       "full_text": true,
       "paragraphs": [
-        "Jerry Bone, 30, Essex",
-        "My now-husband Jamie and I were planning to get married at some point in 2026. We’ve always had a common interest in following solar and lunar eclipses, so we were keen to make an event out of it. At first, we thought we’d travel to one of the Spanish islands for it, where the eclipse would have been total, then we discovered it was going to be about 90% in Essex, where we live. So we booked the wedding on the same day and killed two birds with one stone.",
-        "Our wedding venue had a big flower meadow, which we knew would be perfect for viewing the eclipse. So on the night of our wedding, just after the ceremony, the whole wedding party went up to this field. Luckily, we had ordered loads of glasses online before there was a shortage, so everyone could view the eclipse.",
-        "Gathered with my friends and family as the sky went hazy and dark, it felt quite surreal, a bit of a dreamland. Everyone I loved was there, everyone had had a couple of drinks, and it was just magical.",
-        "There was a meteor shower on the same night as well. So around midnight, on our way back to the hotel, we all laid on a grass verge next to the venue and watched the shooting stars. It was quite an astronomical wedding, which made the whole day feel more special. And it felt quite nice that the day wasn’t just about me, there was something else to focus on. It was incredible we could all do it together.",
-        "Ele Ossola-Torr, 41, London",
-        "I was 39 weeks pregnant on 12 August, the eclipse day. I was incredibly exhausted, and it was really, really hot. I was trying to do at least one walk a day, but that day I was not in the mood whatsoever. But my husband, Jonny, persuaded me to walk to our local park, where people were getting ready for the eclipse.",
-        "It was gorgeous to see so many people out with their picnic blankets and chairs. We didn’t have any glasses, so of course we didn’t look at the eclipse, but we were still amazed. I even made a joke: “Imagine if the baby arrives now!”",
-        "Then I started to have little cramps. This was my first child, so I didn’t really know what a contraction was. But we went home, and I wasn’t feeling very well at all, so I went to bed. Then, at 2am, my waters broke. We tried to call a cab to the hospital because we knew there were no parking spaces there for patients, but no cab took our calls. In the end my husband drove, with me in the passenger seat with a towel between my legs, and after a 32-hour labour, our baby was born.",
-        "I want to believe that something kicked off because of the power of the eclipse that night – that my body or the baby might have felt it and was ready to be born. I’m not religious in any way, but I do believe that we are all connected somehow to nature and the stars and the moon.",
-        "Heather Joyce, 62, Paris",
-        "During the eclipse, my family and I were up on our terrace, looking at these little half-moony things in the colander and dancing as the light dimmed. There wasn’t a totality from Paris, but all the birds stopped singing and it was beautiful. It felt really good to be home, having just got back from a trip to Devon to visit my mum, Mags. She was in the late stage of dementia with Lewy bodies, which is a bit different to Alzheimer’s – it really affects you physically.",
-        "After the eclipse, we went inside, sat down to eat, and the phone rang. It was my stepsister. “She’s gone,” she said. Staff at my mum’s care home had gone in to see her just before the eclipse, and she was fine, settling down. Then they went in after the eclipse, and she had died. It was the day before what would have been her 87th birthday. As one of the lovely carers at the home said: “The eclipse took her away.”",
-        "The eclipse turned into this massively symbolic moment for me. An eclipse is a good metaphor for a dementia patient – the illness eclipses the person that they were. With my mum’s passing, I’ve been able to re-evaluate her whole life and see her as a person, not just as my mum, who I had a pretty conflicting relationship with. Big natural events also remind us of our need to feel small sometimes, and can help us remember to stop getting above ourselves and worrying so much. I had taken a two-decade break from my career as a performer to raise my two kids, but over the past two years I have been writing songs about my mum’s dementia journey. With the eclipse and my mum’s passing I realised I need to just get out there, so I have started gigging again.",
-        "My mum had been a paediatric nurse and touched so many people with her work. She was someone who had been so dynamic and determined and forceful. Even in her death she had style. If you’re going to lose all your dignity with a horrific form of dementia, you may as well let the eclipse take you away. I mean, that’s pretty epic, isn’t it?",
-        "Thiago Lourenço Christofoletti, 46, São Carlos",
-        "Observing the skies has been a love of mine since I was a child – my friends and I had an astronomy club. As an adult I became an astronomy teacher before I moved into the technology industry. I have an old friend and astronomy mentor, João Paulo, who I hadn’t seen in almost a decade, because he lives in Germany, and I’m in Brazil.",
-        "He called me before the eclipse and said: “I’ll soon be turning 60. And I have never seen a total eclipse.” That was a heartbreaking story for me, because he’s a genius at teaching astronomy. So the pair of us decided to reunite in Zaragoza [in Spain] to see it.",
-        "It was an extraordinary experience. A total eclipse is so exciting, and being there with my mentor and friend was unforgettable. When it appeared in the sky, we both started a mix of crying and laughing. My friend kept repeating: “Nobody told me it would be like this!” Despite all the things we had studied about the universe, we were not expecting that beautiful image. It was so much better than photos. It was an emotional moment, and sharing it made our friendship stronger.",
-        "Rosalyn Psallidas, 80, Athens-based retired teacher",
-        "It was my 80th birthday on 11 August, the day before the eclipse. My son Stephen, who lives in Newcastle, asked if I wanted to celebrate by going to Palma, Mallorca. I readily agreed.",
-        "Up early on eclipse day, we set out in the wooden carriages of the historic train line that took us to the town of Sóller. A tram ride took us close to some cliffs that we had been told would have good viewpoints. As the time got closer, though, we discovered that the routes up were being closed due to overcrowding. So off we rushed, uphill – which was unfortunate for me, an arthritic 80-year-old. We reached a place that Stephen, an avid photographer, deemed an excellent vantage point – before he decided a spot slightly further up would be better if I felt I could make it.",
-        "It was worth the scramble along the rough, stony path – Stephen got his perfect shot, while I was welcomed into the shade of a tent set up by the family next to us. It turned out the mother was also celebrating a memorable decade-changing birthday, and I accepted a small prosecco to toast our age achievements and a sunshine wristband to wave and give thanks to the sun as it disappeared.",
-        "A hush descended as the sky began to turn darker. The most marvellous sight was the reflection of the crescent sun in the sea as it set. A sublime and mystical experience which we will never forget.",
-        "Silas Diedrich, 27, Berlin",
-        "Both my girlfriend, Charlott, and I are fascinated by science and natural phenomena, so we went to Mallorca to see it in full. I had been meaning to propose, and the opportunity to do it during the eclipse was one of a kind. So three months before our trip, I bought some rings.",
-        "The morning of eclipse day ended up being super stressful. It was too hot for regular bikes, so the plan was to e-bike to the start of a nice hiking trail and finish at a viewing point in the Serra de Tramuntana mountain range.",
-        "But when we wanted to leave, I realised that my e-bike’s motor hadn’t charged during the night. I thought, “OK, a cable might have come loose,” and I was trying to fix it, but I actually broke the bike even more. I was panicking, I really wanted this day to be perfect.",
-        "Luckily, our hotel had a spare e-bike, so we were able to ride to the hiking path as planned. We got to our destination well before the eclipse, and had a beautiful hour talking about how we met and our life together. Then the eclipse happened, and usually you would be able to see the corona – the ring of sunlight around the moon – but there was a cloud in front of it so it wasn’t clear. I asked my girlfriend, who was wearing her eclipse glasses: “Do you see the ring?” She said she couldn’t see anything with her glasses on. I said: “Then take them off.” And I was holding the engagement ring in my hands. She said yes.",
-        "There are some plans floating around for our wedding. By coincidence, both of our parents got married in the same church, so we might get married there too. To me, an eclipse is a metaphor for getting married: the sun and the moon aligning in the sky.",
-        "• Some people featured in this article responded to a Community callout. You can contribute here"
+        "As December rolls on, the arrival each day of the now-familiar “we are informing you we have been the victim of a cyber-attack and your information was compromised” email from seemingly every retailer we’ve ever bought something from has some comparing it to an advent calendar but for hackers.",
+        "It could just be the start.",
+        "More than 60 Australian businesses and a number of state and federal agencies have been caught up in the hackpocalypse since early December, exposing the personal information of millions of Australians, and with no sign of slowing down.",
+        "When the news cycle would normally be quieter for the Christmas break, we have the national cabinet meeting this week over the growing number of cyber-attacks and the role AI plays, suggesting we are far away from it being over.",
+        "Related: What’s the latest update on the Woolworths cyber-attack? And is Coles going to cope with a Christmas rush?",
+        "The home affairs minister, Tony Burke, whose own department was affected by a cyber-attack this weekend, told the Saturday Paper the attacks are likely to increase over the coming months, with criminal hackers powered by easy and cheap-to-use AI tools able to launch attacks at scale.",
+        "“Criminal gangs have a new capability, and over the course of the summer and the months ahead, we are going to see a very significant increased uplift in cyber attacks,” he said.",
+        "“Effectively, these sorts of attacks have been around for some time, but the pace and the volume are increasing at a rate of knots.”",
+        "The Office of the Australian Information Commissioner (OAIC), to which large businesses are required to report data breaches, has not disclosed how many it has received in the past month or so, but if the UK’s figures, released this week, are any indication, we are in for many more.",
+        "The Guardian reported the UK’s national data watchdog has recorded more than 100 cyber-attacks in the country a week, with 1,371 reports of cyber incidents between July and September. It is a record figure expected to be even higher when the final three months of 2026 are reported.",
+        "The OAIC reported in the last financial year there were 15 “cyber incidents” affecting over 1m individuals. Based on the public reports, that number will also be significantly higher when we see it next year.",
+        "Earlier this month, the director general of the Australian Signals Directorate (ASD), Abigail Bradshaw, told reporters there were “literally hundreds of criminal cyber actors involved” in the recent attacks, making it harder to pinpoint those behind it.",
+        "In its annual cyber threat report, released in October, the ASD said it was receiving a report of a cyber-attack every six minutes, and warned with AI systems able to automate data collection and analysis, and able to exploit software vulnerabilities, this could speed up.",
+        "The ASD noted most vulnerability exploitation occurs within two weeks, with some of those vulnerabilities being successfully exploited within 48 hours of software patching or mitigation advice being released.",
+        "“Over the next 12 months, the growth of AI-driven tools will further compress this window,” it said.",
+        "The union representing the media sector, the Media, Entertainment and Arts Alliance, earlier this month confirmed a data breach of one of its technology providers was linked to an exploit of a Microsoft vulnerability known as NemesIIS, for which patching advice had been released just over a week earlier.",
+        "On Friday, the ASD warned that the upcoming Christmas break could leave businesses exposed.",
+        "Related: I’ve found myself getting a bit of extra cash out. Am I prepping for the AI Armageddon? | Paul Daley",
+        "“Cyber threats don’t take holidays. As Australians prepare for Christmas, now is the time to take simple steps to protect your business, organisation and personal information,” the agency said in an advisory published on its website.",
+        "“Reduced staffing and monitoring can leave organisations more exposed to cyber threats over the holiday period.”",
+        "As communities around Australia prepare for the bushfire season, Burke earlier this month told Nine’s Today show the cyber-attacks this summer could be considered similar to bushfires.",
+        "“We are not in control. There are things we can do to reduce the risk in advance of fires, but we know fires will occur, and what we need to make sure is we are then responsible and work together as a country, as Team Australia, in fighting them and then being able to help with the recovery.”",
+        "Josh Taylor is Guardian Australia’s technology reporter"
       ],
-      "core_idea": "Six people describe how the August 2026 solar eclipse became tied to big moments in their lives, from weddings and a proposal to a birth and a death.",
-      "summary": "A couple in Essex held their wedding on eclipse day and watched it with their guests. A London woman went into labour that night, and a woman in Paris learned her mother with dementia had died during the eclipse. Others reunited with an old astronomy mentor in Spain, celebrated an 80th birthday in Mallorca, and proposed under the eclipse.",
-      "reading_minutes": 7,
-      "blue_words": [
-        {
-          "word": "totality",
-          "definition": "The moment in a solar eclipse when the moon covers the sun completely."
-        },
-        {
-          "word": "dementia with Lewy bodies",
-          "definition": "A type of dementia that affects thinking and also the body, such as movement."
-        },
-        {
-          "word": "corona",
-          "definition": "The ring of sunlight seen around the moon during a total eclipse."
-        },
-        {
-          "word": "metaphor",
-          "definition": "Something used to stand for or describe something else."
-        },
-        {
-          "word": "vantage point",
-          "definition": "A spot that gives a good view."
-        }
-      ],
-      "yellow_parts": [
-        "So we booked the wedding on the same day and killed two birds with one stone.",
-        "An eclipse is a good metaphor for a dementia patient – the illness eclipses the person that they were.",
-        "Despite all the things we had studied about the universe, we were not expecting that beautiful image.",
-        "To me, an eclipse is a metaphor for getting married: the sun and the moon aligning in the sky."
-      ]
-    },
-    {
-      "id": "guardian:world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire",
-      "source": "guardian",
-      "source_name": "The Guardian",
-      "section": "World news",
-      "title": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer ‘good chance’ for longer ceasefire",
-      "byline": "Guardian staff and agencies",
-      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire",
-      "image_url": "https://media.guim.co.uk/8688e4a0265ca3036d7d994474cf502a0c2a2842/245_0_4513_3611/500.jpg",
-      "published_at": "2026-12-19T02:06:57Z",
-      "full_text": true,
-      "paragraphs": [
-        "Ukraine’s president Volodymyr Zelenskyy has said upcoming ceasefires with Russia during Christmas and New Year offered a “good chance” to achieve a lasting truce in the war. The US-brokered temporary truces in Ukraine are set to coincide with Christmas Day on 25 December, Orthodox Christmas in January and the New Year. Previous short-lived truces in the war – such as to mark Orthodox Easter – have seen drop-offs in aerial attacks but were marred by accusations of widespread violations by both sides. “We believe there is every chance that this ceasefire will work,” Zelenskyy said. Russia said its military would abide by the truces, indicating the first would begin at 12:01am Moscow time on 24 December and end at 12:01am Moscow time on 26 December. The upcoming truce will also extend to the Black Sea in Ukraine’s south, Zelenskyy confirmed, a crucial maritime route for Ukrainian exports that has seen repeated Russian strikes on ports and ships.",
-        "Russia’s foreign ministry accused Ukraine on Friday of escalating tensions in the Black Sea, saying it was using a corridor meant for grain shipments ⁠to transport military cargoes. A statement ⁠on the ministry’s ​website said Russian diplomats at the UN submitted documents there that denounced the European Union and Britain for what Moscow said was their boarding of Russian vessels ⁠and escorting them to EU and British ports. Both Russia and Ukraine have attacked ships in the Black Sea on grounds that they were carrying cargo for military purposes. There was no immediate response from Kyiv to Moscow’s statement. Ukraine has argued that Russia is driving the escalation and said Ukrainian strikes in the Sea of Azov and Black Sea have targeted Russian military logistics, not civilian shipping.",
-        "Ukrainian drones have attacked the Kerch rail bridge linking the annexed Crimean peninsula to Russia, Moscow said, after similar strikes last month brought down the parallel roadway. The attacks led to a suspension of rail traffic but initial reports suggest the damage was not severe. Russia’s transport ministry said train traffic had been restarted after a halt of what appears to have been a few hours. The multibillion-dollar 12-mile (19km) bridge is seen as a symbol of Vladimir Putin’s rule over the occupied region, which was seized from Ukraine in 2014. Ukraine has targeted the bridge several times since Russia began its full-scale invasion in early 2022, infuriating the Kremlin and prompting the Russian president to threaten Kyiv with “much more painful” strikes in response.",
-        "Debris from ⁠Ukrainian drones damaged a multi-storey ⁠apartment building ⁠in ​the southern Russian city ⁠of Rostov-on-Don early on Saturday, prompting ⁠the evacuation of ​350 residents, ‌the ‌regional governor said. Yuri ‌Slyusar, writing on Telegram, said three apartment buildings were hit in ‌the attack. One person was ​injured and taken to hospital.",
-        "Valerii Zaluzhnyi, Ukraine’s popular former top military commander who was dismissed ⁠over differences with Zelenskyy, has resigned as ambassador to Britain, a ⁠top Ukrainian ⁠official ​said on Friday. Zaluzhnyi – associated with Kyiv’s successful 2022 counteroffensive that pushed back Russian forces – served as the country’s top military commander from July 2021 ⁠to February 2024. He was dismissed after a series of rifts ‌with the president and was replaced by Oleksandr Syrskyi, who was later himself replaced as commander. Zaluzhnyi was then named ambassador to London. He has throughout the war with Russia been considered a rival to Zelenskyy, and opinion polls show Zaluzhnyi remains popular ​among Ukrainians, ​though he has not ​publicly expressed an interest in running for ​office.",
-        "At least 35 Thai nationals have been recruited or deceived into fighting for Russia in its war against Ukraine, with one confirmed dead and another still missing, Thailand’s foreign minister, Sihasak Phuangketkeow, said on Friday. Bangkok has sought Moscow’s assistance in establishing the whereabouts of the individuals, Phuangketkeow said."
-      ],
-      "core_idea": "Zelenskyy says short US-brokered holiday truces with Russia could lead to a longer ceasefire, even as attacks continue.",
-      "summary": "Short truces are planned for Christmas, Orthodox Christmas and New Year, and the first will run from 24 to 26 December, Moscow time, including the Black Sea. Past truces cut air attacks but both sides accused each other of breaking them. Meanwhile Ukrainian drones hit the Kerch rail bridge to Crimea and an apartment block in Rostov-on-Don. Former army chief Valerii Zaluzhnyi has resigned as Ukraine's ambassador to Britain.",
+      "core_idea": "Australia is being hit by a wave of cyber-attacks this summer, and officials warn that cheap AI tools mean it is likely to get worse.",
+      "summary": "Since early December, more than 60 Australian businesses and several government agencies have been hacked, exposing personal details of millions of people. The home affairs minister says criminal gangs using AI tools can now attack at much larger scale, and attacks will rise in the coming months. Hackers are using software weaknesses faster than ever, often within days of fixes being released. National leaders are meeting this week about the problem, and the cyber agency warns that the Christmas break could leave businesses more exposed.",
       "reading_minutes": 3,
       "blue_words": [
         {
-          "word": "truces",
-          "definition": "Agreements to stop fighting for a set time."
+          "word": "cyber-attack",
+          "definition": "An attempt by hackers to break into computer systems to steal or damage data"
         },
         {
-          "word": "US-brokered",
-          "definition": "Arranged with the United States acting as go-between."
+          "word": "data breaches",
+          "definition": "Incidents where private information is accessed or leaked without permission"
         },
         {
-          "word": "annexed",
-          "definition": "Taken over and claimed as part of another country's territory."
+          "word": "national cabinet",
+          "definition": "A meeting of Australia's prime minister with state and territory leaders"
         },
         {
-          "word": "counteroffensive",
-          "definition": "A large attack launched to push back an enemy that attacked first."
+          "word": "software vulnerabilities",
+          "definition": "Weak spots in computer programs that hackers can use to get in"
         },
         {
-          "word": "Orthodox Christmas",
-          "definition": "Christmas as kept by Orthodox churches, which falls in January."
+          "word": "patching",
+          "definition": "Installing an update that fixes a security weakness in software"
+        },
+        {
+          "word": "watchdog",
+          "definition": "An official body that watches over an area and enforces the rules"
+        },
+        {
+          "word": "exploit",
+          "definition": "A way of taking advantage of a weakness in software to break in"
         }
       ],
       "yellow_parts": [
-        "“We believe there is every chance that this ceasefire will work,” Zelenskyy said.",
-        "Russia’s transport ministry said train traffic had been restarted after a halt of what appears to have been a few hours.",
-        "Bangkok has sought Moscow’s assistance in establishing the whereabouts of the individuals, Phuangketkeow said."
+        "More than 60 Australian businesses and a number of state and federal agencies have been caught up in the hackpocalypse since early December, exposing the personal information of millions of Australians, and with no sign of slowing down.",
+        "The home affairs minister, Tony Burke, whose own department was affected by a cyber-attack this weekend, told the Saturday Paper the attacks are likely to increase over the coming months, with criminal hackers powered by easy and cheap-to-use AI tools able to launch attacks at scale.",
+        "The ASD noted most vulnerability exploitation occurs within two weeks, with some of those vulnerabilities being successfully exploited within 48 hours of software patching or mitigation advice being released.",
+        "On Friday, the ASD warned that the upcoming Christmas break could leave businesses exposed."
       ]
     },
     {
-      "id": "guardian:world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "id": "guardian:world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
       "source": "guardian",
       "source_name": "The Guardian",
       "section": "World news",
-      "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced ",
+      "title": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea",
       "byline": "Guardian staff and agencies",
-      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-      "image_url": "https://media.guim.co.uk/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/500.jpg",
-      "published_at": "2026-12-19T01:17:07Z",
+      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
+      "image_url": "https://media.guim.co.uk/955582c2e62665838d71cf9bf641df9360e593da/0_0_4955_3964/500.jpg",
+      "published_at": "2026-12-20T02:20:41Z",
       "full_text": true,
       "paragraphs": [
-        "Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un.",
-        "During a meeting at his Mar-a-Lago estate with president Lee Jae Myung, Trump repeated a threat he has made since his first term, but was more explicit – offering public comments that appeared to use removing US troops as a negotiating tactic with South Korea in hopes of reducing a trade deficit.",
-        "“Over the years, they ended up getting essentially free military – and massive deficits for the United States. So we have to get that straight,” Trump said, before adding, “We can’t do business with a country that’s going to have deficits and we take care of their military.”",
-        "Related: North and South Korea relations: what’s behind the tensions – in 30 seconds",
-        "“Hopefully we can work something out. And if we can’t, we’ll have to leave,” Trump said as Myung sat quietly beside him.",
-        "Asked about what removing US troops would mean in terms of a deterrent to North Korea invading its southern neighbour, Trump replied: “Well, they’ll have to think about that. They make a lot of money. They can pay us.”",
-        "Lee said his country was moving towards increasing defence spending to a target of 3.5% of its gross domestic product.",
-        "“I’d like to once again emphasise that the Republic of Korea is committed through its own national defence, that I believe that we will be able to discuss this in further detail today,” Lee said.",
-        "The US has about 28,500 troops in South Korea, and has stationed military forces there since the end of the 1950-53 war. The troops are frequently used in a variety of large-scale drills designed to sharpen skills and test their ability to operate effectively with their South Korean partners.",
-        "Congress has put restrictions on Trump’s ability to reduce troop levels in its annual defence policy bill – meaning major shifts could require approval from Congress.",
-        "The president’s comments on Friday followed his announcement moments earlier that he planned to meet with North Korean leader Kim “sometime next year”.",
-        "Trump said he did not know where the meeting would occur. He has suggested several times recently that such a meeting could be in the works, but such a meeting next year would put the two men face to face for the first time in more than seven years.",
-        "“I have a very good relationship with Kim Jong-un, and it’s a very good thing. It’s a very positive thing, and I guess a meeting is going to be scheduled sometime next year, myself and Kim Jong-un,” said Trump.",
-        "Trump has regularly boasted of his friendly relations with the reclusive North Korean leader, whom he last met in person at the heavily fortified demilitarised zone separating North and South Korea in June 2019.",
-        "Little came out of that dramatic encounter, which also marked the first time that a sitting US president walked on North Korean soil. Trump and Kim had met twice earlier in Trump’s first term.",
-        "So far in Trump’s second time in office, Kim has shown little appetite for reengaging directly with the US, which has attempted to persuade North Korea to denuclearise.",
-        "Kim has said discussions between North Korea and the US can resume if the US first respects North Korea’s status as a nuclear state and drops its “hostile policy” against the country.",
-        "Trump continues to have warm words for Kim, who has suspended diplomacy with South Korea. Lee vowed to pursue talks with North Korea when he took office last year, saying it was important to pursue communication as well as deterrence.",
-        "Trump first threatened to remove troops from South Korea during his first term as part of his efforts then to negotiate nuclear arms control with North Korea.",
-        "Trump’s renewed threats come after he ordered the Pentagon in August to scale back annual joint military exercises with South Korea, saying the ally declined to help with the war against Iran and citing his good relationship with North Korea’s leader.",
-        "Trump said in a social media post then that the exercises are not only costly but “send a signal that is totally inappropriate and hostile” to North Korea, which he said “has been unthreatening and respectful” during his time in the White House.",
-        "The 11 days of exercises involving 18,000 South Korean soldiers were designed to beef up readiness against North Korean threats.",
-        "With Agence France-Presse and the Associated Press"
+        "Romania’s president on Saturday accused Russia of launching drone attacks in the Black Sea that struck three merchant ships on Friday, leaving one ablaze. “There is absolutely no doubt: this is Russian aggression against commercial vessels,” Nicusor Dan told journalists, adding that Romania had “scientific evidence from the examination of drone debris”.",
+        "Friday’s drone attacks took place in two waves, one in the afternoon and two more in the early evening near the port of Sulina, close to the Ukrainian border, according to Romanian officials. A Panamanian-flagged oil and chemical tanker, Oris Sofi, caught fire in the first attack. All crew were rescued apart from the captain, who was missing, officials said. The other two vessels, the GMA Sultan and the Queen B2, were struck later within minutes of each other, a few kilometres from the entrance to the Sulina canal in Romania.",
+        "“All these incidents come within the context of Russia’s war of aggression against Ukraine,” Dan said. “We cannot fail to observe and condemn the fact that the frequency of these events has been increasing significantly since the summer of this year.” On Saturday, Romanian F-16 warplanes shot down another drone that entered the country’s airspace over the Black Sea, the defence ministry said on Facebook.",
+        "The European Union and a number of member states condemned the attacks and expressed solidarity with Romania. EU chiefs António Costa and Ursula von der Leyen condemned the “Russian” attacks, saying they threatened freedom of navigation in the Black Sea.",
+        "Related: Will Russia attack Europe? Spy agencies on what could happen next",
+        "In October and November, more than a dozen merchant ships were hit by drones in the Black Sea off the coasts of Romania and Bulgaria, both Nato members. Dan said Romania was in “permanent contact” with Nato at political and military levels as it confronts these attacks in its waters.",
+        "For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda. As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears Vladimir Putin will test Nato’s boundaries, Shaun Walker reports.",
+        "Russian shelling killed two people in the ⁠south-eastern Ukrainian city of Zaporizhzhia on ⁠Saturday ​near the frontline of the war, the regional governor said. Governor Mykhailo Semikin said the deaths ⁠occurred in two incidents in the city, ​which has ‌been subjected ‌to intensified Russian attacks in recent weeks.",
+        "In Russia’s western Bryansk region, regional governor Yegor Kovalchuk ‌said one person died in a Ukrainian drone attack in ​a district near the Ukrainian border. In Belgorod region, also bordering Ukraine, officials said one person was killed when ⁠a Ukrainian drone struck a car. And in ​the ​Russian-held Ukrainian city ​of Donetsk, the Moscow-installed mayor said ​a resident ‌died when ​a ​Ukrainian drone struck his car.",
+        "Seven Russian soldiers died on Saturday in a fire at a military hospital in the city of Volgograd, an army spokesperson and criminal investigators said. A fire broke out overnight in a wooden isolation ward for tuberculosis patients at Russia’s 413th military hospital, belonging to the defence ministry, the southern military district said in a statement, reported by the TASS news agency. Preliminary findings suggested it was due to an “electrical short circuit”, it said.",
+        "Ukraine’s security service has charged a man with organising a bombing in central Kyiv that killed a decorated Ukrainian commander and three other people. The SBU said in a statement on Saturday that the suspect had planted the car bomb on the orders of Russian intelligence services. He fled to Belarus, the SBU said."
       ],
-      "core_idea": "Trump told South Korea's president that US troops could leave unless South Korea cuts the US trade deficit and pays more for its defence.",
-      "summary": "Meeting Lee Jae Myung at Mar-a-Lago, Trump openly used the 28,500 US troops in South Korea as a bargaining chip over trade. Lee said South Korea is moving to raise defence spending to 3.5% of GDP. Congress has limited Trump's power to cut troop numbers, so big changes may need its approval. Trump also said he plans to meet North Korea's Kim Jong-un sometime next year.",
+      "core_idea": "Romania says it has no doubt Russia used drones to attack three merchant ships in the Black Sea near its coast.",
+      "summary": "Romania's president said drone debris proves Russia attacked three cargo ships near the port of Sulina on Friday, setting one tanker on fire; its captain is missing. He said such attacks have become much more frequent since the summer, and the EU condemned them as a threat to free shipping. Elsewhere, shelling and drone strikes killed people on both sides of the Ukraine-Russia border, and Ukraine charged a man over a deadly car bombing in Kyiv.",
       "reading_minutes": 3,
       "blue_words": [
         {
-          "word": "trade deficit",
-          "definition": "When a country buys more from another country than it sells to it."
+          "word": "merchant ships",
+          "definition": "Ships that carry goods for trade, not warships"
         },
         {
-          "word": "deterrent",
-          "definition": "Something that discourages an enemy from attacking."
+          "word": "tanker",
+          "definition": "A ship built to carry liquids such as oil or chemicals"
         },
         {
-          "word": "gross domestic product",
-          "definition": "The total value of everything a country produces in a year."
+          "word": "freedom of navigation",
+          "definition": "The right of ships to sail through international waters safely"
         },
         {
-          "word": "demilitarised zone",
-          "definition": "A border strip where military forces are not allowed, here between North and South Korea."
+          "word": "Nato",
+          "definition": "A military alliance of North American and European countries that promise to defend each other"
         },
         {
-          "word": "denuclearise",
-          "definition": "To give up nuclear weapons."
+          "word": "sabotage",
+          "definition": "Deliberately damaging things to weaken an enemy"
+        },
+        {
+          "word": "shelling",
+          "definition": "Firing large artillery shells at a place"
         }
       ],
       "yellow_parts": [
-        "“Hopefully we can work something out. And if we can’t, we’ll have to leave,” Trump said as Myung sat quietly beside him.",
-        "Lee said his country was moving towards increasing defence spending to a target of 3.5% of its gross domestic product.",
-        "Congress has put restrictions on Trump’s ability to reduce troop levels in its annual defence policy bill – meaning major shifts could require approval from Congress."
+        "Romania’s president on Saturday accused Russia of launching drone attacks in the Black Sea that struck three merchant ships on Friday, leaving one ablaze.",
+        "All crew were rescued apart from the captain, who was missing, officials said.",
+        "“We cannot fail to observe and condemn the fact that the frequency of these events has been increasing significantly since the summer of this year.”",
+        "In October and November, more than a dozen merchant ships were hit by drones in the Black Sea off the coasts of Romania and Bulgaria, both Nato members."
       ]
     },
     {
-      "id": "guardian:australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
-      "source": "guardian",
-      "source_name": "The Guardian",
-      "section": "Science",
-      "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
-      "byline": "Guardian staff",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
-      "image_url": "https://media.guim.co.uk/c6baf78604459d8fb5c9a31d3660562e2b810638/2549_920_4733_3787/500.jpg",
-      "published_at": "2026-12-19T00:16:00Z",
-      "full_text": true,
-      "paragraphs": [
-        "The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year, astronaut Katherine Bennell-Pegg, to the International Space Station.",
-        "The mission, which was slated for 2028, would have marked the first time a qualified astronaut has flown to space under the Australian flag.",
-        "The science minister, Tim Ayres, said “competing pressures” on the federal budget had complicated the government’s ESA offer.",
-        "“Unfortunately, the Australian government and the European Space Agency have not been able to reach a funding agreement for Katherine Bennell-Pegg to participate in the EPIC-1 mission,” he said.",
-        "“The government must manage competing pressures on the budget in a challenging fiscal environment and the offer made reflects that.”",
-        "The attorney-general, Michelle Rowland, told ABC Weekend Breakfast she appreciated that Australians would be “disappointed that this hasn’t been able to be achieved on this occasion”.",
-        "“But at the same time, I’ve seen the reports about the roughly $100 million that would have been required here.",
-        "“I know Australia put in its best efforts with the European Space Agency to reach an agreement, and that didn’t come to fruition on this occasion.”",
-        "Dan Lloyd, CEO of the Space Industry Association of Australia (SIAA) – the peak body representing Australia’s space industry – expressed his disappointment.",
-        "“The Space Industry Association of Australia (SIAA) is disappointed by the news that the Australian government has not yet found a path for Australian of the year Katherine Bennell-Pegg to inspire and drive Australian research and industry through a mission to the International Space Station,” he said.",
-        "Related: Astronaut Katherine Bennell-Pegg named Australian of the Year for 2026",
-        "“Investments in space and the hi-tech transformational technologies and capabilities it delivers are high return investments in the economy, resilience, national security and defence, with the Australian Space Agency’s own grant programs demonstrating a 7 to 1 return on investment.”",
-        "Noting the UK government has estimated that nearly 20% of a modern economy directly depends on space every day, Lloyd continued that space is “not a luxury”.",
-        "“It is the invisible utility that drives everyday navigation and transport, keeps our emergency services connected during bushfires, enables precision farming to help keep food costs down, and synchronises the banking networks Australians rely on every day.”",
-        "Lloyd continued that a serious mission for the first Australian-flagged astronaut to the ISS would be “the STEM and productivity catalyst Australia most needs to inspire a new generation of Australian scientists and engineers”.",
-        "“The substantial contributions from industry and philanthropists toward the mission illustrate widespread understanding and support for the mission.”",
-        "Lloyd said SIAA would continue to work with Australian and global players who recognise the importance of this mission for Australia to find the way forward, “including translating the ambition of the Statement on Space into a clear action and investment plan, to protect and enhance Australia’s future”.",
-        "The federal government also knocked back a seat for Bennell-Pegg on a commercial mission to the International Space Station in 2027, suggesting the flight with US company Vast Space cost too much.",
-        "The Vast Space mission was backed by a University of Western Australia campaign called “Fly Katherine”.",
-        "The “Fly Katherine” campaign said the Vast flight was ESA-supported and the group had worked hard to reduce the cost to taxpayers and increase the potential for research and industry payloads.",
-        "The ESA offer for Bennell-Pegg to join a future ISS mission garnered support from philanthropists and the Australian space industry, but has previously been described by the office of Ayres as “a very expensive undertaking” which no government alone could fund.",
-        "In October, Ayres said: “The government has been engaging extensively with the private sector, philanthropists and other levels of government to raise funding to support a space flight – which is a significant cost.",
-        "“We are grateful to the philanthropists who have committed over $6m in cash, plus in-kind support, and some indicative support from some state governments.”",
-        "Bennell-Pegg is director of space technology at the Australian Space Agency (ASA) and completed astronaut training with the ESA in 2024.",
-        "She is not the first Australian astronaut, but she is the first to qualify under the Australian flag. Andy Thomas and Paul Scully-Power, both Australian-born, went to space as US citizens on Nasa missions. Elaine Hyde, a dual Australian and US citizen, last year took a suborbital flight aboard Jeff Bezos’s Blue Origin NS-30.",
-        "In May, the ASA announced it had entered into “treaty-level discussions” with the ESA, which “would establish a formal framework for enhanced cooperation between Australia and Europe.",
-        "South Australia, where the ASA is headquartered, had publicly committed to supporting Bennell-Pegg’s space bid.",
-        "“South Australia stands ready to partner with the commonwealth in what should be a national endeavour,” the premier, Peter Malinauskus, said. “Katherine Bennell-Pegg has the potential to inspire a new generation to dream big and address the single biggest challenge to our economy which is productivity.",
-        "“Australia has a massive shortage of young people taking up the fields of science, technology, engineering and maths, and we need more of it if we’re going to grow the nation’s productivity … Nothing would motivate young people more to take up these fields of endeavour than seeing Australia’s first ever flagged astronaut in space.”",
-        "A campaign to secure Bennell-Pegg’s spaceflight mission was supported by entrepreneurs Dick Smith and Jim Whalley – who had each pledged $1m funding for the mission – and former prime minister Kevin Rudd, who said on social media that the “project makes long-term economic sense for Australia beyond the usual sensibilities of the Treasury bean counters”.",
-        "- with AAP"
-      ],
-      "core_idea": "Australia and the European Space Agency failed to agree on funding, so Katherine Bennell-Pegg will not fly to the space station on the planned 2028 mission.",
-      "summary": "The mission would have made Bennell-Pegg the first qualified astronaut to fly under the Australian flag. The science minister blamed pressure on the federal budget; reports put the cost at about $100 million. The space industry and South Australia's premier said the flight would inspire young people into science and pay off for the economy. The government had earlier also turned down a commercial flight in 2027 as too costly.",
-      "reading_minutes": 4,
-      "blue_words": [
-        {
-          "word": "fiscal",
-          "definition": "To do with government money, taxes and spending."
-        },
-        {
-          "word": "peak body",
-          "definition": "The main group that speaks for a whole industry."
-        },
-        {
-          "word": "STEM",
-          "definition": "Science, technology, engineering and maths."
-        },
-        {
-          "word": "philanthropists",
-          "definition": "Rich people who give money to good causes."
-        },
-        {
-          "word": "suborbital",
-          "definition": "A flight that reaches space but does not go all the way around the Earth."
-        }
-      ],
-      "yellow_parts": [
-        "The mission, which was slated for 2028, would have marked the first time a qualified astronaut has flown to space under the Australian flag.",
-        "“The government must manage competing pressures on the budget in a challenging fiscal environment and the offer made reflects that.”",
-        "The federal government also knocked back a seat for Bennell-Pegg on a commercial mission to the International Space Station in 2027, suggesting the flight with US company Vast Space cost too much."
-      ]
-    },
-    {
-      "id": "guardian:world/2026/dec/19/jost-kobusch-everest-climb-winter-solo-alpinist",
+      "id": "guardian:world/2026/dec/20/lets-dance-calls-grow-for-south-korea-to-shake-up-small-club-dancing-ban",
       "source": "guardian",
       "source_name": "The Guardian",
       "section": "World news",
-      "title": "‘The goal is to survive’: one man’s bid to climb Everest alone in the depths of winter",
-      "byline": "Mark Saunokonoko",
-      "url": "https://www.theguardian.com/world/2026/dec/19/jost-kobusch-everest-climb-winter-solo-alpinist",
-      "image_url": "https://media.guim.co.uk/a7a8930c66028a72804746e467e1899fad3d4ce4/0_374_1349_1078/500.jpg",
-      "published_at": "2026-12-19T00:15:21Z",
+      "title": "Let’s dance! Calls grow for South Korea to shake up small-club dancing ban",
+      "byline": "Raphael Rashid in Seoul",
+      "url": "https://www.theguardian.com/world/2026/dec/20/lets-dance-calls-grow-for-south-korea-to-shake-up-small-club-dancing-ban",
+      "image_url": "https://media.guim.co.uk/ab329f2e3e08cc34bee408898f7308d2c3081b30/213_0_2133_1707/500.jpg",
+      "published_at": "2026-12-20T00:36:24Z",
       "full_text": true,
       "paragraphs": [
-        "Jost Kobusch is setting out to do what no mountaineer has achieved: climb Everest alone in winter.",
-        "Making the climb even harder, Kobusch won’t be aided by supplemental oxygen, and he will head up the rarely used, treacherous west ridge route. It is a perilous mission into extreme conditions up Everest’s 8,849 metres (29,032ft).",
-        "“The goal is to survive, and the summit is a bonus,” the 34-year-old German says.",
-        "Leaving base camp on 22 December, Kobusch hopes to summit six days later. He estimates a dangerous descent will take two days. Only 30 people have ever reached the summit via the west ridge, none in winter, and three of those died on the way down.",
-        "Some are inspired by his plan, others deem it foolhardy. Climbing legend Reinhold Messner, the first man to climb Everest without supplemental oxygen, has called it a PR stunt, because of the slim chances of success.",
-        "Kobusch says he wants to test his limits. But more than that, he loves to climb mountains alone. Winter on Everest, when -50C temperatures and 200km/h winds are possible, will guarantee both of those wishes.",
-        "Kobusch’s extreme winter project arises from a style of climbing known as alpinism. The philosophy of alpinism is centred on self-sufficiency on the mountain. Alpinists reject the commercialisation of mountaineering in the Himalayas – nowhere more so than Everest, where conga-line queues snake up the world’s tallest peak during a small window for climbing each May.",
-        "In 2026, Everest was summited a record 995 times, including 274 in one day. Most are clients of large siege-style expeditions. After typically paying anywhere between $45,000 to $100,000, they are provided with multiple, well-stocked camps up two routes (not the west ridge) lined with fixed ropes. They get supplemental oxygen, an array of logistics services and, critically, the help of expert Sherpa guides.",
-        "All that is the antithesis of the alpinists, such as Kobusch, who carry all their own food, shelter and equipment on their climbs.",
-        "“To me, alpinism is exploration. It’s that journey into the unknown,” says Kobusch. “If I knew I could do it, then what’s the point of doing it?”",
-        "He refuses to climb using supplemental oxygen – which, he claims, is performance-enhancing “doping” for climbers at high altitudes. “I want to know what I’m capable of. I want to adjust my skills to the environment and not the environment to my skills.”",
-        "Kobusch has attempted the solo winter climb in 2019, 2021 and 2024, but was pushed down by brutal weather conditions. His high mark is 7,540 metres. Each failure has taught him valuable lessons, he says.",
-        "Swedish climber Fredrik Strang summited Everest in 2006, and he has climbed seven peaks over 8,000 metres, a threshold called the “death zone” because of how the body starts to slowly shut down and die at that altitude.",
-        "Strang, 49, looks at modern expeditions on Everest with some disdain. Last year some climbers used special hypoxic tents and xenon gas to avoid the otherwise necessary weeks of acclimatisation before a summit attempt.",
-        "“I am honestly fed up with the 8,000-metre circus,” Strang says.",
-        "“The adventure spirit has [been] more or less eradicated in favour for predictability. People don’t order an adventure any more; they order get me to the top.”",
-        "These days, Strang chooses to climb alpine-style in remote areas of Nepal. In October, Strang and his climbing partner made first-ascents of three peaks in western Nepal. The silence, he says, was striking. “There’s nothing, there’s no audience.”",
-        "Strang is enthused by Kobusch’s winter climb. “This is exactly what we need – not the shortcuts, not the easy way [but] the hard way.”",
-        "Renowned British mountaineer Mick Fowler, whose climbing career has spanned 50 years, says technology and the internet has fundamentally changed mountaineering.",
-        "Google Earth, he says, has allowed people to explore peaks and potential climbing lines on their laptops at home, before they embark on their missions. Summit successes are posted on social media for the world to see.",
-        "“There are no secrets any more,” he says. “You used to have to put a lot of legwork in … and maybe that made it more rewarding, ultimately.",
-        "“What is adventure if it doesn’t have an uncertain outcome?”",
-        "Fowler has never been drawn to Everest or the world’s 13 other 8,000 metre peaks. His approach to climbing is best illustrated by the three Piolet d’Or awards he has won – an international climbing prize which recognises the style of an outstanding alpine ascent over the height of a prestige summit.",
-        "On Kobusch’s winter west ridge attempt, Fowler simply says: “It doesn’t sound very enjoyable,” and he points to frostbite risks and other heavy consequences.",
-        "Tshiring Jangbu Sherpa, who has summited Everest multiple times, describes the west ridge route as long, steep and “rarely climbed”, while Nepali climbing guide Vinayak Jaya Malla says any winter ascent “will be very hard” because of the bitter cold and ferocious winds.",
-        "Alan Arnette, a US mountaineer and prominent chronicler of Everest, says climbing in winter means there is “zero chance” of anyone coming to rescue Kobusch if anything goes wrong.",
-        "“It doesn’t get much more dangerous and risky,” Arnette says, adding that Kobusch’s decision to not use tanked oxygen means his body temperature will be colder because he will be drawing notably cooler atmospheric air into his lungs. “[Supplemental oxygen] keeps the body warmer and allows you to move faster. It improves your chances of accomplishing your objective.”",
-        "Everest’s statistics lay bare the difficulty of the task ahead for Kobusch.",
-        "Since 1953, Everest has been summited more than 14,800 times, but fewer than 1.5% of those ascents were made without using supplementary oxygen, and a meagre 15 people have managed it in winter, according to the Himalaya Database.",
-        "Kobusch, though, is undeterred.",
-        "“If you’re not getting scared, then the project isn’t big enough,” he says."
+        "When district officials earlier this year visited Ovantgarde, a basement music club in South Korea’s port city of Busan, they found tables and chairs cleared away and people on their feet.",
+        "Within weeks, the venue was shut down. The offence? Letting customers dance.",
+        "Like most of South Korea’s small music venues and DJ clubs, Ovantgarde trades on a restaurant licence, which – because of food hygiene rules – does not allow dancing.",
+        "Related: In South Korea, one family turns a field of cabbages into a year of kimchi",
+        "The club reopened in late October, with audiences seated, but co-owner Lee Seung-chul told local media they had even considered closing.",
+        "The case has sparked something close to the revolt in the 1984 film Footloose – about a town that outlaws dancing – with musicians, venue owners and club-goers demanding the right to move their bodies.",
+        "Musicians have staged a benefit show and released a compilation album to support the club, while supporters have petitioned parliament and taken the dancing ban to the constitutional court.",
+        "For Park Jong-yun, a singer-songwriter and producer who performs as Danpyunsun, Ovantgarde’s temporary closure highlighted years of hypocrisy from the government, boasting about K-culture abroad while clamping down on the grassroots scene that feeds it.",
+        "“It’s fine to lower your eyes and listen quietly, savouring it, but watching a show while dancing isn’t allowed? What kind of standard is that?”",
+        "He adds: “For most bands, live clubs are where they get their first experience of performing, and in that sense these [venues] become a kind of spiritual home.”",
+        "***",
+        "South Korea’s ban on dancing in small venues goes back decades to regulations that set dance spaces apart as “entertainment” venues, requiring a special permit and heavier taxes. Today, it also covers the hostess bars known as room salons, long associated with sleaze and the sex trade.",
+        "Small venues that could not afford the permit, or did not want the sleazy stigma, registered as restaurants instead.",
+        "Until 1999, a restaurant could host a lone singer, but a second musician counted as an “entertainment hostess”. While live bands were finally allowed that same year, audiences were still not permitted to dance.",
+        "Many clubs have long operated in a grey area, trying not to draw attention while paying fines to keep trading. But since 2020, a first offence has meant a two-month closure, with no option of a fine.",
+        "Several local councils have passed bylaws that allow dancing in approved venues, but conditions are strict. Customers may dance only among tables and chairs, and separate dancefloors are banned.",
+        "Enforcement of the rules is usually triggered by complaints. In 2023, Seoul’s Gangnam district briefly offered a 10,000 won ($7) bounty for each video of customers dancing that led to a venue being suspended.",
+        "“When someone files a malicious complaint, an honest official ends up acting on the basis of a contested law,” says Kim Young-deung, who has run Seoul live music venue Club Bbang since 1998. “When that happens, small live clubs find it hard to respond properly. They shrink back and struggle.”",
+        "In the Seoul nightlife neighbourhood of Itaewon, the DJ bar Kockiri announced recently it would close on 31 December after five years of operating, citing the “ordeal” of policing patrons’ dancing among its difficulties.",
+        "Related: Itaewon crowd crush: ‘Felt like an accident was bound to happen’",
+        "Lawmakers from South Korea’s two main parties seem to be taking notice. Since September, several bills have been tabled to let audiences dance, but none have gained traction. A group of gig-goers have also asked the constitutional court to strike down the rule, arguing it infringes on their freedom of expression.",
+        "A culture ministry official told the Guardian that “the current regulations do not fully reflect the realities of live music clubs” and plans were under way to introduce a bill next year that would provide a legal definition and allow dancing.",
+        "The ministry added it was in talks with the food safety ministry, which oversees hygiene rules.",
+        "Park, the singer-songwriter, wants any new rules to focus on letting musicians and audiences enjoy themselves “more safely and freely”, rather than on control.",
+        "“What I want is for me and my friends to play the way we want, and for the audience to listen and enjoy it the way they want.”"
       ],
-      "core_idea": "German climber Jost Kobusch is trying to become the first person to climb Everest alone in winter, without extra oxygen, by the dangerous west ridge.",
-      "summary": "Kobusch plans to leave base camp on 22 December and reach the top six days later, facing possible -50C cold and 200km/h winds. He has tried three times before and turned back each time. Some climbers praise his old-style, self-reliant approach as a rebuke to crowded commercial Everest trips, while others call it a stunt or warn that no one could rescue him.",
+      "core_idea": "South Korea's rule that bans dancing in most small music clubs is facing growing protests, and the government now plans to change it.",
+      "summary": "A Busan music club was shut down this year simply for letting customers dance, because like most small venues it runs on a restaurant licence that forbids dancing. The decades-old rule has sparked protests, petitions and a case at the constitutional court from musicians and fans who say it hurts the grassroots music scene. Since 2020, a first offence means a two-month closure. The culture ministry says it plans to introduce a bill next year to allow dancing.",
+      "reading_minutes": 3,
+      "blue_words": [
+        {
+          "word": "restaurant licence",
+          "definition": "An official permit to run a restaurant, which comes with food hygiene rules"
+        },
+        {
+          "word": "constitutional court",
+          "definition": "A top court that decides whether laws break a country's constitution"
+        },
+        {
+          "word": "grassroots",
+          "definition": "Made up of ordinary local people rather than big companies or officials"
+        },
+        {
+          "word": "bylaws",
+          "definition": "Rules made by a local council"
+        },
+        {
+          "word": "bounty",
+          "definition": "A reward paid for helping catch someone breaking a rule"
+        },
+        {
+          "word": "hypocrisy",
+          "definition": "Saying one thing while doing the opposite"
+        }
+      ],
+      "yellow_parts": [
+        "Within weeks, the venue was shut down.",
+        "Like most of South Korea’s small music venues and DJ clubs, Ovantgarde trades on a restaurant licence, which – because of food hygiene rules – does not allow dancing.",
+        "But since 2020, a first offence has meant a two-month closure, with no option of a fine.",
+        "A culture ministry official told the Guardian that “the current regulations do not fully reflect the realities of live music clubs” and plans were under way to introduce a bill next year that would provide a legal definition and allow dancing."
+      ]
+    },
+    {
+      "id": "guardian:environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "Environment",
+      "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues ",
+      "byline": "Graham Readfearn",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+      "image_url": "https://media.guim.co.uk/6ce34bd8316cbd78b881ffd4be7974665fafff9f/126_0_3780_3024/500.jpg",
+      "published_at": "2026-12-19T23:43:01Z",
+      "full_text": true,
+      "paragraphs": [
+        "Some of the trees were long dead, lying where they fell hundreds or even thousands of years ago. But as Dr Kathryn Allen tramped through the Tasmanian wilderness, she knew they still held secrets. “It’s logical. They’re out there growing and they care about the rainfall and the temperatures,” says Allen, a scientist at the University of Tasmania interested in the climates of the past.",
+        "Since the 1970s, a handful of scientists including Allen have been collecting samples of Tasmania’s ancient trees like the Huon and King Billy pines – some while they were still alive and some that dropped their last leaves tens of thousands of years ago.",
+        "By taking slices of the trunks or drilling cores, Allen and her colleagues examined the density of the wood, the size of the rings and even the structure of the cells that, together, give clues to the temperatures when each growth ring was being formed.",
+        "These rings act like nature’s thermometer. Allen has recently led research that used thousands of tree-ring samples to reconstruct 2,000 years of Tasmanian summer temperatures.",
+        "“When you look at the record you see in the last 50 to 70 years a really strong upward trend. It isn’t gentle,” she says.",
+        "“It’s quite sudden and steep. We don’t see anything with that sudden and sustained increase in the past.”",
+        "The reason for the sudden spike, she says, is obvious. It is global heating, caused mostly by burning fossil fuels.",
+        "Australia is looking at another very warm summer. The Bureau of Meteorology’s record of Australia’s temperatures shows that 10 of the 11 warmest years on record have happened since 2013.",
+        "That’s likely to become 11 out of 12 this year, with the current January to November period ranking as the fourth hottest. According to bureau data, every decade since 1950 has been warmer than the one before.",
+        "But Australia’s official temperature records only go back to 1910.",
+        "“Kathy’s work is a huge advance for our understanding of Australian climate, and it’s telling us how unprecedented this current period is for us,” says Dr Georgy Falster, a climate scientist at Flinders University specialising in studies of the climates of the past.",
+        "How long would we have to go back to find a period in Australia’s history that is as warm as it is now?",
+        "The question is not easy to answer. Tree rings, as well as ice cores, lake sediments and mineral deposits from caves, all give clues to the climates of the past.",
+        "But Falster says these studies are scarce for the southern hemisphere.",
+        "In particular, she says the continent doesn’t have any known long-lived lakes where preserved pollen in the sediments gives clues to the vegetation that would have grown, and the climate they grew in, going back hundreds of thousands of years.",
+        "Falster says because of this lack of long-term data for Australia and much of the rest of the southern hemisphere, if we want to know when Australia was as hot as it is today the only option is to look at global temperatures of the past.",
+        "There is some academic argument that the mid-Holocene warm period, about 6,000 years ago, may have been as warm as today, but Falster says recent work has led to doubts about that.",
+        "“The last time we can be confident that global temperatures were as high as they are today was during the last interglacial period, about 125,000 years ago,” she says.",
+        "During this time, global temperatures were about 1.5C above those recorded just before the Industrial Revolution and the beginning of fossil fuel burning.",
+        "“But that warming likely happened very slowly because the natural processes that caused that warming – slight changes in Earth’s orbit around the sun – happen over many thousands of years,” she says.",
+        "At that time, humans were only just leaving the African continent and getting into conflict with Neanderthals. Global sea levels were up to 9 metres higher than today and Falster says the Arctic was completely free of ice.",
+        "“The world was different. Changes happened slowly and naturally. The fact that we have record high temperatures now purely as a result of burning fossil fuels … I do think that’s extraordinary.”",
+        "Related: Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions",
+        "Climate scientists say the planet is now certain to reach 1.8C of global heating, no matter how quickly greenhouse gas emissions are brought down. Pledges by countries to manage emissions suggests temperatures by the end of the century will go above 2C.",
+        "Falster says once those temperatures are reached, the next closest period in Earth’s history when temperatures might have been as warm as today would be the mid-Pliocene warm period between 3m and 3.3m years ago when sea levels were as much as 25 metres higher than today and Homo sapiens was millions of years away.",
+        "Australia’s climate history suggests that even the longest-surviving culture on the planet – Aboriginal people who have been in Australia for at least 60,000 years – have likely never experienced temperatures as high as today’s.",
+        "Professor Michael-Shawn Fletcher, a Wiradjuri scientist and geographer at the University of Melbourne, has also been using records of climate contained in the natural world to understand the country’s past climate, in particular its bushfire history.",
+        "He says while the human species has been able to adapt to changes in the climate before, “the rates of change going on now have not been experienced before by people on this continent.”",
+        "“Systems can respond if they are given time. It is the rate that is alarming and devastating,” he says.",
+        "Fletcher has also worked extensively in Tasmania, and says an ironic example of a species threatened by the speed of climate change are the Huon pines used by Allen in her study.",
+        "“These enigmatic tall trees will really suffer,” he says.",
+        "“The very archive being used to tell us about climate change are the most threatened by this.”"
+      ],
+      "core_idea": "Tree rings from ancient Tasmanian pines show summer temperatures have risen sharply in the last 50 to 70 years, faster than anything in the past 2,000 years.",
+      "summary": "Scientist Kathryn Allen used thousands of tree-ring samples to rebuild 2,000 years of Tasmanian summer temperatures and found a steep recent rise caused by global heating. Australia's official records only go back to 1910, and 10 of the 11 warmest years have come since 2013. Experts say the last time the world was this warm was about 125,000 years ago, and that change was slow. The speed of today's warming threatens even the Huon pines that recorded it.",
       "reading_minutes": 4,
       "blue_words": [
         {
-          "word": "supplemental oxygen",
-          "definition": "Bottled oxygen climbers breathe to cope with thin air high up."
+          "word": "growth ring",
+          "definition": "A layer of wood a tree adds each year, visible in a cut trunk"
         },
         {
-          "word": "alpinism",
-          "definition": "A style of climbing where climbers carry everything themselves and rely on no outside help."
+          "word": "ice cores",
+          "definition": "Long tubes of ice drilled from glaciers that hold clues about past climate"
         },
         {
-          "word": "siege-style expeditions",
-          "definition": "Big, heavily supported climbs with many stocked camps, fixed ropes and guides."
+          "word": "sediments",
+          "definition": "Layers of mud, sand and other material that settle at the bottom of lakes or seas"
         },
         {
-          "word": "acclimatisation",
-          "definition": "Letting the body slowly get used to thin air at high altitude."
+          "word": "interglacial period",
+          "definition": "A warm stretch of time between ice ages"
         },
         {
-          "word": "death zone",
-          "definition": "Heights above 8,000 metres where the body slowly starts to shut down."
+          "word": "mid-Pliocene warm period",
+          "definition": "A warm time in Earth's history around 3 million years ago"
         },
         {
-          "word": "hypoxic tents",
-          "definition": "Tents with low-oxygen air used to train the body for high altitude."
+          "word": "unprecedented",
+          "definition": "Never having happened before"
+        },
+        {
+          "word": "archive",
+          "definition": "A store of records about the past"
         }
       ],
       "yellow_parts": [
-        "Jost Kobusch is setting out to do what no mountaineer has achieved: climb Everest alone in winter.",
-        "Only 30 people have ever reached the summit via the west ridge, none in winter, and three of those died on the way down.",
-        "Since 1953, Everest has been summited more than 14,800 times, but fewer than 1.5% of those ascents were made without using supplementary oxygen, and a meagre 15 people have managed it in winter, according to the Himalaya Database."
+        "Allen has recently led research that used thousands of tree-ring samples to reconstruct 2,000 years of Tasmanian summer temperatures.",
+        "It is global heating, caused mostly by burning fossil fuels.",
+        "“The last time we can be confident that global temperatures were as high as they are today was during the last interglacial period, about 125,000 years ago,” she says.",
+        "He says while the human species has been able to adapt to changes in the climate before, “the rates of change going on now have not been experienced before by people on this continent.”"
       ]
     },
     {
-      "id": "bbc:c60747znxpkro",
-      "source": "bbc",
-      "source_name": "BBC News",
-      "section": null,
-      "title": "Cambridge chancellor denies misconduct towards students after university investigation",
-      "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc37/live/8051ea10-fb30-11f1-94af-371b9db96123.jpg",
-      "published_at": "2026-12-19T03:02:12Z",
-      "full_text": false,
+      "id": "guardian:uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "UK news",
+      "title": "King Charles to give Christmas message from Highgrove home for first time",
+      "byline": "Nadeem Badshah",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time",
+      "image_url": "https://media.guim.co.uk/e29d4f311ffee8e5cefb2dab0d0c2e9674f49006/19_466_3726_2981/500.jpg",
+      "published_at": "2026-12-19T23:16:17Z",
+      "full_text": true,
       "paragraphs": [
-        "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies."
+        "The king’s Christmas message has been recorded at his Highgrove home for the first time.",
+        "KIng Charles, 78, has varied the location for his traditional festive speech to the country and the Commonwealth since becoming king in 2022, and this year he has picked his Gloucestershire residence.",
+        "Viewers will get a rare glimpse into the king and queen’s private home, which is not open to the public, as the main filming takes place in the building’s entrance hall.",
+        "Highgrove’s gardens have been open to the public for tours since the early 1990s, and some elements of the Christmas Day broadcast will take place in the green spaces.",
+        "The annual Christmas address by the sovereign is usually a reflection on the past 12 months, covering a number of themes, and has a strong religious element.",
+        "Charles’s home is a Grade II-listed, three-storey Georgian country mansion near Tetbury built over 1796-98.",
+        "The property was reportedly bought from Maurice Macmillan, a Conservative MP and the son of the former prime minister Harold Macmillan, by the Duchy of Cornwall in 1980 when Charles was Duke of Cornwall and Prince of Wales.",
+        "The purchase triggered speculation that Charles was planning to marry and it would become the first family home for Diana, Princess of Wales and their sons, William and Harry.",
+        "Charles transformed the grounds of the house, following his belief in sustainable and organic gardening, into a series of interlinked gardens, and they feature a sanctuary used by the king for moments of spiritual reflection.",
+        "The King’s Foundation, Charles’s nature, sustainability and heritage charity, has been custodian of the gardens since 2021 and has established education workshops in traditional skills on the Highgrove site.",
+        "Emily Cherrington, the foundation’s chief executive, said: “When the king came to Highgrove in the 1980s, the site bore no resemblance to what it is today.",
+        "“It is his majesty’s vision of working in harmony with nature that has guided the transformation of the gardens and underpins our work as a charity.”"
       ],
-      "core_idea": "Cambridge University says it investigated its chancellor, Lord Chris Smith, over claims of inappropriate relationships with students, which he denies.",
-      "summary": "Cambridge University has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\". He denies the claims. This is a short excerpt, so further details are not given here.",
+      "core_idea": "King Charles recorded this year's Christmas message at his private Highgrove home for the first time.",
+      "summary": "The king's Christmas Day broadcast was filmed at Highgrove, his Gloucestershire country house, giving viewers a rare look inside a home not open to the public. Some parts were filmed in its gardens, which Charles reshaped using organic and sustainable methods. The message usually looks back on the past year and has a strong religious element.",
       "reading_minutes": 1,
       "blue_words": [
         {
-          "word": "peer",
-          "definition": "A member of the House of Lords."
-        }
-      ],
-      "yellow_parts": [
-        "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies."
-      ]
-    },
-    {
-      "id": "bbc:ck1l00re22gyo",
-      "source": "bbc",
-      "source_name": "BBC News",
-      "section": null,
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
-      "published_at": "2026-12-18T23:54:54Z",
-      "full_text": false,
-      "paragraphs": [
-        "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
-      ],
-      "core_idea": "Luigi Mangione was sentenced to more than 35 years in prison for killing healthcare boss Brian Thompson.",
-      "summary": "Mangione received a sentence of more than 35 years for the targeted killing of the healthcare CEO. Before sentencing, Thompson's family gave tearful testimony, and Mangione gave a detailed apology.",
-      "reading_minutes": 1,
-      "blue_words": [
-        {
-          "word": "testimony",
-          "definition": "A statement given in court."
+          "word": "Commonwealth",
+          "definition": "A group of countries, mostly former parts of the British Empire, linked to the UK"
         },
         {
-          "word": "targeted killing",
-          "definition": "A killing aimed at one chosen person, planned in advance."
-        }
-      ],
-      "yellow_parts": [
-        "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
-      ]
-    },
-    {
-      "id": "bbc:cwj3k3xz4rjzo",
-      "source": "bbc",
-      "source_name": "BBC News",
-      "section": null,
-      "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
-      "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/018d/live/a172abe0-fb48-11f1-857b-116d6e26972c.jpg",
-      "published_at": "2026-12-19T04:28:08Z",
-      "full_text": false,
-      "paragraphs": [
-        "The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him."
-      ],
-      "core_idea": "A court ruling on power of attorney has raised hopes that Sir Ranulph Fiennes' family can visit him, his sister-in-law says.",
-      "summary": "The explorer's sister-in-law told BBC Newsnight the ruling was a \"massive relief\". She said it raises hopes that the family will be able to visit him. This is a short excerpt, so the details of the case are not given here.",
-      "reading_minutes": 1,
-      "blue_words": [
-        {
-          "word": "court ruling",
-          "definition": "A decision made by a judge."
-        }
-      ],
-      "yellow_parts": [
-        "The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him."
-      ]
-    },
-    {
-      "id": "bbc:cmlydvp4wdw5o",
-      "source": "bbc",
-      "source_name": "BBC News",
-      "section": null,
-      "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
-      "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8c8/live/f72c0590-4f63-11f1-b55d-0f258dce1735.png",
-      "published_at": "2026-12-19T00:27:37Z",
-      "full_text": false,
-      "paragraphs": [
-        "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny."
-      ],
-      "core_idea": "Cast members of Married at First Sight UK are asking the TV regulator Ofcom to investigate the show.",
-      "summary": "Channel 4 cancelled the hit show after the BBC revealed rape allegations, which the men involved deny. Cast members now want Ofcom to look into it. This is a short excerpt, so more details are not given here.",
-      "reading_minutes": 1,
-      "blue_words": [
-        {
-          "word": "Ofcom",
-          "definition": "The UK regulator that oversees TV, radio and broadcasting."
+          "word": "Grade II-listed",
+          "definition": "Officially protected in England as a building of special historic interest"
         },
         {
-          "word": "allegations",
-          "definition": "Claims that someone did something wrong, not yet proven."
+          "word": "Georgian",
+          "definition": "Built in the style of the period from about 1714 to 1830 in Britain"
+        },
+        {
+          "word": "Duchy of Cornwall",
+          "definition": "A large estate of land and property that pays an income to the heir to the throne"
+        },
+        {
+          "word": "custodian",
+          "definition": "Someone responsible for looking after something"
         }
       ],
       "yellow_parts": [
-        "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny."
+        "The king’s Christmas message has been recorded at his Highgrove home for the first time.",
+        "Viewers will get a rare glimpse into the king and queen’s private home, which is not open to the public, as the main filming takes place in the building’s entrance hall.",
+        "The annual Christmas address by the sovereign is usually a reflection on the past 12 months, covering a number of themes, and has a strong religious element."
+      ]
+    },
+    {
+      "id": "bbc:cwdr1rvyz3n7o",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "Briefings against King over Lords plan must stop, says No 10",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9cc8/live/56e765f0-fbf9-11f1-bd0a-d3140ebbd999.jpg",
+      "published_at": "2026-12-19T23:21:26Z",
+      "full_text": false,
+      "paragraphs": [
+        "The Conservatives had called for an investigation after an unnamed government source criticised the monarch."
+      ],
+      "core_idea": "Downing Street says government briefings against the King over its House of Lords plan must stop.",
+      "summary": "An unnamed government source criticised the King over a plan involving the House of Lords. The Conservatives called for an investigation, and No 10 has now said such briefings must end.",
+      "reading_minutes": 1,
+      "blue_words": [
+        {
+          "word": "monarch",
+          "definition": "A king or queen"
+        }
+      ],
+      "yellow_parts": [
+        "The Conservatives had called for an investigation after an unnamed government source criticised the monarch."
+      ]
+    },
+    {
+      "id": "bbc:cqp9d9l7lxr5o",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "Police officers injured as Israel anti-government protests turn violent",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78c9/live/fbda0080-fbfa-11f1-a6a6-97f6d8dcd804.jpg",
+      "published_at": "2026-12-20T00:05:23Z",
+      "full_text": false,
+      "paragraphs": [
+        "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+      ],
+      "core_idea": "Police officers were hurt as anti-government protests in Israel turned violent.",
+      "summary": "Thousands of people protested in Tel Aviv after calls from former prime minister Benjamin Netanyahu, and the protests turned violent, injuring police officers.",
+      "reading_minutes": 1,
+      "blue_words": [
+        {
+          "word": "took to the streets",
+          "definition": "Went out in public to protest"
+        }
+      ],
+      "yellow_parts": [
+        "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+      ]
+    },
+    {
+      "id": "bbc:c933g3k08dd7o",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg",
+      "published_at": "2026-12-20T04:15:07Z",
+      "full_text": false,
+      "paragraphs": [
+        "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025."
+      ],
+      "core_idea": "US Vice-President Vance was booed at a conservative conference and called out the hecklers.",
+      "summary": "Vance was speaking at AmericaFest, an event by Turning Point USA, the group once run by his friend Charlie Kirk, who was shot and killed in 2025. Part of the crowd booed him, and he responded to them directly.",
+      "reading_minutes": 1,
+      "blue_words": [
+        {
+          "word": "AmericaFest",
+          "definition": "A yearly conservative conference run by Turning Point USA"
+        }
+      ],
+      "yellow_parts": [
+        "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025."
+      ]
+    },
+    {
+      "id": "bbc:ck1wrwzzd1vxo",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
+      "published_at": "2026-12-19T17:22:40Z",
+      "full_text": false,
+      "paragraphs": [
+        "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+      ],
+      "core_idea": "Romania accuses Russia of attacking three cargo ships in its waters.",
+      "summary": "Romania, a Nato member, says Russia attacked three cargo ships in its waters. Concern is growing across Europe about Russian actions against countries that support Ukraine.",
+      "reading_minutes": 1,
+      "blue_words": [
+        {
+          "word": "backing",
+          "definition": "Supporting or helping"
+        }
+      ],
+      "yellow_parts": [
+        "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
       ]
     }
   ]
