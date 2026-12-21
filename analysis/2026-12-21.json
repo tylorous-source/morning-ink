@@ -1,0 +1,264 @@
+{
+  "guardian:technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest": {
+    "core_idea": "Woolworths’ online shopping will stay down until the new year after a cyber-attack, while Coles urges shoppers to buy their Christmas food early.",
+    "summary": "A second cyber-attack knocked out key Woolworths systems, shutting online shopping and causing fresh food shortages in some states. The boss says online shopping should return in early 2027, ideally well before Easter. Coles is still working normally but warns it may struggle to keep up from 22 December, and the government is asking people not to stockpile.",
+    "blue_words": [
+      {
+        "word": "analogue systems",
+        "definition": "non-digital ways of working, such as paper and manual checks"
+      },
+      {
+        "word": "staples",
+        "definition": "basic everyday foods people buy most, like milk and eggs"
+      },
+      {
+        "word": "stockpiling",
+        "definition": "buying and storing much more than you need in case of shortages"
+      },
+      {
+        "word": "third-party",
+        "definition": "an outside company that provides a service to another business"
+      },
+      {
+        "word": "cascading effects",
+        "definition": "a chain of problems where one failure causes the next"
+      }
+    ],
+    "yellow_parts": [
+      "The second of two cyber-attacks took down some of Woolworths’ key internal digital systems, leaving online shopping services unavailable and staff forced to switch to analogue systems.",
+      "The company said online shopping would not be available until the new year, leaving those who rely on Woolworths’ deliveries for Christmas to make alternative plans.",
+      "Customers have been urged to do their Christmas grocery shopping this weekend, with the supermarket’s chief operations officer warning it may not be able to keep up if shoppers start swarming from 22 December onwards.",
+      "The home affairs minister, Tony Burke, said on Thursday that Australians should “only buy what they require” from supermarkets."
+    ]
+  },
+  "guardian:science/2026/dec/21/uk-researchers-residency-rules-threat-science": {
+    "core_idea": "More than 60 top UK scientists say new rules doubling the wait for permanent residency to 10 years are a threat to British science.",
+    "summary": "The home secretary plans to make most skilled foreign workers wait 10 years, not five, before they can apply to settle, and years spent on student and graduate visas will no longer count. Fellows of the Royal Society, including its president Sir Paul Nurse, are writing to protest, saying it breaks the trust of scientists who came in good faith. Researchers describe being left in limbo and facing large new visa costs. The Home Office says people who want to stay should meet stricter criteria.",
+    "blue_words": [
+      {
+        "word": "permanent residency",
+        "definition": "the legal right to live in a country for good"
+      },
+      {
+        "word": "retrospectively",
+        "definition": "applying to time that has already passed, not just the future"
+      },
+      {
+        "word": "limbo",
+        "definition": "an uncertain state of waiting with no clear outcome"
+      },
+      {
+        "word": "accrue",
+        "definition": "build up over time"
+      },
+      {
+        "word": "earned settlement",
+        "definition": "the new route where foreign workers must earn the right to stay over a decade"
+      },
+      {
+        "word": "postdoctoral",
+        "definition": "research jobs done after finishing a PhD"
+      }
+    ],
+    "yellow_parts": [
+      "The backlash from more than 60 fellows of the Royal Society, including the president and Nobel prize winner Sir Paul Nurse, and the former astronomer royal, Lord Rees, comes after Mahmood said skilled workers from abroad would have to wait 10 years before they can apply for permanent residency, doubling the current five years.",
+      "The rule change has caused widespread upheaval, because the years researchers have built up on student and graduate visas will no longer count.",
+      "Jo Grady, the general secretary of the University and College Union, said: “It is disgraceful that the Labour government is moving the goalposts retrospectively, condemning people who dedicated years to our universities to further uncertainty.”",
+      "As part of this government’s determination to create a fairer immigration system, it is right that anyone seeking to stay in the UK will need to meet stricter criteria.”"
+    ]
+  },
+  "guardian:world/2026/dec/21/ukraine-war-briefing-families-evacuate-sloviansk-christmas-truce": {
+    "core_idea": "Sloviansk’s mayor is urging families with children to flee the besieged city during a short Christmas ceasefire agreed by Russia and Ukraine.",
+    "summary": "Russian forces are slowly closing in on Sloviansk and Kramatorsk, and the mayor says 24 December, when the ceasefire starts, is the only safe chance to leave. Separate 48-hour ceasefires brokered by Donald Trump are due between 24 December and 8 January, which the Pope welcomed with hope. Meanwhile Russian shelling killed four people in Zaporizhzhia, Canada pledged about $3.15bn for Ukraine’s 2027 budget, and Ukraine struck the Kerch Bridge again.",
+    "blue_words": [
+      {
+        "word": "besieged",
+        "definition": "surrounded and under attack by enemy forces"
+      },
+      {
+        "word": "frontline",
+        "definition": "the area closest to the fighting"
+      },
+      {
+        "word": "bastions",
+        "definition": "strongly defended places"
+      },
+      {
+        "word": "brokered",
+        "definition": "arranged by someone acting between two sides"
+      },
+      {
+        "word": "tranche",
+        "definition": "one part of a larger amount of money paid in stages"
+      },
+      {
+        "word": "annexed",
+        "definition": "taken over and claimed by another country"
+      }
+    ],
+    "yellow_parts": [
+      "The mayor of Ukraine’s besieged frontline city of Sloviansk has implored hundreds of families with children to leave during a Christmas ceasefire agreed with Russia.",
+      "The only safe opportunity for you to leave will be on 24 December, when the ceasefire begins.”",
+      "Pope Leo on Sunday joined a host of international leaders to welcome the announcement of separate 48-hour ceasefires, brokered by US president Donald Trump, set to be observed between 24 December and 8 January, ⁠marking western Christmas, New Year and Orthodox Christmas.",
+      "Russian shelling killed four people and wounded 65, including two children, in Ukraine’s Zaporizhzhia region in the past 24 hours, the Ukrainian emergency service said Sunday."
+    ]
+  },
+  "guardian:technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks": {
+    "core_idea": "A columnist argues that AI-driven cyber-attacks now threaten the physical things we rely on, like food supply, and individuals can do little to stop them.",
+    "summary": "The writer says hackers have moved from stealing data to disrupting real-world systems, pointing to the Woolworths attacks that emptied shelves and forced staff to check fridges by hand. She lists many other Australian organisations hit this month and says a hacker called “KrimCo” is selling stolen data. Her view is that personal safety steps help a little, but the real danger is big companies not moving fast enough to protect essential systems.",
+    "blue_words": [
+      {
+        "word": "Vulnpocalypse",
+        "definition": "a made-up word for a disaster of hackers exploiting security weaknesses everywhere"
+      },
+      {
+        "word": "vulnerabilities",
+        "definition": "weak spots in computer systems that attackers can use"
+      },
+      {
+        "word": "dark sheds",
+        "definition": "highly automated warehouses that run with almost no people"
+      },
+      {
+        "word": "catfish",
+        "definition": "someone online who pretends to be a different person to trick others"
+      },
+      {
+        "word": "voice cloning",
+        "definition": "using AI to copy someone’s voice so it sounds real"
+      },
+      {
+        "word": "infrastructure",
+        "definition": "basic systems a country runs on, like power, water and transport"
+      }
+    ],
+    "yellow_parts": [
+      "Everything that’s online – which now includes fridges, cars and entire factories – can be maliciously remote-controlled.",
+      "The Woolies attacks have affected about 14 million people – almost every Australian adult – and cost the company an estimated $180m.",
+      "AI-led cyber-attacks can conceivably take down infrastructure like energy, water, hospitals and transport.",
+      "The end won’t come from our individual safeguards but from our reliance on big companies that aren’t moving fast enough to stop it."
+    ]
+  },
+  "guardian:uk-news/2026/dec/20/paul-johns-obituary": {
+    "core_idea": "Paul Johns, a former chair of CND, fair trade leader, Methodist preacher and founder of a Bosnian charity, has died aged 92.",
+    "summary": "Written by his grandchild, this obituary recalls Paul Johns leading the Campaign for Nuclear Disarmament in the mid-1980s after years of grassroots protest, including arrests outside nuclear bases. He later ran Traidcraft as it helped found the Fairtrade Foundation, preached for 60 years and spoke often on Radio 4’s Thought for the Day. In 1995 he founded Sana, a charity that supported rebuilding in Bosnia for 28 years.",
+    "blue_words": [
+      {
+        "word": "CND",
+        "definition": "the Campaign for Nuclear Disarmament, a UK group against nuclear weapons"
+      },
+      {
+        "word": "civil disobedience",
+        "definition": "peacefully breaking certain laws as a form of protest"
+      },
+      {
+        "word": "lay Methodist preacher",
+        "definition": "a church member, not a trained minister, who gives sermons"
+      },
+      {
+        "word": "fair trade",
+        "definition": "trade that makes sure producers in poorer countries get a fair price"
+      },
+      {
+        "word": "reconciliation",
+        "definition": "bringing people back together after conflict"
+      },
+      {
+        "word": "Maundy money",
+        "definition": "special coins given by the monarch to honour people for service"
+      }
+    ],
+    "yellow_parts": [
+      "My grandfather Paul Johns, who has died aged 92, was chair of CND in the mid-1980s, over a two-year period between the high-profile reigns of Joan Ruddock and Bruce Kent.",
+      "His election surprised the press at the time, but his popularity within the movement was based on his grassroots involvement in civil disobedience, which included being arrested outside a Trident missile base on the Clyde and at RAF Molesworth in Cambridgeshire.",
+      "He fell in love with Bosnia, and that year founded Sana, a charity that worked for the next 28 years to support reconciliation and rebuilding there."
+    ]
+  },
+  "guardian:world/2026/dec/20/paris-metro-tickets-and-a-homage-to-sartre": {
+    "core_idea": "Readers write that the end of paper Paris Métro tickets will remove a fond tradition and a link to the past.",
+    "summary": "One reader explains that visitors leave Métro tickets on the grave of Jean-Paul Sartre and Simone de Beauvoir, likely because Sartre described himself as a “traveller without a ticket”. Another remembers a stranger in Paris kindly giving her family a book of tickets. A third says digital tickets take away small keepsakes, like the old concert tickets she found in a handbag.",
+    "blue_words": [
+      {
+        "word": "demise",
+        "definition": "the end or death of something"
+      },
+      {
+        "word": "homage",
+        "definition": "something done to show respect or honour"
+      },
+      {
+        "word": "stowaways",
+        "definition": "people who travel secretly without paying"
+      },
+      {
+        "word": "authenticity",
+        "definition": "being true to yourself"
+      },
+      {
+        "word": "carnet",
+        "definition": "a book or pack of travel tickets"
+      }
+    ],
+    "yellow_parts": [
+      "For years they have been leaving Métro tickets tucked under a pebble on the joint grave of Sartre and Simone de Beauvoir.",
+      "The most likely explanation for this homage comes in the final pages of Sartre’s autobiography, Les Mots, where he accepts his existence as one of life’s stowaways, an outsider, the “traveller without a ticket that I was at seven: the ticket-inspector has entered my compartment and is looking at me, but less sternly than he once did”.",
+      "The replacement of paper tickets for the digital kind deprives us of precious reminders of the past."
+    ]
+  },
+  "bbc:c3y00rpvzy8yo": {
+    "core_idea": "Frankie Valli, the Four Seasons singer whose story inspired the Jersey Boys musical, has died aged 92.",
+    "summary": "His family and The Four Seasons Organization announced his death in a statement on his website. This is a short excerpt, so few other details are given.",
+    "blue_words": [
+      {
+        "word": "The Four Seasons Organization",
+        "definition": "the group that manages the band’s business and announcements"
+      }
+    ],
+    "yellow_parts": [
+      "The Valli Family and The Four Seasons Organization announced the singer's death via a statement published to his website."
+    ]
+  },
+  "bbc:cw98859qnl0do": {
+    "core_idea": "The UK has told Saudi Arabia its diplomats must obey the law, after a report that two diplomats fled the country.",
+    "summary": "The Sun on Sunday reports two Saudi diplomats left the UK after two women in London accused them of rape. The UK government has warned Saudi Arabia that diplomats are bound by the law. This is a short excerpt, so further details are not given.",
+    "blue_words": [
+      {
+        "word": "diplomats",
+        "definition": "officials who represent their country in another country"
+      }
+    ],
+    "yellow_parts": [
+      "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London."
+    ]
+  },
+  "bbc:cxnvvyqjeldzo": {
+    "core_idea": "Ukraine says new strikes on the Crimean Bridge have stopped rail traffic across it.",
+    "summary": "Train services over the bridge linking Crimea to Russia have been suspended while officials check the structure for damage. This is a short excerpt, so further details are not given.",
+    "blue_words": [
+      {
+        "word": "suspended",
+        "definition": "stopped for a while"
+      }
+    ],
+    "yellow_parts": [
+      "Services across the bridge have been suspended as officials inspect the structure for damage."
+    ]
+  },
+  "bbc:cq3dd9xlz8x9o": {
+    "core_idea": "Tens of thousands of Hezbollah supporters protested in central Beirut amid a serious clash with the Lebanese state.",
+    "summary": "The protest comes during the worst confrontation between the armed group and Lebanon’s government in almost 20 years. This is a short excerpt, so further details are not given.",
+    "blue_words": [
+      {
+        "word": "armed group",
+        "definition": "here, Hezbollah, a Lebanese group with its own fighters"
+      },
+      {
+        "word": "confrontation",
+        "definition": "a tense or hostile clash between two sides"
+      }
+    ],
+    "yellow_parts": [
+      "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
+    ]
+  }
+}
