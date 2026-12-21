@@ -1,537 +1,485 @@
 {
   "schema_version": 1,
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T05:42:08Z",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T05:42:26Z",
   "model": "Claude (Morning Ink nightly task)",
   "articles": [
     {
-      "id": "guardian:environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-      "source": "guardian",
-      "source_name": "The Guardian",
-      "section": "Environment",
-      "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
-      "byline": "Australian Associated Press and Kat Wong",
-      "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-      "image_url": "https://media.guim.co.uk/2779b51bbeeed458477a893a8d4bc6ee1d52447c/278_0_2777_2221/500.jpg",
-      "published_at": "2026-12-20T03:07:36Z",
-      "full_text": true,
-      "paragraphs": [
-        "Prince William is expected to visit Australia next year for the first time in more than a decade after Sydney was unveiled as host city for the royal’s prestigious environmental prize.",
-        "William on Sunday revealed Sydney had been picked to host the 2027 Earthshot prize, an award founded by the prince that gives winners grants to continue their environmental work.",
-        "The event is being hailed as a special celebration of Australia, New Zealand and the Pacific Islands amid a global call to arms for environmental leadership.",
-        "William officially confirmed the news in a video posted online featuring Earthshot prize council member Cate Blanchett and ambassador Robert Irwin.",
-        "“I am delighted Sydney will be the 2027 host,” the prince said.",
-        "“The region is on the frontline of so many challenges our planet faces yet from Indigenous rangers protecting ancient deserts to communities reviving entire ocean ecosystems, people are rising to meet them.”",
-        "Australian pop star Kylie Minogue also makes an appearance alongside the Indigenous Desert Alliance CEO, Sam Murray, and Niue Ocean Wide Trust vice-chair, Coral Pasisi.",
-        "“I am utterly thrilled that you are coming to my home country,” Minogue said in response to William.",
-        "Irwin described the announcement as “the best news ever”.",
-        "William has not visited Australia since 2014, when he embarked on a 10-day tour through Brisbane, Sydney, Uluru, Canberra and Adelaide with wife Princess Catherine and their then-nine-month-old son Prince George.",
-        "But the 2027 Earthshot awards could bring them back down under.",
-        "During this year’s awards, which were held in India, William and Catherine toured sites in Mumbai and played street cricket with superstar Sachin Tendulkar.",
-        "The New Zealand-based Niue Ocean Wide Trust was the Earthshot 2026 winner in the Revive Our Oceans category, while Australia’s Indigenous Desert Alliance was a 2026 finalist in the Protect and Restore Nature category.",
-        "Related: Burnt fields, no crops and hospitals without water: El Niño-fuelled drought grips Pacific islands",
-        "Former New Zealand prime minister Jacinda Ardern, who now lives in Sydney, said she was also thrilled the prize is coming to the Pacific.",
-        "“Australia, New Zealand and the Pacific are home to extraordinary and innovative communities, NGOs, businesses, activists and individuals who live in a region facing the harsh realities of a changing climate,” she said.",
-        "For Fijian climate advocate and another Earthshot council member Ernest Gibson, the recognition is deeply personal.",
-        "“Our communities are on the front lines of the climate crisis,” he said.",
-        "“But they are also leading the way in finding the solutions, drawing on generations of knowledge, innovation and a determination to protect our future.”",
-        "The 2027 Earthshot prize awards night will see five winners each receive £1m (A$2m) to help scale their solutions.",
-        "The 2026 winners were the Niue Ocean Wide Trust, the government of Bhutan, Mahindra Last Mile Mobility, PFAS-Free France and Ørsted.",
-        "The November ceremony in Mumbai drew criticism after it was announced it would be held at a venue owned by the Indian conglomerate Reliance Industries, which runs the world’s biggest oil refinery and a controversial mega-zoo."
-      ],
-      "core_idea": "Sydney will host Prince William's 2027 Earthshot environmental prize, likely bringing him back to Australia for the first time since 2014.",
-      "summary": "Prince William announced that Sydney will host the 2027 Earthshot prize, which he founded to give grants to people working on environmental problems. The event will celebrate Australia, New Zealand and the Pacific Islands, a region leaders describe as on the front line of climate change. Five winners will each get £1m. This year's ceremony in Mumbai was criticised because its venue belonged to a big oil refining company.",
-      "reading_minutes": 2,
-      "blue_words": [
-        {
-          "word": "Earthshot prize",
-          "definition": "An award started by Prince William that gives money to people and groups fixing environmental problems"
-        },
-        {
-          "word": "ambassador",
-          "definition": "A well-known person who promotes an organisation or cause"
-        },
-        {
-          "word": "Indigenous rangers",
-          "definition": "First Nations people employed to look after land and nature on their country"
-        },
-        {
-          "word": "ecosystems",
-          "definition": "Communities of living things and the places they live, working together"
-        },
-        {
-          "word": "conglomerate",
-          "definition": "A big company made up of many different businesses"
-        },
-        {
-          "word": "scale their solutions",
-          "definition": "Grow their projects so they help many more people or places"
-        }
-      ],
-      "yellow_parts": [
-        "William on Sunday revealed Sydney had been picked to host the 2027 Earthshot prize, an award founded by the prince that gives winners grants to continue their environmental work.",
-        "William has not visited Australia since 2014, when he embarked on a 10-day tour through Brisbane, Sydney, Uluru, Canberra and Adelaide with wife Princess Catherine and their then-nine-month-old son Prince George.",
-        "The 2027 Earthshot prize awards night will see five winners each receive £1m (A$2m) to help scale their solutions.",
-        "The November ceremony in Mumbai drew criticism after it was announced it would be held at a venue owned by the Indian conglomerate Reliance Industries, which runs the world’s biggest oil refinery and a controversial mega-zoo."
-      ]
-    },
-    {
-      "id": "guardian:technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+      "id": "guardian:technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
       "source": "guardian",
       "source_name": "The Guardian",
       "section": "Technology",
-      "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
-      "byline": "Josh Taylor",
-      "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
-      "image_url": "https://media.guim.co.uk/016b42ef5b3365037da639af246c11a0b8ad800a/468_0_4680_3744/500.jpg",
-      "published_at": "2026-12-20T02:27:23Z",
+      "title": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
+      "byline": "Luca Ittimani and Stephanie Convery",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
+      "image_url": "https://media.guim.co.uk/d68dcc3084d34d5d2cd271afd709eeda6d95c213/671_0_5000_4000/500.jpg",
+      "published_at": "2026-12-21T05:01:25Z",
       "full_text": true,
       "paragraphs": [
-        "As December rolls on, the arrival each day of the now-familiar “we are informing you we have been the victim of a cyber-attack and your information was compromised” email from seemingly every retailer we’ve ever bought something from has some comparing it to an advent calendar but for hackers.",
-        "It could just be the start.",
-        "More than 60 Australian businesses and a number of state and federal agencies have been caught up in the hackpocalypse since early December, exposing the personal information of millions of Australians, and with no sign of slowing down.",
-        "When the news cycle would normally be quieter for the Christmas break, we have the national cabinet meeting this week over the growing number of cyber-attacks and the role AI plays, suggesting we are far away from it being over.",
-        "Related: What’s the latest update on the Woolworths cyber-attack? And is Coles going to cope with a Christmas rush?",
-        "The home affairs minister, Tony Burke, whose own department was affected by a cyber-attack this weekend, told the Saturday Paper the attacks are likely to increase over the coming months, with criminal hackers powered by easy and cheap-to-use AI tools able to launch attacks at scale.",
-        "“Criminal gangs have a new capability, and over the course of the summer and the months ahead, we are going to see a very significant increased uplift in cyber attacks,” he said.",
-        "“Effectively, these sorts of attacks have been around for some time, but the pace and the volume are increasing at a rate of knots.”",
-        "The Office of the Australian Information Commissioner (OAIC), to which large businesses are required to report data breaches, has not disclosed how many it has received in the past month or so, but if the UK’s figures, released this week, are any indication, we are in for many more.",
-        "The Guardian reported the UK’s national data watchdog has recorded more than 100 cyber-attacks in the country a week, with 1,371 reports of cyber incidents between July and September. It is a record figure expected to be even higher when the final three months of 2026 are reported.",
-        "The OAIC reported in the last financial year there were 15 “cyber incidents” affecting over 1m individuals. Based on the public reports, that number will also be significantly higher when we see it next year.",
-        "Earlier this month, the director general of the Australian Signals Directorate (ASD), Abigail Bradshaw, told reporters there were “literally hundreds of criminal cyber actors involved” in the recent attacks, making it harder to pinpoint those behind it.",
-        "In its annual cyber threat report, released in October, the ASD said it was receiving a report of a cyber-attack every six minutes, and warned with AI systems able to automate data collection and analysis, and able to exploit software vulnerabilities, this could speed up.",
-        "The ASD noted most vulnerability exploitation occurs within two weeks, with some of those vulnerabilities being successfully exploited within 48 hours of software patching or mitigation advice being released.",
-        "“Over the next 12 months, the growth of AI-driven tools will further compress this window,” it said.",
-        "The union representing the media sector, the Media, Entertainment and Arts Alliance, earlier this month confirmed a data breach of one of its technology providers was linked to an exploit of a Microsoft vulnerability known as NemesIIS, for which patching advice had been released just over a week earlier.",
-        "On Friday, the ASD warned that the upcoming Christmas break could leave businesses exposed.",
-        "Related: I’ve found myself getting a bit of extra cash out. Am I prepping for the AI Armageddon? | Paul Daley",
-        "“Cyber threats don’t take holidays. As Australians prepare for Christmas, now is the time to take simple steps to protect your business, organisation and personal information,” the agency said in an advisory published on its website.",
-        "“Reduced staffing and monitoring can leave organisations more exposed to cyber threats over the holiday period.”",
-        "As communities around Australia prepare for the bushfire season, Burke earlier this month told Nine’s Today show the cyber-attacks this summer could be considered similar to bushfires.",
-        "“We are not in control. There are things we can do to reduce the risk in advance of fires, but we know fires will occur, and what we need to make sure is we are then responsible and work together as a country, as Team Australia, in fighting them and then being able to help with the recovery.”",
-        "Josh Taylor is Guardian Australia’s technology reporter"
+        "Woolworths has now been offline for more than week as one of the worst-affected victims of a cyber-hacking wave that has swept Australia.",
+        "More than 60 companies and government agencies have reported cyber-attacks so far in December, but the supermarket giant is the only business to take down services for an extended period.",
+        "So how long will Woolworths’ online services be broken? And when is it coming back, and what should customers do about Christmas shopping?",
+        "The second of two cyber-attacks took down some of Woolworths’ key internal digital systems, leaving online shopping services unavailable and staff forced to switch to analogue systems.",
+        "Food supplies were also affected, with stores in south-east Queensland and South Australia experiencing some shortages.",
+        "There were gaps in fresh food and meat supply to Melbourne and Sydney, affecting fruit and vegetables, meat and deli products, dairy and eggs. The company said supply to regional New South Wales and Victoria was improving, while staples such as milk, eggs and poultry were being sent directly to stores to lift supply, skipping its warehouses entirely.",
+        "Staff told Guardian Australia that some stores’ cool rooms were empty, with limited stock going straight to the shop floor once it arrived.",
+        "Customers can shop in store as usual, and the company has encouraged customers to use DoorDash to get produce delivered.",
+        "Big W, the discount department store chain owned by Woolworths, has also shut down its online shopping.",
+        "Woolworths’ Everyday Rewards was operating on Friday, so customers could earn loyalty points, but its website and app remained offline.",
+        "The company said online shopping would not be available until the new year, leaving those who rely on Woolworths’ deliveries for Christmas to make alternative plans.",
+        "Woolworths’ chief executive, Amanda Bardwell, said on Thursday that online shopping was likely to return in early 2027, but she couldn’t provide a specific date on when business would return to usual.",
+        "“I would say weeks and ideally well before Easter, that’s for sure,” Bardwell told Nine’s Today program in response to a question about when services would be restored.",
+        "Coles, the other of Australia’s two dominant supermarkets, has warned customers to do their shopping early to avoid a Christmas crunch.",
+        "Its online shopping services are still active and stores are not facing supply issues.",
+        "Customers have been urged to do their Christmas grocery shopping this weekend, with the supermarket’s chief operations officer warning it may not be able to keep up if shoppers start swarming from 22 December onwards. Christmas home delivery slots are already being allocated.",
+        "Market analysts have predict Coles will pick up about half of Woolworths’ lost sales, with smaller grocers left to meet the rest of the unmet demand.",
+        "Coles faced its own hack in November but none of its services were affected.",
+        "The federal government has urged Australians to stick to their normal routines and avoid stockpiling food.",
+        "The home affairs minister, Tony Burke, said on Thursday that Australians should “only buy what they require” from supermarkets.",
+        "“We’re asking people to be responsible,” Burke said.",
+        "“It is very important that Australians deal with this calmly, it is very important that Australians keep themselves to what they need. It will have a direct impact on their neighbours, if we start seeing sorts of purchases which are not required.”",
+        "Related: The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
+        "In New Zealand, government advice is for residents to stock up on three days’ worth of food, toilet paper and cash due to the “cascading effects” of possible disaster. The UK has offered similar advice.",
+        "The Reserve Bank of Australia has declined to back its New Zealand counterpart’s request that households open a second bank account in case of cyber-attacks.",
+        "A number of the 60-odd companies affected by cyber-attacks in December are retailers, but shopping at these stores remained online as of Monday.",
+        "Over the weekend, Kmart and Aldi revealed they had also been hit by security incidents, however Aldi said supply chains and customer information hadn’t been impacted.",
+        "In the majority of cases, companies said that hackers had not been able to access customers’ payment details. The exception was outdoor equipment retailer 4WD Supacentre, which said cybercriminals may have captured some of its customers’ payment details from the period 30 November to 9 December.",
+        "A swathe of businesses had their customers’ information exposed during an attack on third-party marketing platform Yotpo, which runs customer rewards programs, product ratings and reviews.",
+        "Some merchants suggested their customers’ data was affected even though the brand was no longer using Yotpo’s platform, indicating that the third-party provider had not deleted customers’ personal information.",
+        "Kmart was the latest company to inform customers their data had breached by Yotpo, advising customers in an email that “unauthorised third party accessed your Kmart customer information on Yotpo systems, including name, email address, order number and products purchased”."
       ],
-      "core_idea": "Australia is being hit by a wave of cyber-attacks this summer, and officials warn that cheap AI tools mean it is likely to get worse.",
-      "summary": "Since early December, more than 60 Australian businesses and several government agencies have been hacked, exposing personal details of millions of people. The home affairs minister says criminal gangs using AI tools can now attack at much larger scale, and attacks will rise in the coming months. Hackers are using software weaknesses faster than ever, often within days of fixes being released. National leaders are meeting this week about the problem, and the cyber agency warns that the Christmas break could leave businesses more exposed.",
-      "reading_minutes": 3,
-      "blue_words": [
-        {
-          "word": "cyber-attack",
-          "definition": "An attempt by hackers to break into computer systems to steal or damage data"
-        },
-        {
-          "word": "data breaches",
-          "definition": "Incidents where private information is accessed or leaked without permission"
-        },
-        {
-          "word": "national cabinet",
-          "definition": "A meeting of Australia's prime minister with state and territory leaders"
-        },
-        {
-          "word": "software vulnerabilities",
-          "definition": "Weak spots in computer programs that hackers can use to get in"
-        },
-        {
-          "word": "patching",
-          "definition": "Installing an update that fixes a security weakness in software"
-        },
-        {
-          "word": "watchdog",
-          "definition": "An official body that watches over an area and enforces the rules"
-        },
-        {
-          "word": "exploit",
-          "definition": "A way of taking advantage of a weakness in software to break in"
-        }
-      ],
-      "yellow_parts": [
-        "More than 60 Australian businesses and a number of state and federal agencies have been caught up in the hackpocalypse since early December, exposing the personal information of millions of Australians, and with no sign of slowing down.",
-        "The home affairs minister, Tony Burke, whose own department was affected by a cyber-attack this weekend, told the Saturday Paper the attacks are likely to increase over the coming months, with criminal hackers powered by easy and cheap-to-use AI tools able to launch attacks at scale.",
-        "The ASD noted most vulnerability exploitation occurs within two weeks, with some of those vulnerabilities being successfully exploited within 48 hours of software patching or mitigation advice being released.",
-        "On Friday, the ASD warned that the upcoming Christmas break could leave businesses exposed."
-      ]
-    },
-    {
-      "id": "guardian:world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
-      "source": "guardian",
-      "source_name": "The Guardian",
-      "section": "World news",
-      "title": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea",
-      "byline": "Guardian staff and agencies",
-      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
-      "image_url": "https://media.guim.co.uk/955582c2e62665838d71cf9bf641df9360e593da/0_0_4955_3964/500.jpg",
-      "published_at": "2026-12-20T02:20:41Z",
-      "full_text": true,
-      "paragraphs": [
-        "Romania’s president on Saturday accused Russia of launching drone attacks in the Black Sea that struck three merchant ships on Friday, leaving one ablaze. “There is absolutely no doubt: this is Russian aggression against commercial vessels,” Nicusor Dan told journalists, adding that Romania had “scientific evidence from the examination of drone debris”.",
-        "Friday’s drone attacks took place in two waves, one in the afternoon and two more in the early evening near the port of Sulina, close to the Ukrainian border, according to Romanian officials. A Panamanian-flagged oil and chemical tanker, Oris Sofi, caught fire in the first attack. All crew were rescued apart from the captain, who was missing, officials said. The other two vessels, the GMA Sultan and the Queen B2, were struck later within minutes of each other, a few kilometres from the entrance to the Sulina canal in Romania.",
-        "“All these incidents come within the context of Russia’s war of aggression against Ukraine,” Dan said. “We cannot fail to observe and condemn the fact that the frequency of these events has been increasing significantly since the summer of this year.” On Saturday, Romanian F-16 warplanes shot down another drone that entered the country’s airspace over the Black Sea, the defence ministry said on Facebook.",
-        "The European Union and a number of member states condemned the attacks and expressed solidarity with Romania. EU chiefs António Costa and Ursula von der Leyen condemned the “Russian” attacks, saying they threatened freedom of navigation in the Black Sea.",
-        "Related: Will Russia attack Europe? Spy agencies on what could happen next",
-        "In October and November, more than a dozen merchant ships were hit by drones in the Black Sea off the coasts of Romania and Bulgaria, both Nato members. Dan said Romania was in “permanent contact” with Nato at political and military levels as it confronts these attacks in its waters.",
-        "For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda. As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears Vladimir Putin will test Nato’s boundaries, Shaun Walker reports.",
-        "Russian shelling killed two people in the ⁠south-eastern Ukrainian city of Zaporizhzhia on ⁠Saturday ​near the frontline of the war, the regional governor said. Governor Mykhailo Semikin said the deaths ⁠occurred in two incidents in the city, ​which has ‌been subjected ‌to intensified Russian attacks in recent weeks.",
-        "In Russia’s western Bryansk region, regional governor Yegor Kovalchuk ‌said one person died in a Ukrainian drone attack in ​a district near the Ukrainian border. In Belgorod region, also bordering Ukraine, officials said one person was killed when ⁠a Ukrainian drone struck a car. And in ​the ​Russian-held Ukrainian city ​of Donetsk, the Moscow-installed mayor said ​a resident ‌died when ​a ​Ukrainian drone struck his car.",
-        "Seven Russian soldiers died on Saturday in a fire at a military hospital in the city of Volgograd, an army spokesperson and criminal investigators said. A fire broke out overnight in a wooden isolation ward for tuberculosis patients at Russia’s 413th military hospital, belonging to the defence ministry, the southern military district said in a statement, reported by the TASS news agency. Preliminary findings suggested it was due to an “electrical short circuit”, it said.",
-        "Ukraine’s security service has charged a man with organising a bombing in central Kyiv that killed a decorated Ukrainian commander and three other people. The SBU said in a statement on Saturday that the suspect had planted the car bomb on the orders of Russian intelligence services. He fled to Belarus, the SBU said."
-      ],
-      "core_idea": "Romania says it has no doubt Russia used drones to attack three merchant ships in the Black Sea near its coast.",
-      "summary": "Romania's president said drone debris proves Russia attacked three cargo ships near the port of Sulina on Friday, setting one tanker on fire; its captain is missing. He said such attacks have become much more frequent since the summer, and the EU condemned them as a threat to free shipping. Elsewhere, shelling and drone strikes killed people on both sides of the Ukraine-Russia border, and Ukraine charged a man over a deadly car bombing in Kyiv.",
-      "reading_minutes": 3,
-      "blue_words": [
-        {
-          "word": "merchant ships",
-          "definition": "Ships that carry goods for trade, not warships"
-        },
-        {
-          "word": "tanker",
-          "definition": "A ship built to carry liquids such as oil or chemicals"
-        },
-        {
-          "word": "freedom of navigation",
-          "definition": "The right of ships to sail through international waters safely"
-        },
-        {
-          "word": "Nato",
-          "definition": "A military alliance of North American and European countries that promise to defend each other"
-        },
-        {
-          "word": "sabotage",
-          "definition": "Deliberately damaging things to weaken an enemy"
-        },
-        {
-          "word": "shelling",
-          "definition": "Firing large artillery shells at a place"
-        }
-      ],
-      "yellow_parts": [
-        "Romania’s president on Saturday accused Russia of launching drone attacks in the Black Sea that struck three merchant ships on Friday, leaving one ablaze.",
-        "All crew were rescued apart from the captain, who was missing, officials said.",
-        "“We cannot fail to observe and condemn the fact that the frequency of these events has been increasing significantly since the summer of this year.”",
-        "In October and November, more than a dozen merchant ships were hit by drones in the Black Sea off the coasts of Romania and Bulgaria, both Nato members."
-      ]
-    },
-    {
-      "id": "guardian:world/2026/dec/20/lets-dance-calls-grow-for-south-korea-to-shake-up-small-club-dancing-ban",
-      "source": "guardian",
-      "source_name": "The Guardian",
-      "section": "World news",
-      "title": "Let’s dance! Calls grow for South Korea to shake up small-club dancing ban",
-      "byline": "Raphael Rashid in Seoul",
-      "url": "https://www.theguardian.com/world/2026/dec/20/lets-dance-calls-grow-for-south-korea-to-shake-up-small-club-dancing-ban",
-      "image_url": "https://media.guim.co.uk/ab329f2e3e08cc34bee408898f7308d2c3081b30/213_0_2133_1707/500.jpg",
-      "published_at": "2026-12-20T00:36:24Z",
-      "full_text": true,
-      "paragraphs": [
-        "When district officials earlier this year visited Ovantgarde, a basement music club in South Korea’s port city of Busan, they found tables and chairs cleared away and people on their feet.",
-        "Within weeks, the venue was shut down. The offence? Letting customers dance.",
-        "Like most of South Korea’s small music venues and DJ clubs, Ovantgarde trades on a restaurant licence, which – because of food hygiene rules – does not allow dancing.",
-        "Related: In South Korea, one family turns a field of cabbages into a year of kimchi",
-        "The club reopened in late October, with audiences seated, but co-owner Lee Seung-chul told local media they had even considered closing.",
-        "The case has sparked something close to the revolt in the 1984 film Footloose – about a town that outlaws dancing – with musicians, venue owners and club-goers demanding the right to move their bodies.",
-        "Musicians have staged a benefit show and released a compilation album to support the club, while supporters have petitioned parliament and taken the dancing ban to the constitutional court.",
-        "For Park Jong-yun, a singer-songwriter and producer who performs as Danpyunsun, Ovantgarde’s temporary closure highlighted years of hypocrisy from the government, boasting about K-culture abroad while clamping down on the grassroots scene that feeds it.",
-        "“It’s fine to lower your eyes and listen quietly, savouring it, but watching a show while dancing isn’t allowed? What kind of standard is that?”",
-        "He adds: “For most bands, live clubs are where they get their first experience of performing, and in that sense these [venues] become a kind of spiritual home.”",
-        "***",
-        "South Korea’s ban on dancing in small venues goes back decades to regulations that set dance spaces apart as “entertainment” venues, requiring a special permit and heavier taxes. Today, it also covers the hostess bars known as room salons, long associated with sleaze and the sex trade.",
-        "Small venues that could not afford the permit, or did not want the sleazy stigma, registered as restaurants instead.",
-        "Until 1999, a restaurant could host a lone singer, but a second musician counted as an “entertainment hostess”. While live bands were finally allowed that same year, audiences were still not permitted to dance.",
-        "Many clubs have long operated in a grey area, trying not to draw attention while paying fines to keep trading. But since 2020, a first offence has meant a two-month closure, with no option of a fine.",
-        "Several local councils have passed bylaws that allow dancing in approved venues, but conditions are strict. Customers may dance only among tables and chairs, and separate dancefloors are banned.",
-        "Enforcement of the rules is usually triggered by complaints. In 2023, Seoul’s Gangnam district briefly offered a 10,000 won ($7) bounty for each video of customers dancing that led to a venue being suspended.",
-        "“When someone files a malicious complaint, an honest official ends up acting on the basis of a contested law,” says Kim Young-deung, who has run Seoul live music venue Club Bbang since 1998. “When that happens, small live clubs find it hard to respond properly. They shrink back and struggle.”",
-        "In the Seoul nightlife neighbourhood of Itaewon, the DJ bar Kockiri announced recently it would close on 31 December after five years of operating, citing the “ordeal” of policing patrons’ dancing among its difficulties.",
-        "Related: Itaewon crowd crush: ‘Felt like an accident was bound to happen’",
-        "Lawmakers from South Korea’s two main parties seem to be taking notice. Since September, several bills have been tabled to let audiences dance, but none have gained traction. A group of gig-goers have also asked the constitutional court to strike down the rule, arguing it infringes on their freedom of expression.",
-        "A culture ministry official told the Guardian that “the current regulations do not fully reflect the realities of live music clubs” and plans were under way to introduce a bill next year that would provide a legal definition and allow dancing.",
-        "The ministry added it was in talks with the food safety ministry, which oversees hygiene rules.",
-        "Park, the singer-songwriter, wants any new rules to focus on letting musicians and audiences enjoy themselves “more safely and freely”, rather than on control.",
-        "“What I want is for me and my friends to play the way we want, and for the audience to listen and enjoy it the way they want.”"
-      ],
-      "core_idea": "South Korea's rule that bans dancing in most small music clubs is facing growing protests, and the government now plans to change it.",
-      "summary": "A Busan music club was shut down this year simply for letting customers dance, because like most small venues it runs on a restaurant licence that forbids dancing. The decades-old rule has sparked protests, petitions and a case at the constitutional court from musicians and fans who say it hurts the grassroots music scene. Since 2020, a first offence means a two-month closure. The culture ministry says it plans to introduce a bill next year to allow dancing.",
-      "reading_minutes": 3,
-      "blue_words": [
-        {
-          "word": "restaurant licence",
-          "definition": "An official permit to run a restaurant, which comes with food hygiene rules"
-        },
-        {
-          "word": "constitutional court",
-          "definition": "A top court that decides whether laws break a country's constitution"
-        },
-        {
-          "word": "grassroots",
-          "definition": "Made up of ordinary local people rather than big companies or officials"
-        },
-        {
-          "word": "bylaws",
-          "definition": "Rules made by a local council"
-        },
-        {
-          "word": "bounty",
-          "definition": "A reward paid for helping catch someone breaking a rule"
-        },
-        {
-          "word": "hypocrisy",
-          "definition": "Saying one thing while doing the opposite"
-        }
-      ],
-      "yellow_parts": [
-        "Within weeks, the venue was shut down.",
-        "Like most of South Korea’s small music venues and DJ clubs, Ovantgarde trades on a restaurant licence, which – because of food hygiene rules – does not allow dancing.",
-        "But since 2020, a first offence has meant a two-month closure, with no option of a fine.",
-        "A culture ministry official told the Guardian that “the current regulations do not fully reflect the realities of live music clubs” and plans were under way to introduce a bill next year that would provide a legal definition and allow dancing."
-      ]
-    },
-    {
-      "id": "guardian:environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-      "source": "guardian",
-      "source_name": "The Guardian",
-      "section": "Environment",
-      "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues ",
-      "byline": "Graham Readfearn",
-      "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-      "image_url": "https://media.guim.co.uk/6ce34bd8316cbd78b881ffd4be7974665fafff9f/126_0_3780_3024/500.jpg",
-      "published_at": "2026-12-19T23:43:01Z",
-      "full_text": true,
-      "paragraphs": [
-        "Some of the trees were long dead, lying where they fell hundreds or even thousands of years ago. But as Dr Kathryn Allen tramped through the Tasmanian wilderness, she knew they still held secrets. “It’s logical. They’re out there growing and they care about the rainfall and the temperatures,” says Allen, a scientist at the University of Tasmania interested in the climates of the past.",
-        "Since the 1970s, a handful of scientists including Allen have been collecting samples of Tasmania’s ancient trees like the Huon and King Billy pines – some while they were still alive and some that dropped their last leaves tens of thousands of years ago.",
-        "By taking slices of the trunks or drilling cores, Allen and her colleagues examined the density of the wood, the size of the rings and even the structure of the cells that, together, give clues to the temperatures when each growth ring was being formed.",
-        "These rings act like nature’s thermometer. Allen has recently led research that used thousands of tree-ring samples to reconstruct 2,000 years of Tasmanian summer temperatures.",
-        "“When you look at the record you see in the last 50 to 70 years a really strong upward trend. It isn’t gentle,” she says.",
-        "“It’s quite sudden and steep. We don’t see anything with that sudden and sustained increase in the past.”",
-        "The reason for the sudden spike, she says, is obvious. It is global heating, caused mostly by burning fossil fuels.",
-        "Australia is looking at another very warm summer. The Bureau of Meteorology’s record of Australia’s temperatures shows that 10 of the 11 warmest years on record have happened since 2013.",
-        "That’s likely to become 11 out of 12 this year, with the current January to November period ranking as the fourth hottest. According to bureau data, every decade since 1950 has been warmer than the one before.",
-        "But Australia’s official temperature records only go back to 1910.",
-        "“Kathy’s work is a huge advance for our understanding of Australian climate, and it’s telling us how unprecedented this current period is for us,” says Dr Georgy Falster, a climate scientist at Flinders University specialising in studies of the climates of the past.",
-        "How long would we have to go back to find a period in Australia’s history that is as warm as it is now?",
-        "The question is not easy to answer. Tree rings, as well as ice cores, lake sediments and mineral deposits from caves, all give clues to the climates of the past.",
-        "But Falster says these studies are scarce for the southern hemisphere.",
-        "In particular, she says the continent doesn’t have any known long-lived lakes where preserved pollen in the sediments gives clues to the vegetation that would have grown, and the climate they grew in, going back hundreds of thousands of years.",
-        "Falster says because of this lack of long-term data for Australia and much of the rest of the southern hemisphere, if we want to know when Australia was as hot as it is today the only option is to look at global temperatures of the past.",
-        "There is some academic argument that the mid-Holocene warm period, about 6,000 years ago, may have been as warm as today, but Falster says recent work has led to doubts about that.",
-        "“The last time we can be confident that global temperatures were as high as they are today was during the last interglacial period, about 125,000 years ago,” she says.",
-        "During this time, global temperatures were about 1.5C above those recorded just before the Industrial Revolution and the beginning of fossil fuel burning.",
-        "“But that warming likely happened very slowly because the natural processes that caused that warming – slight changes in Earth’s orbit around the sun – happen over many thousands of years,” she says.",
-        "At that time, humans were only just leaving the African continent and getting into conflict with Neanderthals. Global sea levels were up to 9 metres higher than today and Falster says the Arctic was completely free of ice.",
-        "“The world was different. Changes happened slowly and naturally. The fact that we have record high temperatures now purely as a result of burning fossil fuels … I do think that’s extraordinary.”",
-        "Related: Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions",
-        "Climate scientists say the planet is now certain to reach 1.8C of global heating, no matter how quickly greenhouse gas emissions are brought down. Pledges by countries to manage emissions suggests temperatures by the end of the century will go above 2C.",
-        "Falster says once those temperatures are reached, the next closest period in Earth’s history when temperatures might have been as warm as today would be the mid-Pliocene warm period between 3m and 3.3m years ago when sea levels were as much as 25 metres higher than today and Homo sapiens was millions of years away.",
-        "Australia’s climate history suggests that even the longest-surviving culture on the planet – Aboriginal people who have been in Australia for at least 60,000 years – have likely never experienced temperatures as high as today’s.",
-        "Professor Michael-Shawn Fletcher, a Wiradjuri scientist and geographer at the University of Melbourne, has also been using records of climate contained in the natural world to understand the country’s past climate, in particular its bushfire history.",
-        "He says while the human species has been able to adapt to changes in the climate before, “the rates of change going on now have not been experienced before by people on this continent.”",
-        "“Systems can respond if they are given time. It is the rate that is alarming and devastating,” he says.",
-        "Fletcher has also worked extensively in Tasmania, and says an ironic example of a species threatened by the speed of climate change are the Huon pines used by Allen in her study.",
-        "“These enigmatic tall trees will really suffer,” he says.",
-        "“The very archive being used to tell us about climate change are the most threatened by this.”"
-      ],
-      "core_idea": "Tree rings from ancient Tasmanian pines show summer temperatures have risen sharply in the last 50 to 70 years, faster than anything in the past 2,000 years.",
-      "summary": "Scientist Kathryn Allen used thousands of tree-ring samples to rebuild 2,000 years of Tasmanian summer temperatures and found a steep recent rise caused by global heating. Australia's official records only go back to 1910, and 10 of the 11 warmest years have come since 2013. Experts say the last time the world was this warm was about 125,000 years ago, and that change was slow. The speed of today's warming threatens even the Huon pines that recorded it.",
+      "core_idea": "Woolworths’ online shopping will stay down until the new year after a cyber-attack, while Coles urges shoppers to buy their Christmas food early.",
+      "summary": "A second cyber-attack knocked out key Woolworths systems, shutting online shopping and causing fresh food shortages in some states. The boss says online shopping should return in early 2027, ideally well before Easter. Coles is still working normally but warns it may struggle to keep up from 22 December, and the government is asking people not to stockpile.",
       "reading_minutes": 4,
       "blue_words": [
         {
-          "word": "growth ring",
-          "definition": "A layer of wood a tree adds each year, visible in a cut trunk"
+          "word": "analogue systems",
+          "definition": "non-digital ways of working, such as paper and manual checks"
         },
         {
-          "word": "ice cores",
-          "definition": "Long tubes of ice drilled from glaciers that hold clues about past climate"
+          "word": "staples",
+          "definition": "basic everyday foods people buy most, like milk and eggs"
         },
         {
-          "word": "sediments",
-          "definition": "Layers of mud, sand and other material that settle at the bottom of lakes or seas"
+          "word": "stockpiling",
+          "definition": "buying and storing much more than you need in case of shortages"
         },
         {
-          "word": "interglacial period",
-          "definition": "A warm stretch of time between ice ages"
+          "word": "third-party",
+          "definition": "an outside company that provides a service to another business"
         },
         {
-          "word": "mid-Pliocene warm period",
-          "definition": "A warm time in Earth's history around 3 million years ago"
-        },
-        {
-          "word": "unprecedented",
-          "definition": "Never having happened before"
-        },
-        {
-          "word": "archive",
-          "definition": "A store of records about the past"
+          "word": "cascading effects",
+          "definition": "a chain of problems where one failure causes the next"
         }
       ],
       "yellow_parts": [
-        "Allen has recently led research that used thousands of tree-ring samples to reconstruct 2,000 years of Tasmanian summer temperatures.",
-        "It is global heating, caused mostly by burning fossil fuels.",
-        "“The last time we can be confident that global temperatures were as high as they are today was during the last interglacial period, about 125,000 years ago,” she says.",
-        "He says while the human species has been able to adapt to changes in the climate before, “the rates of change going on now have not been experienced before by people on this continent.”"
+        "The second of two cyber-attacks took down some of Woolworths’ key internal digital systems, leaving online shopping services unavailable and staff forced to switch to analogue systems.",
+        "The company said online shopping would not be available until the new year, leaving those who rely on Woolworths’ deliveries for Christmas to make alternative plans.",
+        "Customers have been urged to do their Christmas grocery shopping this weekend, with the supermarket’s chief operations officer warning it may not be able to keep up if shoppers start swarming from 22 December onwards.",
+        "The home affairs minister, Tony Burke, said on Thursday that Australians should “only buy what they require” from supermarkets."
       ]
     },
     {
-      "id": "guardian:uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time",
+      "id": "guardian:science/2026/dec/21/uk-researchers-residency-rules-threat-science",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "Science",
+      "title": "‘Disgraceful’: UK researchers condemn new residency rules as threat to science",
+      "byline": "Ian Sample Science editor",
+      "url": "https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science",
+      "image_url": "https://media.guim.co.uk/114733b3e4c094eb3016e3877cae2a03133b1c03/351_54_2894_2315/500.jpg",
+      "published_at": "2026-12-21T05:00:26Z",
+      "full_text": true,
+      "paragraphs": [
+        "Scientists who have worked in Britain for years have had their lives upended by what are described as “disgraceful” changes to immigration rules that determine when skilled workers from abroad can settle in the country.",
+        "Dozens of Britain’s most senior researchers will write to the home secretary, Shabana Mahmood, on Monday in protest, accusing her of breaking the trust of thousands of scientists who came to the country in good faith, and calling the new rules a threat to British science.",
+        "The backlash from more than 60 fellows of the Royal Society, including the president and Nobel prize winner Sir Paul Nurse, and the former astronomer royal, Lord Rees, comes after Mahmood said skilled workers from abroad would have to wait 10 years before they can apply for permanent residency, doubling the current five years.",
+        "The rule change has caused widespread upheaval, because the years researchers have built up on student and graduate visas will no longer count. Many who hoped to settle in Britain as early as next spring now face up to a decade in limbo.",
+        "In an open letter to Mahmood, the scientists will warn that the rule change from January will threaten the future of UK science and break the trust of “thousands of scientists”, many of whom have contributed to British science for over a decade.",
+        "Under the plan, the existing 10-year-long residence route, which allows people to accrue qualifying years on different visas, will be replaced with the “earned settlement” route. That will require most foreign workers to spend a decade in the country before becoming eligible for permanent residency, except for some public sector workers and those earning more than £50,271. Other changes make it considerably more expensive for scientists to bring their families to the country.",
+        "Jo Grady, the general secretary of the University and College Union, said: “It is disgraceful that the Labour government is moving the goalposts retrospectively, condemning people who dedicated years to our universities to further uncertainty.”",
+        "Related: ‘They moved the goalposts’: how UK plans to change immigration rules are putting lives on hold",
+        "Arayaman Gupta, 24, left India for a place at Oxford six years ago and is now pursuing a PhD at the university. Previously, he could expect to apply for residency after two postdoctoral positions. Now it will take longer. “It’s going to be a lot more uncertain and that really affects you. It makes you feel like you’re only a tolerated guest,” he said. “The slightest setback is going to mean that I cannot live in the place where all the connections I’ve made in my adult life are.”",
+        "Dr Brendan Kelly, who left the US for a PhD and postdoctoral research on dementia at Cardiff University, said the rule change “upended everything” because it applies retrospectively. He and his family want to stay, but must now find nearly £20,000 to cover unexpected visas and associated costs. “We don’t know what to do,” he said. “It’s soured the whole thing.”",
+        "One university lecturer, who requested anonymity, said after working in the UK for eight years, she hoped to settle in 2028. But with no protection for the years already accrued, the future looks difficult. Universities are shedding staff across the country and redundancy could mean having to leave the country. “I was already at my wit’s end,” she said. “Five more years of that feels terrible.” Others who spoke on condition of anonymity called for a transition period that did not reset the clock for those already in the country.",
+        "The rule change allows doctors, nurses and teachers to settle after five years, while others on Global Talent or Innovator Founder visas can qualify in three.",
+        "Lord Rees, the former astronomer royal, said the changes, alongside cuts to UK science projects, were “an own goal” given that many top scientists found the US less appealing under the Trump administration.",
+        "Sir Paul Nurse, president of the Royal Society, said economic growth and improvements in health and quality of life depended on discovery research mostly carried out in publicly funded universities and institutes where salaries were not high, particularly for early-career researchers. “The UK needs to attract the best scientists in the world if it is to be successful, and the proposed income thresholds, exclusion from being classified as a key worker and long-term residency requirements will inhibit the best from wanting to come here, damaging our country’s future,” he said.",
+        "A Home Office spokesperson said: “We will always welcome the brightest minds to contribute to cutting-edge research. As part of this government’s determination to create a fairer immigration system, it is right that anyone seeking to stay in the UK will need to meet stricter criteria.”"
+      ],
+      "core_idea": "More than 60 top UK scientists say new rules doubling the wait for permanent residency to 10 years are a threat to British science.",
+      "summary": "The home secretary plans to make most skilled foreign workers wait 10 years, not five, before they can apply to settle, and years spent on student and graduate visas will no longer count. Fellows of the Royal Society, including its president Sir Paul Nurse, are writing to protest, saying it breaks the trust of scientists who came in good faith. Researchers describe being left in limbo and facing large new visa costs. The Home Office says people who want to stay should meet stricter criteria.",
+      "reading_minutes": 3,
+      "blue_words": [
+        {
+          "word": "permanent residency",
+          "definition": "the legal right to live in a country for good"
+        },
+        {
+          "word": "retrospectively",
+          "definition": "applying to time that has already passed, not just the future"
+        },
+        {
+          "word": "limbo",
+          "definition": "an uncertain state of waiting with no clear outcome"
+        },
+        {
+          "word": "accrue",
+          "definition": "build up over time"
+        },
+        {
+          "word": "earned settlement",
+          "definition": "the new route where foreign workers must earn the right to stay over a decade"
+        },
+        {
+          "word": "postdoctoral",
+          "definition": "research jobs done after finishing a PhD"
+        }
+      ],
+      "yellow_parts": [
+        "The backlash from more than 60 fellows of the Royal Society, including the president and Nobel prize winner Sir Paul Nurse, and the former astronomer royal, Lord Rees, comes after Mahmood said skilled workers from abroad would have to wait 10 years before they can apply for permanent residency, doubling the current five years.",
+        "The rule change has caused widespread upheaval, because the years researchers have built up on student and graduate visas will no longer count.",
+        "Jo Grady, the general secretary of the University and College Union, said: “It is disgraceful that the Labour government is moving the goalposts retrospectively, condemning people who dedicated years to our universities to further uncertainty.”",
+        "As part of this government’s determination to create a fairer immigration system, it is right that anyone seeking to stay in the UK will need to meet stricter criteria.”"
+      ]
+    },
+    {
+      "id": "guardian:world/2026/dec/21/ukraine-war-briefing-families-evacuate-sloviansk-christmas-truce",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "World news",
+      "title": "Ukraine war briefing: Families urged to flee besieged city during brief Christmas truce",
+      "byline": "Guardian staff and agencies",
+      "url": "https://www.theguardian.com/world/2026/dec/21/ukraine-war-briefing-families-evacuate-sloviansk-christmas-truce",
+      "image_url": "https://media.guim.co.uk/d5745e0603a3a2f041089772dce6416e9f93821f/295_0_4164_3333/500.jpg",
+      "published_at": "2026-12-21T00:58:39Z",
+      "full_text": true,
+      "paragraphs": [
+        "The mayor of Ukraine’s besieged frontline city of Sloviansk has implored hundreds of families with children to leave during a Christmas ceasefire agreed with Russia. The Donetsk region bastions of Sloviansk and Kramatorsk have faced mounting military pressure with daily deadly attacks as Russian forces close slowly on the cities. Vladimir Putin has made a priority of capturing the whole eastern region. Sloviansk mayor Vadym Liakh on Sunday made a desperate new evacuation appeal in a video on social media after returning from a business trip. “Leaving was hard. But returning to the city a week later was even harder,” he said. “So I’m now addressing parents with children who are still in the community. Pack your things. The only safe opportunity for you to leave will be on 24 December, when the ceasefire begins.” The city was home to more than 100,000 before fighting with Russian-backed forces first erupted in 2014. Just under 20,000 people are still in the city, including 344 children, according to local authorities.",
+        "Pope Leo XIV said an agreement by Russia and Ukraine to hold end-of-year ceasefires was a reason to “hope” while waiting for an end to the conflict. Pope Leo on Sunday joined a host of international leaders to welcome the announcement of separate 48-hour ceasefires, brokered by US president Donald Trump, set to be observed between 24 December and 8 January, ⁠marking western Christmas, New Year and Orthodox Christmas. “I welcome with hope the announcement of a cessation of hostilities,” the pope said after his weekly prayers at the Vatican. “I hope that the commitments made will be honoured and that the guns will truly fall silent.”",
+        "Ukraine has secured about $3.15bn in support from Canada for its 2027 budget, president Volodymyr Zelenskyy said Sunday. “Since the start of Russia’s full-scale invasion, Canada has already allocated more than $6bn in budget support,” he said in a post on X. “This ⁠is truly substantial and just ​support that ‌helps our people ‌cope with the consequences of ‌the war and ensures that our state continues to function reliably,” he added. In October, Canada ‌pledged €500m ($533m) to the EU’s Ukraine support ​loan, as Kyiv faced a shortfall in its 2027 budget. Zelenskyy said separately on Sunday that Ukraine ⁠expects to receive a €9.8bn tranche ​of ​funding this week ​from the EU, most of ​which ‌will go ​to ​covering Kyiv’s defense spending needs for this year.",
+        "Russian shelling killed four people and wounded 65, including two children, in Ukraine’s Zaporizhzhia region in the past 24 hours, the Ukrainian emergency service said Sunday. Zelenskyy said a substation in the region was also damaged, leaving more than 40,000 families without electricity. Zaporizhzhia “comes under such brutal Russian attacks every day,” he wrote on social media. Zelenskyy said seven Ukrainian regions were struck, with Russian forces targeting residential buildings, railway infrastructure in Nikopol, mobile communications in the Rivne region and the energy sector.",
+        "The strikes came amid fresh Ukrainian attacks on the Kerch Bridge connecting annexed Crimea to Russia, writes Kate Connolly. Ukraine’s general staff said in a statement Sunday that more than 20 strikes were recorded on the bridge, damaging the arch for its railway section and disrupting train traffic."
+      ],
+      "core_idea": "Sloviansk’s mayor is urging families with children to flee the besieged city during a short Christmas ceasefire agreed by Russia and Ukraine.",
+      "summary": "Russian forces are slowly closing in on Sloviansk and Kramatorsk, and the mayor says 24 December, when the ceasefire starts, is the only safe chance to leave. Separate 48-hour ceasefires brokered by Donald Trump are due between 24 December and 8 January, which the Pope welcomed with hope. Meanwhile Russian shelling killed four people in Zaporizhzhia, Canada pledged about $3.15bn for Ukraine’s 2027 budget, and Ukraine struck the Kerch Bridge again.",
+      "reading_minutes": 2,
+      "blue_words": [
+        {
+          "word": "besieged",
+          "definition": "surrounded and under attack by enemy forces"
+        },
+        {
+          "word": "frontline",
+          "definition": "the area closest to the fighting"
+        },
+        {
+          "word": "bastions",
+          "definition": "strongly defended places"
+        },
+        {
+          "word": "brokered",
+          "definition": "arranged by someone acting between two sides"
+        },
+        {
+          "word": "tranche",
+          "definition": "one part of a larger amount of money paid in stages"
+        },
+        {
+          "word": "annexed",
+          "definition": "taken over and claimed by another country"
+        }
+      ],
+      "yellow_parts": [
+        "The mayor of Ukraine’s besieged frontline city of Sloviansk has implored hundreds of families with children to leave during a Christmas ceasefire agreed with Russia.",
+        "The only safe opportunity for you to leave will be on 24 December, when the ceasefire begins.”",
+        "Pope Leo on Sunday joined a host of international leaders to welcome the announcement of separate 48-hour ceasefires, brokered by US president Donald Trump, set to be observed between 24 December and 8 January, ⁠marking western Christmas, New Year and Orthodox Christmas.",
+        "Russian shelling killed four people and wounded 65, including two children, in Ukraine’s Zaporizhzhia region in the past 24 hours, the Ukrainian emergency service said Sunday."
+      ]
+    },
+    {
+      "id": "guardian:technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "Technology",
+      "title": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan",
+      "byline": "Anna Spargo-Ryan",
+      "url": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
+      "image_url": "https://media.guim.co.uk/72f71c7648dac961d176464bcec81c1ed1797ed1/293_0_2915_2333/500.jpg",
+      "published_at": "2026-12-20T22:03:31Z",
+      "full_text": true,
+      "paragraphs": [
+        "They’re calling it the “Vulnpocalypse”. Driven by AI, designed to find and exploit vulnerabilities, it’s an unpronounceable word that’s here to take your morning coffee and your Sunday roast. This sounds like a joke and it is, but only because if I don’t make one I will have a panic attack. This is very, very serious.",
+        "In the old days (2025), hackers were mostly interested in stealing data. With only a few key details, digital criminals could withdraw your money, take out loans in your name and steal your identity.",
+        "This year, things look different. Instead of laughing at your passport photo, hackers have moved to the physical world. Everything that’s online – which now includes fridges, cars and entire factories – can be maliciously remote-controlled. During this month’s dual Woolworths attacks, the company instructed every store to roster overnight staff to manually check for increasing freezer and fridge temperatures that would destroy millions of dollars in fresh food. They checked every two hours, like nurses in a hospice.",
+        "Woolies runs highly automated distribution centres – colloquially known in Australia as “dark sheds”. That Tru Fru you’re eating is at least partly thanks to humanless systems that can order, restock, ship and otherwise manage inventory – and be hacked. These attacks obliterated supply chains. Trailer-loads of produce have been returned to growers. Supermarkets have been reminiscent of Covid times, with empty shelves and otherwise nice people fist-fighting over the last of the beef mince. New Zealand’s government has even advised stocking up on essentials “just like preparing for natural hazards”.",
+        "Sign up for a weekly email featuring our best reads",
+        "I get that we’re too clever for hackers. We waste scammers’ time by going along with their calls. We comment “Shut up bot!” on videos. We’ve all laughed at an old person who’s fallen in love with a catfish.",
+        "But what’s happening now takes away our opportunity to outsmart them. You can’t outsmart a disrupted logistics company. You can’t outsmart an electricity grid being forced offline. I’ve instated a safe word with my kids in case someone who sounds exactly like them ever calls to ask for money in an emergency. I can’t tell the difference. I’m not even Gen X – the voice cloning is just that good.",
+        "The Woolies attacks have affected about 14 million people – almost every Australian adult – and cost the company an estimated $180m. There have also been hits on Australia Post, Crown Resorts, Bunnings, Dan Murphy’s, Monash IVF, DoorDash, Boost Juice, JB Hi-Fi, Estia Health, third-party e-commerce platform Yotpo (and the companies that use it) as well as the federal attorney general’s department, among others. Important organisations. The kind you might use for, say, medical care, safety and sustenance.",
+        "Related: ‘Thrust into the dark ages’: the chaos behind the scenes at one Woolworths supermarket after double cyber-attack",
+        "A hacker calling themselves “KrimCo” has claimed responsibility for the two biggest attacks and is selling your data and mine for around A$335,000. Not ideal! Like, what if someone buys Apple gift cards with our money? But also, did you try to buy bread last week? I couldn’t. There were barely any eggs, milk or bananas.",
+        "Imagine how much that’s worth. You know, to hold hostage an entire country’s food supply. Can you see where this is going? Everything we need to live has been moved online, unless we were very smart and didn’t stop growing our own veggies after the pandemic was over. AI-led cyber-attacks can conceivably take down infrastructure like energy, water, hospitals and transport.",
+        "I know this sounds paranoid!!! I get it. This could easily be the anxious raving of a woman who’s read too many Substacks. But it’s so much bigger than adding an exclamation mark to your old password. These are large-scale attacks that can think faster than us and have no conscience. It’s no longer about your TV listening to you but boiling to death in your own home because your electricity retailer forgot to pay professional hackers to make sure its system was safe.",
+        "We can use strong passwords, say no to loyalty programs and tell our dads not to share security codes with “the bank”. But these are corks in a swollen dam wall. The end won’t come from our individual safeguards but from our reliance on big companies that aren’t moving fast enough to stop it. The apocalypse is imminent and it is NOT going to let us use our loyalty points. That’s a joke, but I typed it while screaming.",
+        "Anna Spargo-Ryan is the author of A Kind of Magic, The Gulf and The Paper House, and a winner of the Horne prize"
+      ],
+      "core_idea": "A columnist argues that AI-driven cyber-attacks now threaten the physical things we rely on, like food supply, and individuals can do little to stop them.",
+      "summary": "The writer says hackers have moved from stealing data to disrupting real-world systems, pointing to the Woolworths attacks that emptied shelves and forced staff to check fridges by hand. She lists many other Australian organisations hit this month and says a hacker called “KrimCo” is selling stolen data. Her view is that personal safety steps help a little, but the real danger is big companies not moving fast enough to protect essential systems.",
+      "reading_minutes": 3,
+      "blue_words": [
+        {
+          "word": "Vulnpocalypse",
+          "definition": "a made-up word for a disaster of hackers exploiting security weaknesses everywhere"
+        },
+        {
+          "word": "vulnerabilities",
+          "definition": "weak spots in computer systems that attackers can use"
+        },
+        {
+          "word": "dark sheds",
+          "definition": "highly automated warehouses that run with almost no people"
+        },
+        {
+          "word": "catfish",
+          "definition": "someone online who pretends to be a different person to trick others"
+        },
+        {
+          "word": "voice cloning",
+          "definition": "using AI to copy someone’s voice so it sounds real"
+        },
+        {
+          "word": "infrastructure",
+          "definition": "basic systems a country runs on, like power, water and transport"
+        }
+      ],
+      "yellow_parts": [
+        "Everything that’s online – which now includes fridges, cars and entire factories – can be maliciously remote-controlled.",
+        "The Woolies attacks have affected about 14 million people – almost every Australian adult – and cost the company an estimated $180m.",
+        "AI-led cyber-attacks can conceivably take down infrastructure like energy, water, hospitals and transport.",
+        "The end won’t come from our individual safeguards but from our reliance on big companies that aren’t moving fast enough to stop it."
+      ]
+    },
+    {
+      "id": "guardian:uk-news/2026/dec/20/paul-johns-obituary",
       "source": "guardian",
       "source_name": "The Guardian",
       "section": "UK news",
-      "title": "King Charles to give Christmas message from Highgrove home for first time",
-      "byline": "Nadeem Badshah",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time",
-      "image_url": "https://media.guim.co.uk/e29d4f311ffee8e5cefb2dab0d0c2e9674f49006/19_466_3726_2981/500.jpg",
-      "published_at": "2026-12-19T23:16:17Z",
+      "title": "Paul Johns obituary",
+      "byline": "Tarn Rodgers Johns",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/20/paul-johns-obituary",
+      "image_url": "https://media.guim.co.uk/79fc5c85e0338da15292546016f084187db24930/100_5_1258_1007/500.jpg",
+      "published_at": "2026-12-20T17:54:31Z",
       "full_text": true,
       "paragraphs": [
-        "The king’s Christmas message has been recorded at his Highgrove home for the first time.",
-        "KIng Charles, 78, has varied the location for his traditional festive speech to the country and the Commonwealth since becoming king in 2022, and this year he has picked his Gloucestershire residence.",
-        "Viewers will get a rare glimpse into the king and queen’s private home, which is not open to the public, as the main filming takes place in the building’s entrance hall.",
-        "Highgrove’s gardens have been open to the public for tours since the early 1990s, and some elements of the Christmas Day broadcast will take place in the green spaces.",
-        "The annual Christmas address by the sovereign is usually a reflection on the past 12 months, covering a number of themes, and has a strong religious element.",
-        "Charles’s home is a Grade II-listed, three-storey Georgian country mansion near Tetbury built over 1796-98.",
-        "The property was reportedly bought from Maurice Macmillan, a Conservative MP and the son of the former prime minister Harold Macmillan, by the Duchy of Cornwall in 1980 when Charles was Duke of Cornwall and Prince of Wales.",
-        "The purchase triggered speculation that Charles was planning to marry and it would become the first family home for Diana, Princess of Wales and their sons, William and Harry.",
-        "Charles transformed the grounds of the house, following his belief in sustainable and organic gardening, into a series of interlinked gardens, and they feature a sanctuary used by the king for moments of spiritual reflection.",
-        "The King’s Foundation, Charles’s nature, sustainability and heritage charity, has been custodian of the gardens since 2021 and has established education workshops in traditional skills on the Highgrove site.",
-        "Emily Cherrington, the foundation’s chief executive, said: “When the king came to Highgrove in the 1980s, the site bore no resemblance to what it is today.",
-        "“It is his majesty’s vision of working in harmony with nature that has guided the transformation of the gardens and underpins our work as a charity.”"
+        "My grandfather Paul Johns, who has died aged 92, was chair of CND in the mid-1980s, over a two-year period between the high-profile reigns of Joan Ruddock and Bruce Kent. Paul became involved with the peace movement in 1981, and was chair of Christian CND before taking over at CND as successor to Ruddock in 1985. His election surprised the press at the time, but his popularity within the movement was based on his grassroots involvement in civil disobedience, which included being arrested outside a Trident missile base on the Clyde and at RAF Molesworth in Cambridgeshire.",
+        "In 1987 Paul stood down as chair to allow Kent to take up the position, staying on as vice-chair for a year before deciding not to continue with any further formal involvement, though retaining his membership.",
+        "He then spent a couple of years as managing director of Traidcraft, the pioneering British fair trade organisation, during a time when it co-founded the Fairtrade Foundation, which introduced the Fairtrade Mark to British shops.",
+        "A lay Methodist preacher for 60 years, Paul contributed to Radio 4’s Thought for the Day slot on the Today programme on more than 40 occasions between 1992 and 1999, and later in life was director of the College of Preachers in Norwich.",
+        "Born in Woking, Surrey, to Alfred Johns, a Methodist minister, and Maud (nee Anfuso), he attended Kingswood school in Bath before gaining a history degree at Oriel College, Oxford. There, in 1956, he was a founding member of the Joint Action Committee Against Racial Intolerance, one of Britain’s earliest organised, student-led anti-apartheid initiatives.",
+        "After graduating, he worked in personnel management at Dunlop, Northern Dairies (later Northern Foods) and Courtaulds, and later as a management consultant, either side of his interlude at Traidcraft.",
+        "A significant chapter in Paul’s life started in 1995, when he went to Sarajevo for the Methodist church to oversee a relief grant at the end of the Bosnian war. He fell in love with Bosnia, and that year founded Sana, a charity that worked for the next 28 years to support reconciliation and rebuilding there.",
+        "A wonderful storyteller, he produced a book of short stories, September 11 and After: 20 Parables for Our Time (2002). He spent the last part of his working life at the College of Preachers from 2006 to 2013, during which period he gained an MA in preaching at Spurgeon’s theological college in south London, and continued with his volunteering at Sana until 2023.",
+        "In 2025 he was honoured by King Charles III, who presented him with Maundy money at Durham Cathedral in recognition of his lifetime of service to church and the wider community.",
+        "Paul lived in West Bridgford, Nottingham, and was a dedicated Nottingham Forest fan and season ticket holder.",
+        "His marriage in 1957 to Ruth Thomas ended in divorce in 1976. He is survived by their two sons, Neil and Martin, their grandchildren Adam, Thomas and me, and three great-grandchildren. A daughter, Naomi, died in 1996."
       ],
-      "core_idea": "King Charles recorded this year's Christmas message at his private Highgrove home for the first time.",
-      "summary": "The king's Christmas Day broadcast was filmed at Highgrove, his Gloucestershire country house, giving viewers a rare look inside a home not open to the public. Some parts were filmed in its gardens, which Charles reshaped using organic and sustainable methods. The message usually looks back on the past year and has a strong religious element.",
-      "reading_minutes": 1,
+      "core_idea": "Paul Johns, a former chair of CND, fair trade leader, Methodist preacher and founder of a Bosnian charity, has died aged 92.",
+      "summary": "Written by his grandchild, this obituary recalls Paul Johns leading the Campaign for Nuclear Disarmament in the mid-1980s after years of grassroots protest, including arrests outside nuclear bases. He later ran Traidcraft as it helped found the Fairtrade Foundation, preached for 60 years and spoke often on Radio 4’s Thought for the Day. In 1995 he founded Sana, a charity that supported rebuilding in Bosnia for 28 years.",
+      "reading_minutes": 2,
       "blue_words": [
         {
-          "word": "Commonwealth",
-          "definition": "A group of countries, mostly former parts of the British Empire, linked to the UK"
+          "word": "CND",
+          "definition": "the Campaign for Nuclear Disarmament, a UK group against nuclear weapons"
         },
         {
-          "word": "Grade II-listed",
-          "definition": "Officially protected in England as a building of special historic interest"
+          "word": "civil disobedience",
+          "definition": "peacefully breaking certain laws as a form of protest"
         },
         {
-          "word": "Georgian",
-          "definition": "Built in the style of the period from about 1714 to 1830 in Britain"
+          "word": "lay Methodist preacher",
+          "definition": "a church member, not a trained minister, who gives sermons"
         },
         {
-          "word": "Duchy of Cornwall",
-          "definition": "A large estate of land and property that pays an income to the heir to the throne"
+          "word": "fair trade",
+          "definition": "trade that makes sure producers in poorer countries get a fair price"
         },
         {
-          "word": "custodian",
-          "definition": "Someone responsible for looking after something"
+          "word": "reconciliation",
+          "definition": "bringing people back together after conflict"
+        },
+        {
+          "word": "Maundy money",
+          "definition": "special coins given by the monarch to honour people for service"
         }
       ],
       "yellow_parts": [
-        "The king’s Christmas message has been recorded at his Highgrove home for the first time.",
-        "Viewers will get a rare glimpse into the king and queen’s private home, which is not open to the public, as the main filming takes place in the building’s entrance hall.",
-        "The annual Christmas address by the sovereign is usually a reflection on the past 12 months, covering a number of themes, and has a strong religious element."
+        "My grandfather Paul Johns, who has died aged 92, was chair of CND in the mid-1980s, over a two-year period between the high-profile reigns of Joan Ruddock and Bruce Kent.",
+        "His election surprised the press at the time, but his popularity within the movement was based on his grassroots involvement in civil disobedience, which included being arrested outside a Trident missile base on the Clyde and at RAF Molesworth in Cambridgeshire.",
+        "He fell in love with Bosnia, and that year founded Sana, a charity that worked for the next 28 years to support reconciliation and rebuilding there."
       ]
     },
     {
-      "id": "bbc:cwdr1rvyz3n7o",
-      "source": "bbc",
-      "source_name": "BBC News",
-      "section": null,
-      "title": "Briefings against King over Lords plan must stop, says No 10",
+      "id": "guardian:world/2026/dec/20/paris-metro-tickets-and-a-homage-to-sartre",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "World news",
+      "title": "Paris Métro tickets and a homage to Sartre | Letters",
       "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9cc8/live/56e765f0-fbf9-11f1-bd0a-d3140ebbd999.jpg",
-      "published_at": "2026-12-19T23:21:26Z",
-      "full_text": false,
+      "url": "https://www.theguardian.com/world/2026/dec/20/paris-metro-tickets-and-a-homage-to-sartre",
+      "image_url": "https://media.guim.co.uk/a53136d706e790e47c22192b19cca71bacb0b273/417_0_4688_3750/500.jpg",
+      "published_at": "2026-12-20T17:48:14Z",
+      "full_text": true,
       "paragraphs": [
-        "The Conservatives had called for an investigation after an unnamed government source criticised the monarch."
+        "However inevitable the demise of the Paris Métro ticket, it will bring sorrow to pilgrims to the grave of Jean-Paul Sartre in the Cimetière du Montparnasse (Editorial, 17 December). For years they have been leaving Métro tickets tucked under a pebble on the joint grave of Sartre and Simone de Beauvoir.",
+        "The most likely explanation for this homage comes in the final pages of Sartre’s autobiography, Les Mots, where he accepts his existence as one of life’s stowaways, an outsider, the “traveller without a ticket that I was at seven: the ticket-inspector has entered my compartment and is looking at me, but less sternly than he once did”.",
+        "Far from being a justification for fare dodging, Sartre’s life was a quest for intellectual and personal authenticity, an ambition that we would do well to emulate these days. Charles Milne Blackheath, New South Wales, Australia",
+        "• I was also sad to hear of the replacement of Métro tickets in favour of digital. Twenty-five years ago, we had an Easter break in Paris with our children. En route from the airport, we must have looked lost trying to find our Métro connection. An elegant Parisian woman rushed to help us and gave us her carnet of 10 tickets. A never-forgotten gesture. Janet Dean York",
+        "• The replacement of paper tickets for the digital kind deprives us of precious reminders of the past. In a handbag from the late 1960s or 70s, I have found London concert tickets including for the Proms, with prices ranging from the pre-metric era at nine pence to 12 shillings and sixpence, and from 1971 onwards costing from 40p to 80p. Marie Paterson Nuneaton, Warwickshire",
+        "• Have an opinion on anything you’ve read in the Guardian today? Please email us your letter and it will be considered for publication in our letters section."
       ],
-      "core_idea": "Downing Street says government briefings against the King over its House of Lords plan must stop.",
-      "summary": "An unnamed government source criticised the King over a plan involving the House of Lords. The Conservatives called for an investigation, and No 10 has now said such briefings must end.",
+      "core_idea": "Readers write that the end of paper Paris Métro tickets will remove a fond tradition and a link to the past.",
+      "summary": "One reader explains that visitors leave Métro tickets on the grave of Jean-Paul Sartre and Simone de Beauvoir, likely because Sartre described himself as a “traveller without a ticket”. Another remembers a stranger in Paris kindly giving her family a book of tickets. A third says digital tickets take away small keepsakes, like the old concert tickets she found in a handbag.",
       "reading_minutes": 1,
       "blue_words": [
         {
-          "word": "monarch",
-          "definition": "A king or queen"
+          "word": "demise",
+          "definition": "the end or death of something"
+        },
+        {
+          "word": "homage",
+          "definition": "something done to show respect or honour"
+        },
+        {
+          "word": "stowaways",
+          "definition": "people who travel secretly without paying"
+        },
+        {
+          "word": "authenticity",
+          "definition": "being true to yourself"
+        },
+        {
+          "word": "carnet",
+          "definition": "a book or pack of travel tickets"
         }
       ],
       "yellow_parts": [
-        "The Conservatives had called for an investigation after an unnamed government source criticised the monarch."
+        "For years they have been leaving Métro tickets tucked under a pebble on the joint grave of Sartre and Simone de Beauvoir.",
+        "The most likely explanation for this homage comes in the final pages of Sartre’s autobiography, Les Mots, where he accepts his existence as one of life’s stowaways, an outsider, the “traveller without a ticket that I was at seven: the ticket-inspector has entered my compartment and is looking at me, but less sternly than he once did”.",
+        "The replacement of paper tickets for the digital kind deprives us of precious reminders of the past."
       ]
     },
     {
-      "id": "bbc:cqp9d9l7lxr5o",
+      "id": "bbc:c3y00rpvzy8yo",
       "source": "bbc",
       "source_name": "BBC News",
       "section": null,
-      "title": "Police officers injured as Israel anti-government protests turn violent",
+      "title": "Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92",
       "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78c9/live/fbda0080-fbfa-11f1-a6a6-97f6d8dcd804.jpg",
-      "published_at": "2026-12-20T00:05:23Z",
+      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6816/live/1a891ba0-fcfb-11f1-b462-6bbda1ac84cb.jpg",
+      "published_at": "2026-12-21T05:02:06Z",
       "full_text": false,
       "paragraphs": [
-        "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+        "The Valli Family and The Four Seasons Organization announced the singer's death via a statement published to his website."
       ],
-      "core_idea": "Police officers were hurt as anti-government protests in Israel turned violent.",
-      "summary": "Thousands of people protested in Tel Aviv after calls from former prime minister Benjamin Netanyahu, and the protests turned violent, injuring police officers.",
+      "core_idea": "Frankie Valli, the Four Seasons singer whose story inspired the Jersey Boys musical, has died aged 92.",
+      "summary": "His family and The Four Seasons Organization announced his death in a statement on his website. This is a short excerpt, so few other details are given.",
       "reading_minutes": 1,
       "blue_words": [
         {
-          "word": "took to the streets",
-          "definition": "Went out in public to protest"
+          "word": "The Four Seasons Organization",
+          "definition": "the group that manages the band’s business and announcements"
         }
       ],
       "yellow_parts": [
-        "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+        "The Valli Family and The Four Seasons Organization announced the singer's death via a statement published to his website."
       ]
     },
     {
-      "id": "bbc:c933g3k08dd7o",
+      "id": "bbc:cw98859qnl0do",
       "source": "bbc",
       "source_name": "BBC News",
       "section": null,
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
       "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg",
-      "published_at": "2026-12-20T04:15:07Z",
+      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg",
+      "published_at": "2026-12-20T21:06:14Z",
       "full_text": false,
       "paragraphs": [
-        "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025."
+        "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London."
       ],
-      "core_idea": "US Vice-President Vance was booed at a conservative conference and called out the hecklers.",
-      "summary": "Vance was speaking at AmericaFest, an event by Turning Point USA, the group once run by his friend Charlie Kirk, who was shot and killed in 2025. Part of the crowd booed him, and he responded to them directly.",
+      "core_idea": "The UK has told Saudi Arabia its diplomats must obey the law, after a report that two diplomats fled the country.",
+      "summary": "The Sun on Sunday reports two Saudi diplomats left the UK after two women in London accused them of rape. The UK government has warned Saudi Arabia that diplomats are bound by the law. This is a short excerpt, so further details are not given.",
       "reading_minutes": 1,
       "blue_words": [
         {
-          "word": "AmericaFest",
-          "definition": "A yearly conservative conference run by Turning Point USA"
+          "word": "diplomats",
+          "definition": "officials who represent their country in another country"
         }
       ],
       "yellow_parts": [
-        "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025."
+        "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London."
       ]
     },
     {
-      "id": "bbc:ck1wrwzzd1vxo",
+      "id": "bbc:cxnvvyqjeldzo",
       "source": "bbc",
       "source_name": "BBC News",
       "section": null,
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
       "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
-      "published_at": "2026-12-19T17:22:40Z",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+      "published_at": "2026-12-20T22:19:15Z",
       "full_text": false,
       "paragraphs": [
-        "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+        "Services across the bridge have been suspended as officials inspect the structure for damage."
       ],
-      "core_idea": "Romania accuses Russia of attacking three cargo ships in its waters.",
-      "summary": "Romania, a Nato member, says Russia attacked three cargo ships in its waters. Concern is growing across Europe about Russian actions against countries that support Ukraine.",
+      "core_idea": "Ukraine says new strikes on the Crimean Bridge have stopped rail traffic across it.",
+      "summary": "Train services over the bridge linking Crimea to Russia have been suspended while officials check the structure for damage. This is a short excerpt, so further details are not given.",
       "reading_minutes": 1,
       "blue_words": [
         {
-          "word": "backing",
-          "definition": "Supporting or helping"
+          "word": "suspended",
+          "definition": "stopped for a while"
         }
       ],
       "yellow_parts": [
-        "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+        "Services across the bridge have been suspended as officials inspect the structure for damage."
+      ]
+    },
+    {
+      "id": "bbc:cq3dd9xlz8x9o",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
+      "published_at": "2026-12-21T03:20:39Z",
+      "full_text": false,
+      "paragraphs": [
+        "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
+      ],
+      "core_idea": "Tens of thousands of Hezbollah supporters protested in central Beirut amid a serious clash with the Lebanese state.",
+      "summary": "The protest comes during the worst confrontation between the armed group and Lebanon’s government in almost 20 years. This is a short excerpt, so further details are not given.",
+      "reading_minutes": 1,
+      "blue_words": [
+        {
+          "word": "armed group",
+          "definition": "here, Hezbollah, a Lebanese group with its own fighters"
+        },
+        {
+          "word": "confrontation",
+          "definition": "a tense or hostile clash between two sides"
+        }
+      ],
+      "yellow_parts": [
+        "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
       ]
     }
   ]
