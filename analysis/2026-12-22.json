@@ -1,0 +1,338 @@
+{
+  "guardian:technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns": {
+    "core_idea": "Reported cyber-attacks in Australia are up more than 70% on last year, and the government is urging people to strengthen their online security.",
+    "summary": "Australia’s cyber agency recorded 1,089 incident reports from 1 July to 21 December, up from 639 in the same period of 2025. It believes offshore criminal gangs, not hostile countries, are behind almost all of the publicly known attacks, and leaders say AI is making attacks faster and easier. People are being told to use passkeys or long pass phrases, turn on multi-factor authentication and keep devices updated. Leaders also say there is no need to stockpile goods, although some Woolworths stores still have gaps on the shelves.",
+    "blue_words": [
+      {
+        "word": "multi-factor authentication",
+        "definition": "logging in with a second proof of identity, such as a code, as well as a password"
+      },
+      {
+        "word": "national cabinet",
+        "definition": "a meeting of Australia’s prime minister and state and territory leaders"
+      },
+      {
+        "word": "communique",
+        "definition": "an official statement released after a meeting"
+      },
+      {
+        "word": "state actors",
+        "definition": "people or groups working for a country’s government"
+      },
+      {
+        "word": "syndicates",
+        "definition": "organised groups that work together, here to commit crime"
+      },
+      {
+        "word": "passkeys",
+        "definition": "a way to log in using your device, such as with a fingerprint or face scan, instead of a password"
+      },
+      {
+        "word": "shadow ministry",
+        "definition": "the opposition politicians who each follow and challenge a government minister’s area"
+      }
+    ],
+    "yellow_parts": [
+      "Cyber-attacks in Australia have surged by more than 70% compared with 2025, security agencies have warned, as Anthony Albanese urges Australians to “protect yourself online” with more complicated passwords and multi-factor authentication amid a wave of hacks and breaches.",
+      "“The use of AI by cybercriminals is contributing to the sharp rise of these incidents, making cyber-attacks faster and easier to scale,” national cabinet leaders said in a communique after the meeting, warning about scam messages, fake alerts and cloned voices.",
+      "Abigail Bradshaw, director general of the ASD, briefed leaders that her agency had received 639 cyber incident reports from 1 July to 21 December 2025; over the same period this year, it recorded 1,089, more than a 70% increase.",
+      "We assess that almost all cyber incidents in the public domain are caused by well-resourced and capable cybercriminals located in a variety of locations offshore."
+    ]
+  },
+  "guardian:world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting": {
+    "core_idea": "Kenya has told thousands of Ethiopian refugees to leave the schools they are sheltering in before classes restart in January, but many are too afraid to go home.",
+    "summary": "More than 60,000 Ethiopians fled to Kenya after fighting broke out in October between the Borana and Garre communities over land and boundaries. A Kenyan official gave those in schools 10 days to leave so the buildings can be repaired for classes by 4 January. He later said people who do not want to return could move to one of two established refugee camps elsewhere in Kenya. Families describe crowded conditions, injuries and separated children, and say they fear the fighting will start again.",
+    "blue_words": [
+      {
+        "word": "county commissioner",
+        "definition": "the official who represents Kenya’s national government in a county"
+      },
+      {
+        "word": "ethnic-federalist",
+        "definition": "based on dividing a country into self-governing regions along ethnic lines"
+      },
+      {
+        "word": "ethnolinguistic",
+        "definition": "linked to a shared ethnic background and language"
+      },
+      {
+        "word": "militia",
+        "definition": "an armed group that is not part of a regular army"
+      },
+      {
+        "word": "ceasefire",
+        "definition": "an agreement to stop fighting"
+      },
+      {
+        "word": "unaccompanied",
+        "definition": "without a parent or responsible adult"
+      },
+      {
+        "word": "borehole",
+        "definition": "a deep, narrow hole drilled to reach underground water"
+      },
+      {
+        "word": "displacement",
+        "definition": "being forced to leave your home"
+      }
+    ],
+    "yellow_parts": [
+      "Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to prepare the facilities for when classes resume in January.",
+      "More than 60,000 Ethiopians fled to neighbouring Kenya after fighting broke out between the Borana and Garre communities in southern Ethiopia in October.",
+      "About 759 unaccompanied and separated children have been identified across seven displacement locations in Kenya’s Moyale, according to the UN refugee agency.",
+      "Despite the cessation of fighting and the challenging conditions at the camp, Ethiopians at the protection sites are unwilling to return home, fearing a return of fighting."
+    ]
+  },
+  "guardian:technology/2026/dec/22/yotpo-cyber-attack-email-notice-online-shopping": {
+    "core_idea": "A hack of Yotpo, a little-known company that handles reviews and loyalty schemes for online shops, has exposed the details of millions of shoppers.",
+    "summary": "Yotpo says it learned on 10 December that someone had broken into its systems and downloaded data, which may include names, emails, phone numbers and order histories. More than 60 businesses, including Ikea and Kmart Australia, have told customers they were affected, and some shoppers say they never signed up for Yotpo’s services. Yotpo says it has contained the breach and warns people to watch for realistic scam messages. It now faces a proposed class action lawsuit in New York.",
+    "blue_words": [
+      {
+        "word": "third-party",
+        "definition": "an outside company that provides a service to another business"
+      },
+      {
+        "word": "e-commerce",
+        "definition": "buying and selling online"
+      },
+      {
+        "word": "loyalty programs",
+        "definition": "schemes that reward customers for buying again"
+      },
+      {
+        "word": "opted in",
+        "definition": "actively agreed to take part"
+      },
+      {
+        "word": "unauthorised access",
+        "definition": "getting into a system without permission"
+      },
+      {
+        "word": "class action",
+        "definition": "a lawsuit brought on behalf of a large group of people with the same complaint"
+      },
+      {
+        "word": "Plaintiff",
+        "definition": "the person who brings a lawsuit"
+      },
+      {
+        "word": "privacy commissioner",
+        "definition": "the official who oversees how organisations handle personal information"
+      }
+    ],
+    "yellow_parts": [
+      "Yotpo is an e-commerce software company that manages product reviews and customer rewards and loyalty programs for other businesses.",
+      "Yotpo said in a statement that it became aware of a cyber-attack on 10 December in which shoppers’ names, email addresses, phone numbers and order histories may have been accessed, depending on the brand.",
+      "It has urged shoppers to remain cautious, warning that scammers could use their leaked details to craft authentic-looking emails and texts messages requesting their password or payment details.",
+      "More than 60 businesses globally have told customers their data was accessed."
+    ]
+  },
+  "guardian:world/2026/dec/22/ukraine-war-briefing-kyiv-says-100-sq-km-of-frontline-territory-reclaimed-across-eastern-donbas": {
+    "core_idea": "Ukraine says it has retaken 100 sq km in the eastern Donbas region, while Russian strikes continue to hit its cities and power supply.",
+    "summary": "Ukraine’s Third Army Corps says the final stage of an operation won back ground in Donetsk and Luhansk and blocked Russia’s path to three key cities, though this could not be independently checked. Recent Russian strikes on Zaporizhzhia and nearby areas have killed six people, and attacks on energy sites caused power cuts in several regions. Zelenskyy wants more electricity imports. Nato allies have also sent anti-drone equipment to Romania after deadly strikes on ships in the Black Sea, and it should be working by January.",
+    "blue_words": [
+      {
+        "word": "Donbas",
+        "definition": "an industrial region of eastern Ukraine made up of Donetsk and Luhansk"
+      },
+      {
+        "word": "faultlines",
+        "definition": "points of deep disagreement"
+      },
+      {
+        "word": "fortress towns",
+        "definition": "heavily defended towns that help hold back an enemy"
+      },
+      {
+        "word": "separatist proxies",
+        "definition": "local groups that want to break away and fight on another country’s behalf"
+      },
+      {
+        "word": "shahed",
+        "definition": "an Iranian-designed attack drone that Russia fires at Ukraine"
+      },
+      {
+        "word": "grid operator",
+        "definition": "the organisation that runs a country’s electricity network"
+      },
+      {
+        "word": "eastern flank",
+        "definition": "the eastern edge of Nato’s territory"
+      },
+      {
+        "word": "incursions",
+        "definition": "entries into another country’s territory or airspace without permission"
+      }
+    ],
+    "yellow_parts": [
+      "Ukrainian forces retook 100 sq km (nearly 40 sq miles) in the Donetsk and Luhansk areas in the fifth and final stage of an operation code-named Vivaldi, the Third Army Corps said Monday on Telegram.",
+      "Moscow demands that Kyiv give up the territory it still holds there, while Ukraine has rejected that demand, arguing that Russia could use the territory to launch further attacks.",
+      "Russian strikes on Ukraine’s energy infrastructure on ⁠Monday caused widespread ⁠power ​cuts in several regions, prompting Zelenskyy to call for ⁠increased electricity imports.",
+      "Nato allies have deployed anti-drone equipment to Romania in recent weeks after a ⁠series of deadly drone strikes on merchant vessels in or near its territorial waters in the Black ⁠Sea, a government source told Reuters."
+    ]
+  },
+  "guardian:technology/2026/dec/22/ai-britain-public-finances-2036": {
+    "core_idea": "A thinktank warns that, in the worst case, AI could cost Britain £110bn a year in lost public income by 2036-37.",
+    "summary": "The IPPR modelled three scenarios for how AI could affect the UK’s finances. In the worst one, workers lose jobs and spend less, while profits flow to overseas companies that are taxed abroad. In the best one, few jobs are replaced, the economy grows and tax income rises. The thinktank says the tax system needs a redesign and suggests ideas such as a tax on money spent buying AI models and a robot tax.",
+    "blue_words": [
+      {
+        "word": "thinktank",
+        "definition": "an organisation that researches issues and suggests policies"
+      },
+      {
+        "word": "tax receipts",
+        "definition": "the money a government collects from taxes"
+      },
+      {
+        "word": "gross domestic production",
+        "definition": "the total value of everything a country produces, also called GDP"
+      },
+      {
+        "word": "Whitehall",
+        "definition": "the UK government’s central departments"
+      },
+      {
+        "word": "productivity",
+        "definition": "how much work is produced for the time and effort put in"
+      },
+      {
+        "word": "national insurance",
+        "definition": "a UK tax on earnings that helps pay for benefits and the state pension"
+      },
+      {
+        "word": "dividends",
+        "definition": "shares of a company’s profit paid to its owners"
+      },
+      {
+        "word": "token tax",
+        "definition": "a proposed tax on the money spent buying AI models"
+      }
+    ],
+    "yellow_parts": [
+      "The double hit from lower consumer spending and a drop in tax revenues could result in a 3% hit to economic activity and a £110bn a year loss in income at today’s prices, according to the worst of three scenarios that the IPPR modelled.",
+      "Jung said the UK needed to redesign its tax system to make sure the gains from AI were captured rather than letting them escape to other jurisdictions.",
+      "Under the most optimistic scenario, only a few jobs are replaced by AI and productivity is enhanced, boosting economic growth.",
+      "Britain could lose out on both the taxes paid on workers’ wages and the taxes paid on the profits generated by the technology that replaces them."
+    ]
+  },
+  "guardian:uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival": {
+    "core_idea": "Inspectors had closed two other rides at a Glasgow funfair the day before an accident on a third ride badly injured a woman.",
+    "summary": "Three people, including a nine-year-old girl, were hurt on Friday when part of the Jumpin’ Frog ride reportedly overturned at the Irn-Bru Carnival. A 44-year-old woman has injuries described as life-threatening. The safety regulator had shut two different rides after a routine check on Thursday, and is now investigating the cause. The carnival will not reopen this winter, and ticket holders will get a full refund.",
+    "blue_words": [
+      {
+        "word": "Health and Safety Executive",
+        "definition": "the UK regulator for safety at work and in public activities like fairground rides"
+      },
+      {
+        "word": "life-threatening",
+        "definition": "so serious that the person could die"
+      },
+      {
+        "word": "routine inspection",
+        "definition": "a regular, planned safety check"
+      },
+      {
+        "word": "regulator",
+        "definition": "an official body that makes sure rules are followed"
+      },
+      {
+        "word": "CCTV",
+        "definition": "security cameras that record what happens in a place"
+      },
+      {
+        "word": "speculation",
+        "definition": "guessing about what happened without knowing the facts"
+      }
+    ],
+    "yellow_parts": [
+      "Safety inspectors shut down two rides at a funfair in Glasgow the day before a serious accident on a third ride left a woman with life-threatening injuries.",
+      "The Health and Safety Executive (HSE) confirmed that a routine inspection of the rides had taken place the day before the accident on the Jumpin’ Frog and had resulted in two other rides – Lifting Cyclone Twist and XS Miami – being closed, after concerns were identified.",
+      "On Monday the HSE said it had launched an investigation into the accident, which happened when part of the ride reportedly overturned and a carriage fell on those who had been in it.",
+      "The carnival was evacuated and organisers at the Scottish Event Campus said it would not reopen this winter."
+    ]
+  },
+  "bbc:ckq66r34m9z0o": {
+    "core_idea": "The US Congress has passed limits on exporting AI chips, and the European Commission has criticised the move.",
+    "summary": "The US Congress passed restrictions on AI chip exports in the wake of a scandal involving Nvidia. The European Commission says the bill goes against shared goals on economic security. Only a short excerpt of this story is available, so the details of the bill are not covered here.",
+    "blue_words": [
+      {
+        "word": "European Commission",
+        "definition": "the body that runs the European Union day to day and proposes its laws"
+      },
+      {
+        "word": "bill",
+        "definition": "a proposed law that politicians debate and vote on"
+      },
+      {
+        "word": "economic security",
+        "definition": "protecting a country’s economy and key supplies from threats"
+      }
+    ],
+    "yellow_parts": [
+      "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\"."
+    ]
+  },
+  "bbc:ck5yypl4ydgro": {
+    "core_idea": "Philip Young has been sentenced to life, with at least 25 years in prison, for drugging and raping his ex-wife, Joanne Young.",
+    "summary": "Philip Young was given a life sentence with a minimum term of 25 years. Four other men were also jailed for their involvement. The judge called Joanne Young a “hero of our time”.",
+    "blue_words": [
+      {
+        "word": "minimum 25-year term",
+        "definition": "the shortest time he must spend in prison before release can be considered"
+      },
+      {
+        "word": "handed",
+        "definition": "given, here as a sentence by a judge"
+      },
+      {
+        "word": "involvement",
+        "definition": "taking part in something"
+      }
+    ],
+    "yellow_parts": [
+      "Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement."
+    ]
+  },
+  "bbc:cw1mm0y3rk24o": {
+    "core_idea": "Some parts of England are using less qualified staff, instead of health visitors, for routine baby checks, the BBC has found.",
+    "summary": "BBC analysis found that some areas of England are not using health visitors for vital baby checks on a huge scale. Less qualified staff are carrying them out instead. Only a short excerpt of this story is available, so it does not say which areas are affected.",
+    "blue_words": [
+      {
+        "word": "health visitors",
+        "definition": "trained nurses or midwives who support families with babies and young children"
+      },
+      {
+        "word": "vital checks",
+        "definition": "important health and development reviews, here for babies"
+      },
+      {
+        "word": "on a huge scale",
+        "definition": "to a very large extent"
+      }
+    ],
+    "yellow_parts": [
+      "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found."
+    ]
+  },
+  "bbc:c5y44dn09g93o": {
+    "core_idea": "More than 100 scientists have asked the UK home secretary to rethink immigration changes they say threaten the future of science in the country.",
+    "summary": "More than 100 scientists have written to the home secretary, Mahmood, about planned changes to Indefinite Leave to Remain. They warn that the new rules threaten the future of UK science and want her to reconsider. Only a short excerpt of this story is available, so the details of the changes are not covered here.",
+    "blue_words": [
+      {
+        "word": "home secretary",
+        "definition": "the UK minister in charge of immigration, policing and security"
+      },
+      {
+        "word": "Indefinite Leave to Remain",
+        "definition": "permission to live and work in the UK with no time limit"
+      },
+      {
+        "word": "reconsider",
+        "definition": "think again about a decision"
+      }
+    ],
+    "yellow_parts": [
+      "More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain."
+    ]
+  }
+}
