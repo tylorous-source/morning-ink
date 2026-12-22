@@ -1,0 +1,627 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T05:41:52Z",
+  "model": "Claude (Morning Ink nightly task)",
+  "articles": [
+    {
+      "id": "guardian:technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "Technology",
+      "title": "‘Protect yourself online’ Albanese warns after Australia records 70% rise in cyber-attacks",
+      "byline": "Josh Butler and Josh Taylor",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
+      "image_url": "https://media.guim.co.uk/e46f4e923f7df17a61788ceafb7ed7ec3763d14a/211_0_5000_4000/500.jpg",
+      "published_at": "2026-12-22T05:04:43Z",
+      "full_text": true,
+      "paragraphs": [
+        "Cyber-attacks in Australia have surged by more than 70% compared with 2025, security agencies have warned, as Anthony Albanese urges Australians to “protect yourself online” with more complicated passwords and multi-factor authentication amid a wave of hacks and breaches.",
+        "The Australian Signals Directorate (ASD) believes it is criminal syndicates, rather than hostile nations, behind the recent spate of incidents. Following a meeting with state premiers for national cabinet on Tuesday, the prime minister again stressed Australians didn’t need to stockpile goods or buy more than they needed, but said people should think more carefully about their cybersecurity.",
+        "“The use of AI by cybercriminals is contributing to the sharp rise of these incidents, making cyber-attacks faster and easier to scale,” national cabinet leaders said in a communique after the meeting, warning about scam messages, fake alerts and cloned voices.",
+        "Businesses have also been urged to boost their cybersecurity, with the Australian Chamber of Commerce and Industry (ACCI) and the Business Council of Australia (BCA) urging companies to protect themselves and customers.",
+        "Abigail Bradshaw, director general of the ASD, briefed leaders that her agency had received 639 cyber incident reports from 1 July to 21 December 2025; over the same period this year, it recorded 1,089, more than a 70% increase.",
+        "“Most attacks have involved data theft, while some have disrupted core services,” the national cabinet communique said.",
+        "Related: Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+        "While the public has been made aware of at least 60 businesses and a number of government agencies being hit with cyber-attacks in the past few weeks, the communique reveals for the first time the sheer scale of attacks on Australian businesses in recent months.",
+        "In October, before the current wave of attacks, the ASD warned it was receiving a report of a cyber-attack every six minutes. The availability of AI tools to be able to exploit software vulnerabilities quicker than before meant exploitation time frames would significantly narrow, the agency warned at the time.",
+        "Bradshaw said that while some cyber-attacks in Europe had been attributed to state actors, ASD was “making progress” on Australian investigations which were not showing the same signs.",
+        "“We assess that almost all cyber incidents in the public domain are caused by well-resourced and capable cybercriminals located in a variety of locations offshore. We do not believe that the increase in attacks is part of a deliberate strategy to target Australia,” she told a press conference alongside Albanese.",
+        "“We have information which suggests that they are connected with criminal syndicates, not state-based actors.”",
+        "Two further hacks were revealed on Tuesday, with JB Hi-Fi telling customers their data was caught up in a third-party breach. State Trustees Victoria, a government agency responsible for wills, powers of attorney and deceased estate administration, told clients their personal data had been accessed.",
+        "While individual consumers can do little about breaches of large online databases, national cabinet and Albanese said Australians should do what they can to “protect yourself online”, issuing a set of recommendations including:",
+        "Set up passkeys or long, unique pass phrases, and turn on multi-factor authentication, keep your devices and software updated and back up important files and settings.",
+        "Keep up to date: follow official advice from government agencies and service providers.",
+        "Know where to get reliable information: visit cyber.gov.au, actnowstaysecure.gov.au, and Scamwatch for advice on staying secure and reporting concerns.",
+        "Opposition leader, Angus Taylor, on Tuesday announced a shadow ministry reshuffle, with key appointments related to AI and cyber issues. Andrew Hastie will move to spokesperson for home affairs and cybersecurity, Aaron Violi will be promoted to industry, science and AI, and Simon Kennedy will become assistant minister for cyber.",
+        "Taylor criticised Albanese’s response to the cybersecurity crisis, raising concern about critical infrastructure and systems.",
+        "“There is reason to be concerned about the integrity of our payment system, of our energy system, our telecommunications systems, and, of course, those empty shelves in the supermarkets are a reminder of a government that has been absolutely asleep at the wheel,” he claimed.",
+        "“This government has been moving at a snail’s pace when it comes to cybersecurity and AI.”",
+        "Albanese told a press conference that supplies at Woolworths – which suffered a major breach, forcing key digital services and online shopping offline – had “stabilised nationally and reliability has improved”, but that some stores and products “continue to experience gaps.”",
+        "Related: What is Yotpo? The third-party company in so many cyber-attack email notices",
+        "“My message to Australians is, shop as you normally would, buy what you need, and treat retail workers, importantly, with respect,” he said.",
+        "Albanese said governments were working “seamlessly” and “around the clock” on easing supply issues, including relaxing delivery curfews, boosting freight capacity, and allowing supermarkets to share information and coordinate supplies.",
+        "Asked why the government had not moved faster to legislate AI protections, as proposed by former minister Ed Husic, Albanese said the technology was “developing week by week, hour by hour”.",
+        "“We are engaging in AI. I met with the major US organisations just a week ago. And they’re cooperating very much with our agencies.”",
+        "Business groups were briefed today by the home affairs and cybersecurity minister, Tony Burke. The ACCI CEO, Andrew McKellar, said afterwards that businesses – especially those on reducing staff over Christmas – should install updates and turn on multi-factor authentication.",
+        "ACCI and the BCA warned particularly about smaller businesses which may not have dedicated cybersecurity staff.",
+        "Additional reporting by Luca Ittimani"
+      ],
+      "core_idea": "Reported cyber-attacks in Australia are up more than 70% on last year, and the government is urging people to strengthen their online security.",
+      "summary": "Australia’s cyber agency recorded 1,089 incident reports from 1 July to 21 December, up from 639 in the same period of 2025. It believes offshore criminal gangs, not hostile countries, are behind almost all of the publicly known attacks, and leaders say AI is making attacks faster and easier. People are being told to use passkeys or long pass phrases, turn on multi-factor authentication and keep devices updated. Leaders also say there is no need to stockpile goods, although some Woolworths stores still have gaps on the shelves.",
+      "reading_minutes": 4,
+      "blue_words": [
+        {
+          "word": "multi-factor authentication",
+          "definition": "logging in with a second proof of identity, such as a code, as well as a password"
+        },
+        {
+          "word": "national cabinet",
+          "definition": "a meeting of Australia’s prime minister and state and territory leaders"
+        },
+        {
+          "word": "communique",
+          "definition": "an official statement released after a meeting"
+        },
+        {
+          "word": "state actors",
+          "definition": "people or groups working for a country’s government"
+        },
+        {
+          "word": "syndicates",
+          "definition": "organised groups that work together, here to commit crime"
+        },
+        {
+          "word": "passkeys",
+          "definition": "a way to log in using your device, such as with a fingerprint or face scan, instead of a password"
+        },
+        {
+          "word": "shadow ministry",
+          "definition": "the opposition politicians who each follow and challenge a government minister’s area"
+        }
+      ],
+      "yellow_parts": [
+        "Cyber-attacks in Australia have surged by more than 70% compared with 2025, security agencies have warned, as Anthony Albanese urges Australians to “protect yourself online” with more complicated passwords and multi-factor authentication amid a wave of hacks and breaches.",
+        "“The use of AI by cybercriminals is contributing to the sharp rise of these incidents, making cyber-attacks faster and easier to scale,” national cabinet leaders said in a communique after the meeting, warning about scam messages, fake alerts and cloned voices.",
+        "Abigail Bradshaw, director general of the ASD, briefed leaders that her agency had received 639 cyber incident reports from 1 July to 21 December 2025; over the same period this year, it recorded 1,089, more than a 70% increase.",
+        "We assess that almost all cyber incidents in the public domain are caused by well-resourced and capable cybercriminals located in a variety of locations offshore."
+      ]
+    },
+    {
+      "id": "guardian:world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "World news",
+      "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
+      "byline": "Jacob Walter in Moyale and Carlos Mureithi in Nairobi",
+      "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+      "image_url": "https://media.guim.co.uk/e77fdde0ff70594dc5f265b57fab34951ac66471/369_0_3500_2800/500.jpg",
+      "published_at": "2026-12-22T05:00:56Z",
+      "full_text": true,
+      "paragraphs": [
+        "Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to prepare the facilities for when classes resume in January.",
+        "At a press briefing in Moyale town in Kenya last week, Stanley Kamande, the county commissioner for Marsabit, said the government had given the refugees 10 days to return home “so that we can do renovation and learners can resume study by 4 January”.",
+        "He said humanitarian agencies would continue assisting refugees who were integrated into the local community.",
+        "Later, he told the Guardian that displaced people in camps in the town had been allowed to return to Ethiopia voluntarily by the end of this year, and that those unwilling to do so would be offered the option of relocating to one of two established refugee camps in other parts of Kenya.",
+        "More than 60,000 Ethiopians fled to neighbouring Kenya after fighting broke out between the Borana and Garre communities in southern Ethiopia in October. Some are sheltering in seven protection sites, including schools.",
+        "The clashes are rooted in a longstanding boundary and resource dispute between the Borana and Garre communities, which live in the Oromia and Somali regions of southern Ethiopia respectively. They stem from unresolved ethnic-federalist boundaries set by the 1995 constitution tying administrative control to ethnolinguistic identity and creating competing claims to grazing land, water and pasture.",
+        "Clashes erupted on 18 October after the Somali regional state opened an administration office in a disputed part of Moyale town in Ethiopia – one half of it is administered by the Oromia region and the other by the Somali region – and raised its regional flag.",
+        "Police from the Somali regional state engaged in a gunfight with Oromo militia. A 13-year-old Oromo girl, Diqqoo Jaataan Aagaa, was killed, leading to the involvement of the Ethiopian military.",
+        "The fighting resumed on 22 October, reignited by an alleged assassination attempt two days earlier against Galma Korophicha, the mayor of the Oromia side of Moyale town, which straddles the Kenya-Ethiopia border.",
+        "Armed clashes expanded to different areas involving Somali and Oromia regional police and Oromo and Somali militias. A ceasefire was reported on 17 November but failed to hold. Another was announced on 23 November.",
+        "The fighting and displacement have taken a huge toll on children. About 759 unaccompanied and separated children have been identified across seven displacement locations in Kenya’s Moyale, according to the UN refugee agency.",
+        "Hirpa Jillo, 10, is sheltering at the Odda Christian missionary school (OCMS), one of the protection sites. When gunfire intensified in October in her family’s neighbourhood, they tried to run for their lives and her father, Boru Jillo, was shot in the ankle. Her mother, sister and brother fled while she hid behind their house.",
+        "A neighbour took Hirpa and her father on a motorbike to Moyale sub-county referral hospital on the Kenyan side, where the bullet was removed from the father. He was later transferred to OCMS.",
+        "Hirpa is caring for her father, staying beside him because he has difficulty walking and alerting food distributors so they do not skip him during mealtimes.",
+        "Throughout everything, she has thought about the safety of her mother and siblings and whether she will see them again. “I am worried about the fate of my mother, sister and brother,” she said.",
+        "Her father said: “Hirpa is now all I have. I feel so bad about her being subjected to the dehumanising conditions at the camp because of a war she completely knows nothing about.”",
+        "Hirpa’s experience is part of a wider emergency in which children are not only losing the security of their homes and schools but are also taking on responsibilities that would ordinarily fall to adults.",
+        "Children who would usually spend their days learning and playing now find themselves navigating crowded accommodation and the demands of family survival. Others help mothers care for younger children in circumstances where even basic household necessities are hard to obtain.",
+        "In a hot and stuffy dormitory at the OCMS, seven-year-old Adho Galm helped her mother bathe her four-month-old sister, Tume. With no basin available, Adho fetched water from a tap using a bottle and sprinkled it on Tume’s head as her mother washed her with soap.",
+        "The burden of keeping families together and meeting children’s needs falls heavily on women, many of whom have arrived in Kenya injured, with young children and few resources.",
+        "Habiba Denge, 30, from the Boji administrative division in Oromia, sustained two bullet wounds to her left leg as she was drawing water from a borehole. “I bled profusely,” she said.",
+        "Her husband and relatives rushed her across the border to Moyale sub-county referral hospital where she had the bullets removed and wounds treated.",
+        "At the OCMS, Denge depends on food provided to displaced families and is finding it difficult to adjust to the meals, which she said made it hard for her to produce milk for her eight-month-old child. “We are struggling to cope with the situation here at the camp,” she said.",
+        "Guyatu Orba, 30, from Malkamari settlement in Oromia, faces similar challenges. She fled to Kenya with an eight-month-old baby and two other children.",
+        "“I cannot tell where I got the stamina to run with three children in an attempt to escape amid the hellfire of bullets that rained in our neighbourhoods,” Guyatu said.",
+        "She said it was hard to sleep in the school because it was crowded and wondered long her family would remain there.",
+        "In addition to the cross-border displacement, the clashes led to the displacement of hundreds of thousands of people within Ethiopia, nine deaths and 27 injuries in Kenya from stray bullets, and an unknown number of casualties in Ethiopia.",
+        "Allison Huggins, of the humanitarian organisation Prosper Global, which is responding to the crisis on both sides of the border, said: “Many families we have spoken to are grieving while having to deal with the very immediate challenges of finding food, water and somewhere to sleep.”",
+        "Despite the cessation of fighting and the challenging conditions at the camp, Ethiopians at the protection sites are unwilling to return home, fearing a return of fighting.",
+        "“We would rather starve here at the refugee camp and continue surviving under these pathetic situations than go back to die by bullet at home,” said Denge."
+      ],
+      "core_idea": "Kenya has told thousands of Ethiopian refugees to leave the schools they are sheltering in before classes restart in January, but many are too afraid to go home.",
+      "summary": "More than 60,000 Ethiopians fled to Kenya after fighting broke out in October between the Borana and Garre communities over land and boundaries. A Kenyan official gave those in schools 10 days to leave so the buildings can be repaired for classes by 4 January. He later said people who do not want to return could move to one of two established refugee camps elsewhere in Kenya. Families describe crowded conditions, injuries and separated children, and say they fear the fighting will start again.",
+      "reading_minutes": 5,
+      "blue_words": [
+        {
+          "word": "county commissioner",
+          "definition": "the official who represents Kenya’s national government in a county"
+        },
+        {
+          "word": "ethnic-federalist",
+          "definition": "based on dividing a country into self-governing regions along ethnic lines"
+        },
+        {
+          "word": "ethnolinguistic",
+          "definition": "linked to a shared ethnic background and language"
+        },
+        {
+          "word": "militia",
+          "definition": "an armed group that is not part of a regular army"
+        },
+        {
+          "word": "ceasefire",
+          "definition": "an agreement to stop fighting"
+        },
+        {
+          "word": "unaccompanied",
+          "definition": "without a parent or responsible adult"
+        },
+        {
+          "word": "borehole",
+          "definition": "a deep, narrow hole drilled to reach underground water"
+        },
+        {
+          "word": "displacement",
+          "definition": "being forced to leave your home"
+        }
+      ],
+      "yellow_parts": [
+        "Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to prepare the facilities for when classes resume in January.",
+        "More than 60,000 Ethiopians fled to neighbouring Kenya after fighting broke out between the Borana and Garre communities in southern Ethiopia in October.",
+        "About 759 unaccompanied and separated children have been identified across seven displacement locations in Kenya’s Moyale, according to the UN refugee agency.",
+        "Despite the cessation of fighting and the challenging conditions at the camp, Ethiopians at the protection sites are unwilling to return home, fearing a return of fighting."
+      ]
+    },
+    {
+      "id": "guardian:technology/2026/dec/22/yotpo-cyber-attack-email-notice-online-shopping",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "Technology",
+      "title": "What is Yotpo? The third-party company in so many cyber-attack email notices ",
+      "byline": "Luca Ittimani and Stephanie Convery",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/yotpo-cyber-attack-email-notice-online-shopping",
+      "image_url": "https://media.guim.co.uk/fcc2571d25b03ef10c1b3955d0d4e6fa844589ee/341_0_5303_4242/500.jpg",
+      "published_at": "2026-12-22T03:39:08Z",
+      "full_text": true,
+      "paragraphs": [
+        "Millions of online shoppers have been caught up in a data breach involving Yotpo, a software platform many had “never heard of”.",
+        "Ikea, Liverpool FC and Kmart Australia are among thousands of companies worldwide that use the third-party platform and allow it to store customer data.",
+        "An alleged hacker accessed Yotpo’s records containing customer information from multiple companies, including details of some shoppers who said they never explicitly opted in to its services.",
+        "So what is Yotpo and what was accessed?",
+        "Yotpo is an e-commerce software company that manages product reviews and customer rewards and loyalty programs for other businesses.",
+        "When a customer receives an email asking them to rate a product they have bought or offering loyalty points in return for a review, Yotpo often runs the software behind the scenes.",
+        "Related: Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+        "Some online stores integrate the platform into their checkout systems, sharing customer information at the point of purchase. Others use it only for review and rating systems.",
+        "It was founded in Israel in 2011 and is now headquartered in New York, with offices in Sydney, London, Toronto and Sofia.",
+        "In a 2011 post on Twitter (now known as X), the company said its name was an acronymfor “Your Opinion The Public Opinion.”",
+        "Yotpo’s co-founder, Tomer Tagrin, has said he set it up after being misled by fake reviews online.",
+        "Yotpo said in a statement that it became aware of a cyber-attack on 10 December in which shoppers’ names, email addresses, phone numbers and order histories may have been accessed, depending on the brand.",
+        "Affected businesses subsequently notified customers. Some said postal addresses may also have been accessed, while others said passwords and payment details were not affected.",
+        "“Based on our investigation to date, supported by external cybersecurity experts, we have determined that a third party obtained unauthorised access to certain internal data systems and downloaded data from them,” Yotpo’s statement said.",
+        "Yotpo said it had shut down the access point, contained the breach and boosted its security.",
+        "It has urged shoppers to remain cautious, warning that scammers could use their leaked details to craft authentic-looking emails and texts messages requesting their password or payment details.",
+        "Yotpo says it is used by more than 35,000 companies across 100 countries. It has not confirmed whether any clients escaped the hack.",
+        "More than 60 businesses globally have told customers their data was accessed.",
+        "Ikea, one of the largest businesses to notify customers, uses Yotpo only for product reviews. Other companies store far more data on Yotpo. Kmart Australia told customers it had stored names, emails and order history.",
+        "Japanese computer supplier Dospara said the email addresses of 900,000 customershad been accessed, including information from orders dating back to 2015. Alex Brecher, owner of the Netrition health and wellness brands, said in a post on X that data belonging to 1,125,000 customers had been affected.",
+        "Businesses have told customers that Yotpo stored their details to provide loyalty program and product review services.",
+        "Some shoppers who said they never used the loyalty or review functions were nonetheless told their details were accessed.",
+        "Sign up for the Breaking News Australia email",
+        "Australian retailer Industrie told a customer in an email seen by the Guardianthat Yotpo received their information even if they had not reviewed a product because the business collected it to send automated review requests.",
+        "Other businesses said they stopped using Yotpo years ago, raising questions over why the platform had not deleted customers’ personal information. Long-term data storage is common around the world despite privacy concerns.",
+        "Australia’s privacy commissioner has repeatedly warned businesses that third-party providers can be a “weak spot” in data protection for nearly three years.",
+        "A similar provider to Yotpo, called Bazaarvoice, had faced its own hack weeks earlier.",
+        "On Tuesday, JB Hi-Fi wrote to customers to inform them of “a cybersecurity incident experienced by Bazaarvoice, a third-party platform used by JB Hi-Fi and other Australian retailers to collect and display product reviews”.",
+        "“Bazaarvoice have advised us that between 15 and 22 October 2026, an unauthorised third party gained access to customer data held within its platform, including some JB Hi-Fi customer information,” the email said.",
+        "Yotpo now faces a proposed class action lawsuit filed by plaintiff Elizabeth Chen in the US District Court for the Southern District of New York on Thursday.",
+        "“Most online shoppers have never heard of Yotpo,” Chen’s court filing reads.",
+        "“Plaintiff [Chen] had no relationship with Yotpo, never agreed to Yotpo’s storage of her data, and had no way to protect information that Yotpo held in its own systems.”",
+        "Yotpo was contacted for comment.",
+        "Related: Your personal information has been stolen in a cyber-attack. Can you sue?",
+        "Some businesses have been highly critical of Yotpo, with Irish retailer Brown Thomas among those saying it would stop using the service after the incident.",
+        "Others that had already ceased using Yotpo have demanded it delete their customers’ data, such as Australian skincare brand Go-To, which summed up a growing mood amid the hundreds of hacks sweeping the globe.",
+        "“First, an apology for yet another email in your inbox about a data breach,” the email read. “It’s been a rough week, and we’re sorry to be adding to it, (and even sorrier to be part of it.)”",
+        "Others have defended their decision to use Yotpo. Kathmandu owner KMD shared purchase information with Yotpo but does not explicitly mention the company in its privacy policy, which only notes it can share information with unnamed “third parties”.",
+        "KMD’s privacy team was asked about this decision, in messages seen by Guardian Australia from a customer who asked to remain anonymous.",
+        "They responded: “As Yotpo acts on our behalf in providing [a review] service, separate customer consent is not required as it is not considered a disclosure of personal information and therefore does not need to be detailed in our privacy statement.”",
+        "When that shopper asked which specifically of their own personal details were accessed, KMD said they would have to pay extra to confirm.",
+        "After the Guardian contacted KMD for comment, the company told the customer it was awaiting Yotpo’s confirmation about which details had been accessed and it would provide that information free of charge once it received a response. KMD apologised for the delay and said the payment request was an error."
+      ],
+      "core_idea": "A hack of Yotpo, a little-known company that handles reviews and loyalty schemes for online shops, has exposed the details of millions of shoppers.",
+      "summary": "Yotpo says it learned on 10 December that someone had broken into its systems and downloaded data, which may include names, emails, phone numbers and order histories. More than 60 businesses, including Ikea and Kmart Australia, have told customers they were affected, and some shoppers say they never signed up for Yotpo’s services. Yotpo says it has contained the breach and warns people to watch for realistic scam messages. It now faces a proposed class action lawsuit in New York.",
+      "reading_minutes": 5,
+      "blue_words": [
+        {
+          "word": "third-party",
+          "definition": "an outside company that provides a service to another business"
+        },
+        {
+          "word": "e-commerce",
+          "definition": "buying and selling online"
+        },
+        {
+          "word": "loyalty programs",
+          "definition": "schemes that reward customers for buying again"
+        },
+        {
+          "word": "opted in",
+          "definition": "actively agreed to take part"
+        },
+        {
+          "word": "unauthorised access",
+          "definition": "getting into a system without permission"
+        },
+        {
+          "word": "class action",
+          "definition": "a lawsuit brought on behalf of a large group of people with the same complaint"
+        },
+        {
+          "word": "Plaintiff",
+          "definition": "the person who brings a lawsuit"
+        },
+        {
+          "word": "privacy commissioner",
+          "definition": "the official who oversees how organisations handle personal information"
+        }
+      ],
+      "yellow_parts": [
+        "Yotpo is an e-commerce software company that manages product reviews and customer rewards and loyalty programs for other businesses.",
+        "Yotpo said in a statement that it became aware of a cyber-attack on 10 December in which shoppers’ names, email addresses, phone numbers and order histories may have been accessed, depending on the brand.",
+        "It has urged shoppers to remain cautious, warning that scammers could use their leaked details to craft authentic-looking emails and texts messages requesting their password or payment details.",
+        "More than 60 businesses globally have told customers their data was accessed."
+      ]
+    },
+    {
+      "id": "guardian:world/2026/dec/22/ukraine-war-briefing-kyiv-says-100-sq-km-of-frontline-territory-reclaimed-across-eastern-donbas",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "World news",
+      "title": "Ukraine war briefing: Kyiv says 100 sq km of frontline territory reclaimed across eastern Donbas",
+      "byline": "Guardian staff and agencies",
+      "url": "https://www.theguardian.com/world/2026/dec/22/ukraine-war-briefing-kyiv-says-100-sq-km-of-frontline-territory-reclaimed-across-eastern-donbas",
+      "image_url": "https://media.guim.co.uk/b6552c6a62db55ca997837ae6b2a919dc761f772/559_0_5767_4616/500.jpg",
+      "published_at": "2026-12-22T00:48:33Z",
+      "full_text": true,
+      "paragraphs": [
+        "Ukraine has said its soldiers have regained more ground across its eastern Donbas region, one of the defining faultlines of peace talks with Russia. Ukrainian forces retook 100 sq km (nearly 40 sq miles) in the Donetsk and Luhansk areas in the fifth and final stage of an operation code-named Vivaldi, the Third Army Corps said Monday on Telegram. The claim couldn’t be independently verified. In a video, the unit’s commander, brigadier general Andrii Biletskyi, said the operation’s crowning achievement was blocking Russia’s path to the cities of Sloviansk, Kramatorsk and Druzhkivka, fortress towns near the war’s eastern frontline that are subject to sustained Russian attacks.",
+        "Biletskyi said that the operation had reclaimed 400 sq km of Ukrainian land in total. He said that the fight for the Donbas – a region made up of Ukraine’s eastern industrial heartland that Russian president Vladimir Putin has long coveted – “will decide the fate of this war.” Putin’s drive to dominate the region dates back to 2014 when Moscow armed and financed separatist proxies and sent covert troops across the border. That campaign escalated into the full-scale invasion of 2022, when Russian forces seized much of the region outright. Moscow demands that Kyiv give up the territory it still holds there, while Ukraine has rejected that demand, arguing that Russia could use the territory to launch further attacks.",
+        "The toll from recent Russian strikes on the south-eastern city of Zaporizhzhia and surrounding areas has risen to six, with 17 others wounded, Ivan Fedorov, co-chair of the regional defence council, said on Monday. Zaporizhzhia regional governor, Mykhailo Semikin, told Ukrainian media that Russia is seeking to paralyze the city by striking bridges, residential areas, transport and energy infrastructure. Mobile network services were also partially ​knocked out after the attacks, Semikin said.",
+        "Ukrainian president Volodymyr Zelenskyy called the situation in the city “extremely difficult”. “The number of Russian ‘shahed’ and aerial bomb strikes against Zaporizhzhia has increased severalfold,” he said on X, referring to an Iranian-designed drone that Russia regularly fires. Ukrainian authorities were working to strengthen the city’s air defences, he said.",
+        "Russian strikes on Ukraine’s energy infrastructure on ⁠Monday caused widespread ⁠power ​cuts in several regions, prompting Zelenskyy to call for ⁠increased electricity imports. Residents in the northern Sumy and western Ternopil regions were ⁠facing widespread power outages, the state ​grid operator Ukrenergo said ‌on Telegram. “We ‌need to speed up all the necessary ‌steps to increase the volume of electricity transmitted to the central and eastern regions,” Zelenskyy said on X.",
+        "Nato allies have deployed anti-drone equipment to Romania in recent weeks after a ⁠series of deadly drone strikes on merchant vessels in or near its territorial waters in the Black ⁠Sea, a government source told Reuters. Three ships were struck on Friday by air drones launched by Russia from the Crimean peninsula, Romanian president Nicusor Dan said, the latest in a series of strikes off the coasts of Nato members Romania and Bulgaria ⁠that have left dozens of sailors dead or missing since October ​and tested the bloc’s eastern flank. Romania, which shares a ‌614km (381 mile) border with Ukraine, has repeatedly reported Russian drone incursions into its airspace and started shooting down drones over its territory earlier this year. It has shot down at least seven. The source said Nato allies have sent drone jamming and interception equipment to Romania over the past two weeks, and that they will become operational by January. They ⁠declined to offer more detail. “We have clear messages from Allies: ​tell us what ​else you need,” the source ​said."
+      ],
+      "core_idea": "Ukraine says it has retaken 100 sq km in the eastern Donbas region, while Russian strikes continue to hit its cities and power supply.",
+      "summary": "Ukraine’s Third Army Corps says the final stage of an operation won back ground in Donetsk and Luhansk and blocked Russia’s path to three key cities, though this could not be independently checked. Recent Russian strikes on Zaporizhzhia and nearby areas have killed six people, and attacks on energy sites caused power cuts in several regions. Zelenskyy wants more electricity imports. Nato allies have also sent anti-drone equipment to Romania after deadly strikes on ships in the Black Sea, and it should be working by January.",
+      "reading_minutes": 3,
+      "blue_words": [
+        {
+          "word": "Donbas",
+          "definition": "an industrial region of eastern Ukraine made up of Donetsk and Luhansk"
+        },
+        {
+          "word": "faultlines",
+          "definition": "points of deep disagreement"
+        },
+        {
+          "word": "fortress towns",
+          "definition": "heavily defended towns that help hold back an enemy"
+        },
+        {
+          "word": "separatist proxies",
+          "definition": "local groups that want to break away and fight on another country’s behalf"
+        },
+        {
+          "word": "shahed",
+          "definition": "an Iranian-designed attack drone that Russia fires at Ukraine"
+        },
+        {
+          "word": "grid operator",
+          "definition": "the organisation that runs a country’s electricity network"
+        },
+        {
+          "word": "eastern flank",
+          "definition": "the eastern edge of Nato’s territory"
+        },
+        {
+          "word": "incursions",
+          "definition": "entries into another country’s territory or airspace without permission"
+        }
+      ],
+      "yellow_parts": [
+        "Ukrainian forces retook 100 sq km (nearly 40 sq miles) in the Donetsk and Luhansk areas in the fifth and final stage of an operation code-named Vivaldi, the Third Army Corps said Monday on Telegram.",
+        "Moscow demands that Kyiv give up the territory it still holds there, while Ukraine has rejected that demand, arguing that Russia could use the territory to launch further attacks.",
+        "Russian strikes on Ukraine’s energy infrastructure on ⁠Monday caused widespread ⁠power ​cuts in several regions, prompting Zelenskyy to call for ⁠increased electricity imports.",
+        "Nato allies have deployed anti-drone equipment to Romania in recent weeks after a ⁠series of deadly drone strikes on merchant vessels in or near its territorial waters in the Black ⁠Sea, a government source told Reuters."
+      ]
+    },
+    {
+      "id": "guardian:technology/2026/dec/22/ai-britain-public-finances-2036",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "Technology",
+      "title": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
+      "byline": "Phillip Inman",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
+      "image_url": "https://media.guim.co.uk/1818a93a6cfdddd975267b9942aa8146908d511c/455_0_4560_3647/500.jpg",
+      "published_at": "2026-12-22T00:01:48Z",
+      "full_text": true,
+      "paragraphs": [
+        "The widespread use of artificial intelligence could “blow a £110bn hole” in Britain’s public finances by 2036-37, according to a study that illustrates the potential impact of the technology on tax revenues.",
+        "In a warning to ministers, the Institute for Public Policy Research (IPPR) said that in a worst-case scenario, AI companies based in the US could extract hundreds of millions of pounds in fees and charges from UK businesses without paying tax.",
+        "AI software could also displace thousands of workers, leading to higher unemployment and a reduction in household spending. Income tax receipts and VAT would be driven lower, the thinktank said.",
+        "The double hit from lower consumer spending and a drop in tax revenues could result in a 3% hit to economic activity and a £110bn a year loss in income at today’s prices, according to the worst of three scenarios that the IPPR modelled.",
+        "A 3% reduction in gross domestic production (GDP) would total more than the combined annual budgets of the Ministry of Defence, Home Office and Department for Energy Security and Net Zero.",
+        "The IPPR said the outcome showed that the UK was especially vulnerable to a downturn in tax revenues, even as the technology makes the corporate sector and Whitehall departments more productive.",
+        "Several reports have documented huge advances in AI and how the technology can mimic human behaviour and complete tasks in a fraction of the time taken by more conventional tools.",
+        "After an initial period of experimentation when many of the services using AI were considered “slop”, economists have become increasingly aware of productivity gains made by companies.",
+        "There are also concerns that adoption of the technology had become so broad, and the dangers of misusing it so acute, that governments would need to regulate AI companies in the same manner as banks.",
+        "The IPPR report said that short of providing a financial shock, AI could deal a longer-term hit to the economy and the public finances.",
+        "While employment figures in the UK remain high and unemployment is low, this could change when the technology becomes more deeply embedded in the provision of business services.",
+        "Analysts at the IPPR have previously estimated that as many as 8 million jobs could be lost, especially from large firms that use AI to automate jobs previously carried out by white-collar workers.",
+        "Carsten Jung, the associate director at IPPR, said: “In the worst-case scenario, AI could deliver a double blow to Britain: millions of people losing their jobs and billions of pounds less to spend on our schools, hospitals and other public services.”",
+        "Jung said the UK needed to redesign its tax system to make sure the gains from AI were captured rather than letting them escape to other jurisdictions.",
+        "“Our tax system was designed for an economy in which wages and taxes on them were the dominant income in the economy. If AI fundamentally changes how income is generated, we need to fundamentally rethink how we tax it,” he said.",
+        "Under the most optimistic scenario, only a few jobs are replaced by AI and productivity is enhanced, boosting economic growth. The level of employment and corporate profits also rise, handing the government an increase in tax income.",
+        "But in the second scenario, employment falls, reducing national insurance and income tax payments.",
+        "In the third option, the decline in employment taxes is matched by an equally significant fall in corporate taxes, after the US companies that sell AI software and foreign-owned firms based in Britain channel higher dividends and profits to other jurisdictions, meaning the UK does not benefit from tax income.",
+        "“The risk to Britain’s public finances is particularly acute if the additional profits generated by AI flow to companies based overseas and are taxed abroad,” the report says. “Britain could lose out on both the taxes paid on workers’ wages and the taxes paid on the profits generated by the technology that replaces them.”",
+        "Jung said the government should look at how a switch to an economy based on the widespread use of AI services would affect the tax base.",
+        "Among the options for new taxes, the thinktank said ministers should consider a token tax applied directly to the money spent buying AI models, rather than the profits made from selling AI models, which can be taxed abroad.",
+        "It said a robot tax could “discourage the replacement of workers, where AI could instead complement them”. It said the cash raised could be used “to support a benefits system that may have to respond to higher unemployment”."
+      ],
+      "core_idea": "A thinktank warns that, in the worst case, AI could cost Britain £110bn a year in lost public income by 2036-37.",
+      "summary": "The IPPR modelled three scenarios for how AI could affect the UK’s finances. In the worst one, workers lose jobs and spend less, while profits flow to overseas companies that are taxed abroad. In the best one, few jobs are replaced, the economy grows and tax income rises. The thinktank says the tax system needs a redesign and suggests ideas such as a tax on money spent buying AI models and a robot tax.",
+      "reading_minutes": 3,
+      "blue_words": [
+        {
+          "word": "thinktank",
+          "definition": "an organisation that researches issues and suggests policies"
+        },
+        {
+          "word": "tax receipts",
+          "definition": "the money a government collects from taxes"
+        },
+        {
+          "word": "gross domestic production",
+          "definition": "the total value of everything a country produces, also called GDP"
+        },
+        {
+          "word": "Whitehall",
+          "definition": "the UK government’s central departments"
+        },
+        {
+          "word": "productivity",
+          "definition": "how much work is produced for the time and effort put in"
+        },
+        {
+          "word": "national insurance",
+          "definition": "a UK tax on earnings that helps pay for benefits and the state pension"
+        },
+        {
+          "word": "dividends",
+          "definition": "shares of a company’s profit paid to its owners"
+        },
+        {
+          "word": "token tax",
+          "definition": "a proposed tax on the money spent buying AI models"
+        }
+      ],
+      "yellow_parts": [
+        "The double hit from lower consumer spending and a drop in tax revenues could result in a 3% hit to economic activity and a £110bn a year loss in income at today’s prices, according to the worst of three scenarios that the IPPR modelled.",
+        "Jung said the UK needed to redesign its tax system to make sure the gains from AI were captured rather than letting them escape to other jurisdictions.",
+        "Under the most optimistic scenario, only a few jobs are replaced by AI and productivity is enhanced, boosting economic growth.",
+        "Britain could lose out on both the taxes paid on workers’ wages and the taxes paid on the profits generated by the technology that replaces them."
+      ]
+    },
+    {
+      "id": "guardian:uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "UK news",
+      "title": "Inspectors had already shut two rides at Glasgow funfair where woman was badly injured",
+      "byline": "Harry Cockburn",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival",
+      "image_url": "https://media.guim.co.uk/0c856923257762c2eee66ec55617a5509dee7120/477_0_4259_3407/500.jpg",
+      "published_at": "2026-12-21T22:27:16Z",
+      "full_text": true,
+      "paragraphs": [
+        "Safety inspectors shut down two rides at a funfair in Glasgow the day before a serious accident on a third ride left a woman with life-threatening injuries.",
+        "Three people, including a nine-year-old girl, were injured in the accident on a spinning ride called the Jumpin’ Frog on Friday – the opening day of the Irn-Bru Carnival – which witnesses compared to a car crash.",
+        "A 44-year-old woman suffered injuries described as “life-threatening” and a 21-year-old woman was also injured.",
+        "The carnival was evacuated and organisers at the Scottish Event Campus said it would not reopen this winter. It had been due to run until 10 January.",
+        "The Health and Safety Executive (HSE) confirmed that a routine inspection of the rides had taken place the day before the accident on the Jumpin’ Frog and had resulted in two other rides – Lifting Cyclone Twist and XS Miami – being closed, after concerns were identified.",
+        "On Monday the HSE said it had launched an investigation into the accident, which happened when part of the ride reportedly overturned and a carriage fell on those who had been in it.",
+        "In a statement, the regulator said its inspectors “including mechanical engineering and electrical control system specialists, have attended the site on Monday.",
+        "“Their investigation includes reviewing CCTV evidence and examining the ride and the site of the incident.”",
+        "The HSE’s principal inspector, Hazel Yuill, said: “This was a deeply distressing incident and our thoughts are with the three people who were injured, and their families. We are in close contact with Police Scotland and the Scottish Event Campus as our inspectors work to establish the circumstances and cause of the incident.",
+        "“This investigation is at an early stage; we would discourage speculation so our inspectors can establish the full facts.”",
+        "A witness told BBC Scotland they heard a loud “metal” noise and saw a carriage turn on its side.",
+        "Solvita Amare, 34, said: “The two women and the girl were screaming. Their faces hit the floor and the ride fell on top of them.",
+        "“I remember the face of one of the girls. I was terrified for her but also for us – the ride hadn’t stopped yet and I was holding on extra tight in case we were next.”",
+        "Another witness told PA she approached the ride when she heard screaming and saw three people in one of the ride carts, one of whom was “very seriously injured” and another who was “visibly bleeding, she was hysterically crying”.",
+        "“It was awful,” she said. “I genuinely hope one of the girls is OK because to me it looked severe.”",
+        "“I felt horrific,” she added. “I felt sick. My legs felt like jelly.”",
+        "A spokesperson for the Scottish Event Campus said on Saturday: “In light of the incident that took place on Friday, we have taken the decision not to open the carnival for the rest of the festive season. Our thoughts are with everyone who was affected, and we have made this decision out of respect for those who were directly involved.",
+        "“The carnival is a family event that people come to enjoy. We appreciate that many will be disappointed, however, we believe this is the right decision given the severity of the incident. We will continue to support Police Scotland and the Health and Safety Executive, as well as the carnival operators, and all those who have booked tickets will receive a full refund.”",
+        "The event is billed as Europe’s largest indoor carnival, with more than 75 rides and attractions for visitors."
+      ],
+      "core_idea": "Inspectors had closed two other rides at a Glasgow funfair the day before an accident on a third ride badly injured a woman.",
+      "summary": "Three people, including a nine-year-old girl, were hurt on Friday when part of the Jumpin’ Frog ride reportedly overturned at the Irn-Bru Carnival. A 44-year-old woman has injuries described as life-threatening. The safety regulator had shut two different rides after a routine check on Thursday, and is now investigating the cause. The carnival will not reopen this winter, and ticket holders will get a full refund.",
+      "reading_minutes": 3,
+      "blue_words": [
+        {
+          "word": "Health and Safety Executive",
+          "definition": "the UK regulator for safety at work and in public activities like fairground rides"
+        },
+        {
+          "word": "life-threatening",
+          "definition": "so serious that the person could die"
+        },
+        {
+          "word": "routine inspection",
+          "definition": "a regular, planned safety check"
+        },
+        {
+          "word": "regulator",
+          "definition": "an official body that makes sure rules are followed"
+        },
+        {
+          "word": "CCTV",
+          "definition": "security cameras that record what happens in a place"
+        },
+        {
+          "word": "speculation",
+          "definition": "guessing about what happened without knowing the facts"
+        }
+      ],
+      "yellow_parts": [
+        "Safety inspectors shut down two rides at a funfair in Glasgow the day before a serious accident on a third ride left a woman with life-threatening injuries.",
+        "The Health and Safety Executive (HSE) confirmed that a routine inspection of the rides had taken place the day before the accident on the Jumpin’ Frog and had resulted in two other rides – Lifting Cyclone Twist and XS Miami – being closed, after concerns were identified.",
+        "On Monday the HSE said it had launched an investigation into the accident, which happened when part of the ride reportedly overturned and a carriage fell on those who had been in it.",
+        "The carnival was evacuated and organisers at the Scottish Event Campus said it would not reopen this winter."
+      ]
+    },
+    {
+      "id": "bbc:ckq66r34m9z0o",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+      "published_at": "2026-12-22T01:35:15Z",
+      "full_text": false,
+      "paragraphs": [
+        "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\"."
+      ],
+      "core_idea": "The US Congress has passed limits on exporting AI chips, and the European Commission has criticised the move.",
+      "summary": "The US Congress passed restrictions on AI chip exports in the wake of a scandal involving Nvidia. The European Commission says the bill goes against shared goals on economic security. Only a short excerpt of this story is available, so the details of the bill are not covered here.",
+      "reading_minutes": 1,
+      "blue_words": [
+        {
+          "word": "European Commission",
+          "definition": "the body that runs the European Union day to day and proposes its laws"
+        },
+        {
+          "word": "bill",
+          "definition": "a proposed law that politicians debate and vote on"
+        },
+        {
+          "word": "economic security",
+          "definition": "protecting a country’s economy and key supplies from threats"
+        }
+      ],
+      "yellow_parts": [
+        "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\"."
+      ]
+    },
+    {
+      "id": "bbc:ck5yypl4ydgro",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b934/live/3a0e1f70-fd6e-11f1-83aa-1be806eb3ef7.jpg",
+      "published_at": "2026-12-21T19:25:27Z",
+      "full_text": false,
+      "paragraphs": [
+        "Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement."
+      ],
+      "core_idea": "Philip Young has been sentenced to life, with at least 25 years in prison, for drugging and raping his ex-wife, Joanne Young.",
+      "summary": "Philip Young was given a life sentence with a minimum term of 25 years. Four other men were also jailed for their involvement. The judge called Joanne Young a “hero of our time”.",
+      "reading_minutes": 1,
+      "blue_words": [
+        {
+          "word": "minimum 25-year term",
+          "definition": "the shortest time he must spend in prison before release can be considered"
+        },
+        {
+          "word": "handed",
+          "definition": "given, here as a sentence by a judge"
+        },
+        {
+          "word": "involvement",
+          "definition": "taking part in something"
+        }
+      ],
+      "yellow_parts": [
+        "Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement."
+      ]
+    },
+    {
+      "id": "bbc:cw1mm0y3rk24o",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/039d/live/54482bb0-fd46-11f1-846a-eb263a05727a.jpg",
+      "published_at": "2026-12-22T00:08:36Z",
+      "full_text": false,
+      "paragraphs": [
+        "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found."
+      ],
+      "core_idea": "Some parts of England are using less qualified staff, instead of health visitors, for routine baby checks, the BBC has found.",
+      "summary": "BBC analysis found that some areas of England are not using health visitors for vital baby checks on a huge scale. Less qualified staff are carrying them out instead. Only a short excerpt of this story is available, so it does not say which areas are affected.",
+      "reading_minutes": 1,
+      "blue_words": [
+        {
+          "word": "health visitors",
+          "definition": "trained nurses or midwives who support families with babies and young children"
+        },
+        {
+          "word": "vital checks",
+          "definition": "important health and development reviews, here for babies"
+        },
+        {
+          "word": "on a huge scale",
+          "definition": "to a very large extent"
+        }
+      ],
+      "yellow_parts": [
+        "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found."
+      ]
+    },
+    {
+      "id": "bbc:c5y44dn09g93o",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "Mahmood's immigration rules threaten future of science in UK, academics warn",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/c5y44dn09g93o",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16e6/live/89ec86c0-fdba-11f1-a178-a59b0bd09e0f.jpg",
+      "published_at": "2026-12-22T05:06:48Z",
+      "full_text": false,
+      "paragraphs": [
+        "More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain."
+      ],
+      "core_idea": "More than 100 scientists have asked the UK home secretary to rethink immigration changes they say threaten the future of science in the country.",
+      "summary": "More than 100 scientists have written to the home secretary, Mahmood, about planned changes to Indefinite Leave to Remain. They warn that the new rules threaten the future of UK science and want her to reconsider. Only a short excerpt of this story is available, so the details of the changes are not covered here.",
+      "reading_minutes": 1,
+      "blue_words": [
+        {
+          "word": "home secretary",
+          "definition": "the UK minister in charge of immigration, policing and security"
+        },
+        {
+          "word": "Indefinite Leave to Remain",
+          "definition": "permission to live and work in the UK with no time limit"
+        },
+        {
+          "word": "reconsider",
+          "definition": "think again about a decision"
+        }
+      ],
+      "yellow_parts": [
+        "More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain."
+      ]
+    }
+  ]
+}
