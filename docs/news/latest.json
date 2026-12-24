@@ -1,620 +1,586 @@
 {
   "schema_version": 1,
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T05:41:47Z",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T05:41:50Z",
   "model": "Claude (Morning Ink nightly task)",
   "articles": [
     {
-      "id": "guardian:world/2026/dec/23/north-korea-denounces-japan-security-strategy",
+      "id": "guardian:science/2026/dec/23/spacex-starlink-ukraine-drone-use",
       "source": "guardian",
       "source_name": "The Guardian",
-      "section": "World news",
-      "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
-      "byline": "Guardian staff and agencies ",
-      "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
-      "image_url": "https://media.guim.co.uk/eab6e977f5cfc7dc15d7168ca557da03d0bcda9a/0_856_3373_2696/500.jpg",
-      "published_at": "2026-12-23T05:12:59Z",
+      "section": "Science",
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+      "byline": "Nadeem Badshah",
+      "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+      "image_url": "https://media.guim.co.uk/80709232d9f5dcffe5fe66d5f0f775aef8eea084/768_547_4474_3578/500.jpg",
+      "published_at": "2026-12-24T05:02:56Z",
       "full_text": true,
       "paragraphs": [
-        "North Korea has denounced Japan’s new security strategy, describing its planned military buildup as “reckless” and warning the move could make Japan a target, the country’s state news agency reported on Wednesday.",
-        "In a statement released by the Korean Central News Agency, a foreign ministry spokesperson said that Japan’s revisions “have provided a guarantee for turning Japan into a war state” and were “diversifying its capability for making a preemptive strike at neighboring countries”.",
-        "Related: Japan announces record defence spending as it tells citizens to prepare for conflict",
-        "The statement said: “If Japan, a war criminal state, persists in realising [an] anachronistic daydream and escalating military tension in the region, failing to understand the objective reality and changed situation, it will be an inevitable result that the whole archipelago would be set as a target of the DPRK.”",
-        "The statement comes days after Japan announced it was overhauling its national security strategy and had approved sharp increases to the defence budget, owing to a “strong sense of crisis”.",
-        "The plan aims to boost Japan’s ability to fight in a prolonged conflict amid growing frictions in the region.",
-        "Tokyo also said it would consider acquiring nuclear-powered submarines, with a decision expected by March 2028.",
-        "Japan has been beefing up defence spending and security cooperation in Asia in response to frostier ties with Beijing, as well as with other countries that are expanding their military power, such as North Korea and Russia.",
-        "It has also deployed missile launchers to its outer islands and eased rules on weapons exports, as Tokyo gradually sheds its traditional pacifist stance, which limited the use of force purely to self-defence within its territory.",
-        "Addressing Japan’s new security strategy, the North Korean spokesperson said: “Japan’s dangerous attempt for reinvasion [sic] was clearly revealed again at a time when the impudent moves of the neo-militarist forces to turn Japan into a major military giant are causing great concern in the region.”",
-        "*With Agence France-Presse"
+        "SpaceX said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite internet in October over suspected unauthorised drone use.",
+        "The restrictions had sparked a dispute involving the Ukrainian president, ‌Volodymyr Zelenskyy, the White ‌House and Elon Musk over who ordered the slowdown.",
+        "At the heart of the confusion is the distinction between Starlink, SpaceX’s commercial internet service – which Musk says cannot be used for offensive military attacks – and Starshield, which develops military and intelligence satellite systems for the Pentagon.",
+        "SpaceX said Starlink satellite connections supplied under ⁠a US air force contract for Ukraine were being used for drone warfare, an activity it said was not authorised under the agreement.",
+        "Related: Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+        "While a separate US government-owned satellite network called the Space Data Network, built around Starshield satellites, is being finished, SpaceX said it had allowed the US government to use Starlink for military purposes “in discrete, limited cases” through a service called Starshield Roaming.",
+        "The US ‌air force contracted for about 3,500 Starshield Roaming connections for Ukraine under the Ukraine Group Service Plan, which restricts their use to land and sea operations and explicitly excludes aircraft, SpaceX said.",
+        "“To prevent misuse, SpaceX changed the speed of all Starlink-based communications in Ukraine, setting the default at 80mph (128 kilometres per hour), Ukraine’s highest road speed limit,” the company said, adding that it made minor adjustments to civilian services already limited to 35mph.",
+        "SpaceX said the US air force had confirmed the restrictions were consistent with its contract and they did not affect the separate government-controlled SDN.",
+        "“Following these changes, SpaceX discovered that unauthorised drone use ⁠on the lines had been extensive,” the company said.",
+        "Much of the activity involved commercial Starlink “mini” terminals bought at retail stores rather than military terminals authorised under the air force contract, it added.",
+        "Related: ‘Our mission was to hold on as long as we could’: 320 days in a bunker on Ukraine’s frontline",
+        "Ukraine’s government insisted on Wednesday that its drones have been incorporated into SpaceX contracts.",
+        "“Ukraine has had uninterrupted access to Starshield services since their initial deployment,” said Denys Sienik, the chargé d’affaires at the Ukrainian embassy in Washington.",
+        "Sienik added: “Prior to SpaceX introducing speed-related restrictions, the Ukrainian side had never received any communication indicating that Starlink-based communications were being misused in Ukraine.”",
+        "SpaceX said it subsequently lifted the 80mph restriction on the contracted connections in Ukrainian-controlled territory to protect civilians, despite having no contractual obligation to support drone ‌operations.",
+        "The restriction remains in Russian-controlled Ukraine to prevent offensive drone operations, it continued.",
+        "The Texas-based company did not specify when it lifted the restrictions or whether they had subsequently been reinstated in Ukrainian-controlled territory.",
+        "Starlink has transformed modern warfare since its deployment in Ukraine following Russia’s full-scale invasion in February 2022, ⁠providing communications that are resistant to Kremlin jamming and allowing Ukrainian forces to remotely guide drones against enemy targets.",
+        "*With Associated Press"
       ],
-      "core_idea": "North Korea has condemned Japan's new security strategy and warned that the military buildup could make Japan a target.",
-      "summary": "North Korea's foreign ministry called Japan's planned military buildup “reckless” and said it was turning Japan into a “war state”. The statement came days after Japan said it was overhauling its security strategy and sharply raising its defence budget. Japan is responding to colder relations with China and to growing military power in North Korea and Russia. It will also consider getting nuclear-powered submarines, with a decision expected by March 2028.",
-      "reading_minutes": 1,
-      "blue_words": [
-        {
-          "word": "denounced",
-          "definition": "strongly criticised in public"
-        },
-        {
-          "word": "preemptive strike",
-          "definition": "an attack made first, to stop an enemy before it can attack"
-        },
-        {
-          "word": "anachronistic",
-          "definition": "belonging to a past time and out of place today"
-        },
-        {
-          "word": "archipelago",
-          "definition": "a group of islands; here, Japan"
-        },
-        {
-          "word": "DPRK",
-          "definition": "the official short name for North Korea"
-        },
-        {
-          "word": "pacifist",
-          "definition": "against war and the use of force"
-        },
-        {
-          "word": "neo-militarist",
-          "definition": "wanting to bring back a strong focus on military power"
-        }
-      ],
-      "yellow_parts": [
-        "North Korea has denounced Japan’s new security strategy, describing its planned military buildup as “reckless” and warning the move could make Japan a target, the country’s state news agency reported on Wednesday.",
-        "The statement comes days after Japan announced it was overhauling its national security strategy and had approved sharp increases to the defence budget, owing to a “strong sense of crisis”.",
-        "Tokyo also said it would consider acquiring nuclear-powered submarines, with a decision expected by March 2028.",
-        "It has also deployed missile launchers to its outer islands and eased rules on weapons exports, as Tokyo gradually sheds its traditional pacifist stance, which limited the use of force purely to self-defence within its territory."
-      ]
-    },
-    {
-      "id": "guardian:australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
-      "source": "guardian",
-      "source_name": "The Guardian",
-      "section": "Technology",
-      "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
-      "byline": "Luca Ittimani and Josh Taylor",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
-      "image_url": "https://media.guim.co.uk/badd43f51554d6b02ded5aaba2db2817b75dd1d2/766_0_7660_6129/500.jpg",
-      "published_at": "2026-12-23T04:42:33Z",
-      "full_text": true,
-      "paragraphs": [
-        "Australia’s corporate regulator is one of several government bodies that will shut down online services over the Christmas break as the country reels from an onslaught of cyber-attacks in December.",
-        "It follows the first known incident this year in which people’s bank details were accessed in a government agency hack, at State Trustees Victoria.",
-        "On Wednesday, Australia’s oldest medical research institute revealed a hack may have exposed volunteer blood donors’ medical conditions and medication records.",
-        "Related: Hack involving Queensland Health affects 30,000 people as cyber-attacks in Australia surge 70% in a year",
-        "Melbourne’s Walter and Eliza Hall Institute apologised to donors in an email after an unauthorised actor accessed and copied their records, which also included names, dates of birth and contact details.",
-        "Pet supply retailer Petbarn also disclosed on Wednesday it had suffered a cyber-attack – on 18 December.",
-        "Lucas Barry, the chief executive of Petbarn’s parent company, Greencross Pet Wellness Company, said in an email to customers there had been unauthorised access to a Petbarn customer database, with no impact to wider systems.",
-        "The forensic investigation was ongoing, but Barry said information accessed could included email addresses, mobile numbers, dates of birth, shipping or billing addresses, gender, and incomplete payment card or PayPal details.",
-        "The company said full payment card numbers were not stored and could not be accessed.",
-        "The Australian Signals Directorate last week advised major companies to reduce unnecessary internet exposure and disconnect systems that were not essential.",
-        "The Australian Taxation Office (ATO) said that, on advice from the Home Affairs department and the Australian Cyber Security Centre, it would take some of its services offline from 24 December 2026 until 4 January 2027.",
-        "Affected systems include online services for foreign investors, and non-residents, the Australian Business Register, Australian Business Registry Services, SuperTICK, SuperMatch, ATO Law, the Tax Practitioner Board website, ATO Careers, and online tax file number applications.",
-        "Other services for individuals, businesses, and agents will remain available, including lodging and paying online, the ATO said.",
-        "“The steps reduce potential exposure to cyber threats while maintaining essential services that support taxpayers, businesses and tax professionals to meet their obligations and conduct their business,” the agency said.",
-        "The Australian Securities and Investments Commission announced its online portals and register would close within hours and reopen on 4 January, in a statement on Wednesday.",
-        "Asic said it would strengthen its defences over the break, during which Australians would not be able to register companies or business names, update company information, or lodge documents and regulatory reports online.",
-        "“We understand this will cause inconvenience and may disrupt business activities, and we apologise for the impact,” the statement read.",
-        "The federal Treasury said it would close its foreign investment portal to “reduce security risks and help protect our systems and your information”, while the finance department would close GrantConnect and AusTender.",
-        "The federal Department of Employment and Workplace Relations said it would close online access for employment services and apprenticeship portals, among others. Home Affairs had already shut some of its online portals after a cyber-attack.",
-        "ASD was approached for comment, and a full list of federal websites affected has been sought.",
-        "Queensland government electricity providers Ergon Energy Network and Energex have also taken business and customer portals offline.",
-        "More than 100 Australian organisations and businesses have reported a data breach in the last month, including numerous government bodies.",
-        "Security agencies on Tuesday revealed Australia was facing 70% more cyber-attacks than it did in 2025.",
-        "The highest profile has been at top supermarket chain Woolworths, which analysts have estimated will lose $1.1bn in sales due to its cyber breakdown.",
-        "Coles, its biggest supermarket competitor, reported on Wednesday its sales had risen by an estimated $360m in the fortnight since its rival was hacked.",
-        "One of the most recent breaches occurred at State Trustees Victoria, a government-backed company providing legal services including wills, powers of attorney and deceased estate administration.",
-        "Its clients are people in vulnerable positions, unable to manage their own affairs due to disability, illness or injury. In its 2025 annual report, it said it managed $2.9bn and had nearly 10,000 financial administration clients.",
-        "The Victorian government had not reported any hack until its State Trustees emailed clients on Monday, notifying them of a breach.",
-        "State Trustees did not publicly comment on the breach until it was contacted by Guardian Australia. Its chief executive, Melissa Reynolds, said affected clients had been notified.",
-        "She said the breach did not access usernames, passwords, wills, power of attorney documents or superannuation details.",
-        "“In a very small number of individual cases, limited bank details were impacted,” she said. “These clients have been called personally and formally notified, and we have extended, free of charge, credit monitoring services for those individual clients.”",
-        "She did not specify how many people’s details were accessed.",
-        "“We apologise to the affected clients that any of their information was accessed and thank all our clients for their confidence in us,” Reynolds said.",
-        "Ben Rogers, chief executive of Seniors Rights Victoria, said the hack was especially concerning for clients in vulnerable positions.",
-        "“For an older person experiencing or at risk of elder abuse, the exposure of personal information could create further opportunities for financial exploitation, coercion, or other forms of abuse,” Rogers said.",
-        "“People accessing State Trustees’ services are often entrusting the organisation with some of the most sensitive aspects of their lives. They have the right to expect that info to be handled securely and confidentially.”",
-        "Related: What is Yotpo? The third-party company in so many cyber-attack email notices",
-        "Guardian Australia asked the Victorian premier, Jess Wilson, a series of questions on Tuesday, including whether any other state agencies had been impacted by cyber-attacks in the last month.",
-        "Wilson’s office did not respond by Wednesday morning.",
-        "Most of the breaches reported in December have involved unauthorised access to names and contact details, with only a handful reaching sensitive information such as bank data.",
-        "Queensland Health, another recent reported breach, said on Tuesday that only names, dates of birth, addresses, phone numbers, emails and licence details were accessed. It said it notified 28,965 individuals and 6,841 businesses.",
-        "Some banks, including NAB, have faced cyber incidents affecting services. However, the Australian Signals Directorate’s chief, Abigail Bradshaw, said at a press conference on Tuesday that no Australian banks had been hacked this month.",
-        "The National Cyber Security Coordinator, Michelle McGuinness, at the same event, said there was no need for people to build stockpiles or open extra bank accounts, as has been advised in New Zealand.",
-        "“Our banks are incredibly secure and working very hard to maintain that security,” McGuinness said."
-      ],
-      "core_idea": "Several Australian government bodies are taking online services offline over Christmas to protect them from a wave of cyber-attacks.",
-      "summary": "The tax office, the corporate regulator and other Australian government bodies are closing some online services over the Christmas break, many until 4 January. More than 100 Australian organisations have reported a data breach in the last month, including a medical research institute, the pet shop chain Petbarn and State Trustees Victoria, where some bank details were accessed. Security agencies say attacks are up 70% on 2025. They also say no Australian banks have been hacked this month and people do not need to stockpile or open extra accounts.",
-      "reading_minutes": 5,
-      "blue_words": [
-        {
-          "word": "corporate regulator",
-          "definition": "the government body that makes sure companies follow the law"
-        },
-        {
-          "word": "unauthorised actor",
-          "definition": "someone who got into a system without permission"
-        },
-        {
-          "word": "forensic investigation",
-          "definition": "a detailed search for evidence of what happened"
-        },
-        {
-          "word": "powers of attorney",
-          "definition": "legal papers that let one person make decisions for another"
-        },
-        {
-          "word": "deceased estate",
-          "definition": "the money and property left by someone who has died"
-        },
-        {
-          "word": "superannuation",
-          "definition": "Australia's system of retirement savings"
-        },
-        {
-          "word": "credit monitoring",
-          "definition": "a service that watches for signs someone is misusing your identity to borrow money"
-        },
-        {
-          "word": "coercion",
-          "definition": "forcing someone to do something by threats or pressure"
-        }
-      ],
-      "yellow_parts": [
-        "Australia’s corporate regulator is one of several government bodies that will shut down online services over the Christmas break as the country reels from an onslaught of cyber-attacks in December.",
-        "More than 100 Australian organisations and businesses have reported a data breach in the last month, including numerous government bodies.",
-        "Security agencies on Tuesday revealed Australia was facing 70% more cyber-attacks than it did in 2025.",
-        "Most of the breaches reported in December have involved unauthorised access to names and contact details, with only a handful reaching sensitive information such as bank data."
-      ]
-    },
-    {
-      "id": "guardian:world/2026/dec/23/yemens-houthis-blame-saudi-strike-oil-prices-rise",
-      "source": "guardian",
-      "source_name": "The Guardian",
-      "section": "World news",
-      "title": "Yemen’s Houthis say Saudi strike kills at least 19 at civilian camp",
-      "byline": "Guardian staff and agencies",
-      "url": "https://www.theguardian.com/world/2026/dec/23/yemens-houthis-blame-saudi-strike-oil-prices-rise",
-      "image_url": "https://media.guim.co.uk/382ab8e785924842d8dbf23c09a8ab5f0418738d/381_438_3023_2419/500.jpg",
-      "published_at": "2026-12-23T03:05:23Z",
-      "full_text": true,
-      "paragraphs": [
-        "Yemen’s Houthis have blamed Saudi Arabia for a strike that killed at least 19 people at an impoverished minority group’s encampment outside Sana’a, and announced three retaliatory strikes on the kingdom.",
-        "Related: UK-made munition apparently used in deadly Saudi airstrike on Yemen",
-        "“The strike resulted in the deaths of 19 civilians, including 12 children, three women, and an elderly woman,” a Houthi spokesperson said, adding 35 people were wounded at the camp.",
-        "Members of the minority group of black Yemenis known as Muhamasheen – literally the “marginalised” – live in dismal conditions at such camps.",
-        "In response Houthi military spokesperson Yahya Saree said the group had carried out “three targeted military operations” inside Saudi Arabia: the Uthmaniyah gas facility in the eastern province, the Aramco company in Riyadh and the port in Jizan.",
-        "The strike caused “significant damage to port facilities,” he added.",
-        "The Saudi government did not immediately respond to ‌a request for comment. But earlier the Saudi-led coalition ​said that air defences had ​intercepted a ​drone launched ​by the Houthis ​towards ‌the ​western ​part of the kingdom.",
-        "In the wake of recent attacks on ships, oil rose above $93 per barrel of Brent crude, with prices jumping more than 3% on Tuesday. Prices are up about 10% since last week, when they hit their lowest levels since August.",
-        "The Houthis and the Saudis have been exchanging near-daily strikes since a four-year truce in Yemen’s civil war collapsed in July. Riyadh supports Yemen’s internationally recognised government.",
-        "Since the truce fell apart, the Houthis have seized Yemen’s entire Red Sea coast and encircled the city of Taiz, causing a humanitarian crisis.",
-        "They have also launched near-daily strikes on Saudi Arabia, targeting energy facilities, airports and landmark skyscrapers.",
-        "In response, the Saudi-led coalition has launched airstrikes on areas under Houthi control.",
-        "On Tuesday, the UN refugee agency said it urgently needs $61.5m to help hundreds of thousands of people displaced by the fighting in Yemen.",
-        "UNHCR said more than 400,000 have been displaced inside the country since August, while 6,000 have sought protection in Djibouti and Somalia.",
-        "“At this pace, UNHCR fears the estimated figures of newly displaced inside Yemen may cross 800,000 by May,” it said.",
-        "“The humanitarian situation in the country is among the most severe and troubling in the world,” UNHCR spokesperson Babar Baloch said.",
-        "“Intense fighting and the need to flee are leaving families without safe or adequate shelter, disrupting support networks and increasing protection risks, including violence, exploitation and abuse.",
-        "“We are witnessing a devastating impact on civilians across the country. With no respite in sight, the number of displaced in Yemen could double in the coming six months.”"
-      ],
-      "core_idea": "Yemen's Houthis say a Saudi strike killed at least 19 people at a civilian camp, and they have announced strikes on Saudi Arabia in response.",
-      "summary": "The Houthis blamed Saudi Arabia for a strike on a camp near Sana'a that is home to the Muhamasheen, a poor minority group. They said 12 of the 19 people killed were children, and that they hit three sites in Saudi Arabia in return. The Saudi government did not immediately comment on the strike. The two sides have traded near-daily attacks since a truce collapsed in July, and the UN says more than 400,000 people have been displaced inside Yemen since August.",
+      "core_idea": "SpaceX says it slowed Starlink internet across Ukraine in October because it suspected the service was being used for drones without permission.",
+      "summary": "SpaceX said Starlink connections supplied under a US air force contract were being used for drone warfare, which it says the contract does not allow. It set a default speed limit of 80mph on Starlink communications in Ukraine, then later lifted it for the contracted connections in Ukrainian-controlled areas. Ukraine says its drones are covered by SpaceX contracts and that it was never warned about misuse. The limit remains in Russian-controlled parts of Ukraine.",
       "reading_minutes": 2,
       "blue_words": [
         {
-          "word": "impoverished",
-          "definition": "very poor"
+          "word": "Starshield",
+          "definition": "SpaceX's satellite systems made for military and intelligence use, separate from its ordinary Starlink internet."
         },
         {
-          "word": "retaliatory",
-          "definition": "done in response to an attack"
+          "word": "satellite internet",
+          "definition": "An internet connection sent through satellites in space instead of cables on the ground."
         },
         {
-          "word": "coalition",
-          "definition": "a group of countries working together"
+          "word": "terminals",
+          "definition": "The devices on the ground that connect to the satellites."
         },
         {
-          "word": "intercepted",
-          "definition": "stopped before reaching its target"
+          "word": "chargé d’affaires",
+          "definition": "A diplomat who runs an embassy when there is no ambassador in place."
         },
         {
-          "word": "Brent crude",
-          "definition": "a type of oil whose price is used as a world standard"
+          "word": "contractual obligation",
+          "definition": "Something a company must do because a contract says so."
         },
         {
-          "word": "truce",
-          "definition": "an agreement to stop fighting for a time"
-        },
-        {
-          "word": "displaced",
-          "definition": "forced to leave their homes"
-        },
-        {
-          "word": "respite",
-          "definition": "a short break from something difficult"
+          "word": "jamming",
+          "definition": "Blocking radio or satellite signals so that equipment cannot communicate."
         }
       ],
       "yellow_parts": [
-        "Yemen’s Houthis have blamed Saudi Arabia for a strike that killed at least 19 people at an impoverished minority group’s encampment outside Sana’a, and announced three retaliatory strikes on the kingdom.",
-        "The Houthis and the Saudis have been exchanging near-daily strikes since a four-year truce in Yemen’s civil war collapsed in July.",
-        "UNHCR said more than 400,000 have been displaced inside the country since August, while 6,000 have sought protection in Djibouti and Somalia.",
-        "In the wake of recent attacks on ships, oil rose above $93 per barrel of Brent crude, with prices jumping more than 3% on Tuesday."
+        "SpaceX said Starlink satellite connections supplied under ⁠a US air force contract for Ukraine were being used for drone warfare, an activity it said was not authorised under the agreement.",
+        "“Following these changes, SpaceX discovered that unauthorised drone use ⁠on the lines had been extensive,” the company said.",
+        "Sienik added: “Prior to SpaceX introducing speed-related restrictions, the Ukrainian side had never received any communication indicating that Starlink-based communications were being misused in Ukraine.”",
+        "The restriction remains in Russian-controlled Ukraine to prevent offensive drone operations, it continued."
       ]
     },
     {
-      "id": "guardian:world/2026/dec/23/ukraine-war-briefing-kyiv-strikes-russia-with-first-locally-made-ballistic-missile-imf-warns-of-mounting-debt",
+      "id": "guardian:technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "Technology",
+      "title": "Cyber breach of Australian employment services provider includes jobseekers’ medical data",
+      "byline": "Josh Taylor Technology reporter",
+      "url": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
+      "image_url": "https://media.guim.co.uk/b7b9e2601289caedefbcb1ab215347beb3427659/292_0_2760_2208/500.jpg",
+      "published_at": "2026-12-24T04:10:09Z",
+      "full_text": true,
+      "paragraphs": [
+        "Federal employment services provider Matchworks is the latest in the deluge of Australian organisations to report a data breach, with hackers obtaining the personal data of jobseekers including their medical information.",
+        "Matchworks, which provides outsourced job agency employment services as part of both the Workforce Australia and Inclusive Employment programs, reported on Thursday it had been the “target of a data breach” where “a number of files” had been accessed.",
+        "“We’re very sorry this has happened. We have a team that is assessing all of the files that were accessed to fully understand what information was contained, and will be in touch with you directly if any of your personal information has been breached,” the company said in a notice on its website.",
+        "Related: I tried to delete my online accounts to protect myself from cyber-attacks. Here’s what happened",
+        "The company has not disclosed the type of information or the number of clients affected.",
+        "“It’s a particularly risky time for cybersecurity. Unfortunately, we are not immune,” it said. “We have taken steps to secure our systems and introduced a range of precautionary measures during this time of increased risk.”",
+        "A screenshot of a post on a dark web ransomware site, seen by Guardian Australia, has claimed there were 7,085 files obtained, including participant identities, contact information, as well as other sensitive information including disability, homelessness, refugee status and criminal history.",
+        "It has also claimed to have health information, counselling referrals, employment records, payroll information and bank details.",
+        "According to a message sent to a client of Matchworks, seen by Guardian Australia, the data breached for that client included name, email address, date of birth, government ID, medical information and allowance information.",
+        "Antipoverty Centre coordinator Kristin O’Connell said it seemed inevitable such an incident would happen to the outsourced providers holding large amounts of sensitive information of people forced to provide that information as part of the scheme.",
+        "“You cannot get your survival payment if you do not allow these organisations to hold incredibly personal information about you,” she said.",
+        "“You’re literally not even given any control about who gets this information about you in the first place … that creates a far greater risk and much more massive exposure than if you did have control.”",
+        "O’Connell said welfare recipients already experience stigma just for being on a welfare payment, and the breach potentially risks exposing that to the wider world.",
+        "“Even your name being out there for some people will be really distressing because they don’t want people to know that they have to rely on a public payment,” she said.",
+        "“And then on top of that, you know, this is forced disclosure of your employment, potentially your employment history, your health conditions, your disabilities, whether you are homeless or not. And of course, whether you have experienced family violence, all of which you might not be disclosing to many people at all.”",
+        "Matchworks’ parent company GenU Group’s chief executive, Chelsea Tobin, did not answer specific questions about the breach but said Matchworks had written directly to clients whose information was accessed.",
+        "“We apologise deeply for what has occurred. Our clients place immense trust in us, and we understand this will cause concern for some of our clients and their loved ones,” Tobin said in a statement.",
+        "“We have notified and are working closely with all relevant government departments and agencies including Services Australia to apply extra protections around impacted participant information.”",
+        "A spokesperson for the Department of Employment and Workplace Relations (DEWR) said the department was aware of the breach and was prioritising making sure anyone affected gets timely information and support.",
+        "“We’re working with Matchworks to find out what happened, how widespread the breach was and whether it affected people’s personal information or their ability to access employment services,” the spokesperson said.",
+        "“Employment services providers under contract with the department must keep information secure, protect people’s privacy and report incidents as required.”",
+        "The spokesperson said security requirements were also part of its contract, and the department would work with Matchworks to ensure contractual obligations are met.",
+        "As part of Workforce Australia contracts, providers must demonstrate they have appropriate security controls in place to protect information, it is understood.",
+        "There have been more than 60 businesses and a number of government agencies that have reported being hit with cyber-attacks since the attacks commenced in late November.",
+        "On Thursday, Entertainment.com.au also reported a cyber-attack, with the personal information of members including names, email addresses, phone numbers, postal addresses, order histories and dates of birth exposed.",
+        "Abigail Bradshaw, the director general of the Australian Signals Directorate (ASD), revealed earlier this week that her agency had received 639 cyber-incident reports from 1 July to 21 December 2025; over the same period this year, it recorded 1,089, more than a 70% increase.",
+        "A number of Australian government online portals, including those run by DEWR, the Australian Taxation Office and the Australian Securities and Investments Commission, have been switched off over the Christmas and New Year break, to reduce potential exposure to cyber threats.",
+        "While the federal government has yet to release a list of the total number of affected services, the opposition leader, Angus Taylor; the shadow treasurer, Tim Wilson; and the shadow minister for cybersecurity, Andrew Hastie, called for transparency from the government.",
+        "Related: How does Woolworths reward us for enduring two cyber-attacks? By offering to take more of our data | Van Badham",
+        "“On the eve of Christmas, Australians are being left to piece together the extent of the shutdown through media reports and notices buried on individual government websites,” they said.",
+        "“It is extraordinary that a disruption to commonwealth services of this magnitude can happen without a comprehensive public explanation from a single government minister.”",
+        "The home affairs minister, Tony Burke, said ASD advised agencies to reduce risk by taking systems that do not require internet connectivity offline.",
+        "“At a time when the Australian government and agencies are working together to support Australia’s cyber resilience, the opposition have decided to run a scare campaign aimed at circulating the misinformation that entire government websites will be offline,” he said.",
+        "“It is reckless of Angus Taylor to use Christmas Eve to spread fear and panic at a time when Australians rightly are worried about the global rise of cyber-attacks.”",
+        "As there continues to be ongoing disruption to Woolworths’ systems following its cyber-attack earlier this month, the Australian Competition and Consumer Commission (ACCC) on Wednesday issued a class exemption to allow businesses to cooperate more in their response or recovery to cyber-attacks without breaking competition laws.",
+        "The acting treasurer, Katy Gallagher, said it was a “sensible and common sense approach that will help ensure businesses can do what they need to do to respond appropriately”.",
+        "The ACCC will still be required to be informed of meetings between the companies, and they will not be able to engage in price fixing, Gallagher said."
+      ],
+      "core_idea": "Hackers have taken jobseekers' personal data, including medical information, from the Australian employment services provider Matchworks.",
+      "summary": "Matchworks, which provides job services under government programs, says a number of files were accessed and it is still working out what they contained. It has not said how many clients are affected, but a post on a dark web site claims 7,085 files were taken. A welfare advocate says people had no choice about handing over this information if they wanted their payments. More than 60 businesses and several government agencies have reported cyber-attacks since late November.",
+      "reading_minutes": 5,
+      "blue_words": [
+        {
+          "word": "data breach",
+          "definition": "When private information is seen or taken by someone who should not have it."
+        },
+        {
+          "word": "dark web",
+          "definition": "A hidden part of the internet that needs special software to reach and is often used by criminals."
+        },
+        {
+          "word": "ransomware",
+          "definition": "Harmful software or attacks used to demand money, often by locking files or threatening to publish them."
+        },
+        {
+          "word": "outsourced",
+          "definition": "Handed to an outside company instead of being done by the government itself."
+        },
+        {
+          "word": "stigma",
+          "definition": "Unfair shame or disapproval that people face because of their situation."
+        },
+        {
+          "word": "cyber resilience",
+          "definition": "How well a country or organisation can withstand cyber-attacks and recover from them."
+        },
+        {
+          "word": "class exemption",
+          "definition": "Official permission that lets a whole group of businesses do something competition law might otherwise forbid."
+        },
+        {
+          "word": "price fixing",
+          "definition": "When competing companies secretly agree on what to charge, which is illegal."
+        }
+      ],
+      "yellow_parts": [
+        "Federal employment services provider Matchworks is the latest in the deluge of Australian organisations to report a data breach, with hackers obtaining the personal data of jobseekers including their medical information.",
+        "The company has not disclosed the type of information or the number of clients affected.",
+        "“You cannot get your survival payment if you do not allow these organisations to hold incredibly personal information about you,” she said.",
+        "There have been more than 60 businesses and a number of government agencies that have reported being hit with cyber-attacks since the attacks commenced in late November."
+      ]
+    },
+    {
+      "id": "guardian:world/2026/dec/24/ukraine-war-briefing-russian-strikes-condemned-as-christmas-truce-takes-effect",
       "source": "guardian",
       "source_name": "The Guardian",
       "section": "World news",
-      "title": "Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt",
+      "title": "Ukraine war briefing: ‘Reprehensible’ Russian strikes condemned as Christmas truce takes effect",
       "byline": "Guardian staff and agencies",
-      "url": "https://www.theguardian.com/world/2026/dec/23/ukraine-war-briefing-kyiv-strikes-russia-with-first-locally-made-ballistic-missile-imf-warns-of-mounting-debt",
-      "image_url": "https://media.guim.co.uk/244152f08539312f68fcc6bf5905c4ed1783e0df/165_0_1640_1313/500.jpg",
-      "published_at": "2026-12-23T02:16:54Z",
+      "url": "https://www.theguardian.com/world/2026/dec/24/ukraine-war-briefing-russian-strikes-condemned-as-christmas-truce-takes-effect",
+      "image_url": "https://media.guim.co.uk/9087186ead36aaab80f399ac0076bc51d1db1350/504_0_5040_4032/500.jpg",
+      "published_at": "2026-12-24T02:24:07Z",
       "full_text": true,
       "paragraphs": [
-        "Ukraine has struck a Russian military target with a locally manufactured ballistic missile for the first time, Ukrainian president Volodymyr Zelenskyy said Tuesday. Ukraine has raced to develop its capabilities since Russia’s full-scale invasion nearly five years ago. It has developed sophisticated drones capable of long-range strikes but has struggled to counter the ballistic missiles raining down on its cities as supplies of US interceptors have dwindled. “The first 100% effective strike with our own ballistic missile,” Zelenskyy wrote in a post on X. It included video footage that appeared to show an FP-7 missile hitting a target at an undisclosed location. The strike could not be independently verified, and there was no immediate comment from Russia.",
-        "Zelenskyy said he was expecting ⁠a fresh delivery of critical air-defence munitions in the near ​future after ‌a call with ‌his US counterpart Donald ‌Trump. “I said thank you for the decision on air defence … another step in the supply of interceptors, which ‌should arrive very soon,” Zelenskyy wrote on Telegram. He ​added that he expected the release of a further 700 Ukrainian prisoners of war ⁠in an upcoming swap ​with ​Russia, after the biggest ​such exchange of the ​war ‌took place ​last ​week, with encouragement from the US. The call on Tuesday came less than 48 hours before Russia and Ukraine were to mark the first of three ceasefires coinciding with Christmas and the New Year.",
-        "The International Monetary Fund ⁠has warned that Ukraine’s debt remains “unsustainable” without restructuring, as Russia’s war continues to strain the ⁠economy. “In the face of Russia’s devastating war, ⁠sound policies and improved reform momentum, together with strong international support, have helped preserve macroeconomic and financial stability despite exceptionally ​difficult circumstances,” IMF first deputy managing director Daniel ‌Katz said. Ukraine’s public debt will rise to ‌127.2% of its GDP in 2027, from 114.2% this year, before climbing further to 131.7% in 2028, according to IMF projections. The Washington-based lender said ‌Ukraine’s economic outlook had “deteriorated” as intensified Russian attacks on energy, transport and logistics infrastructure disrupted activity and exports, adding to ‌inflationary pressures and financing needs.",
-        "The IMF approved ⁠about $1.6bn in ​fresh funding on Tuesday, but raised its estimate ​of Ukraine’s cumulative financing gap for 2026-2029 to $165.5bn from $140.3bn in July, citing a worsening economic outlook. The IMF expects Ukraine’s economy to contract by 0.8% this year and a further 1% in 2027, before returning to growth of 4.3% in 2028. Inflation is projected to reach 12% by the end of this year, before easing in 2027.",
-        "Russian forces ⁠attacked the Ukrainian capital Kyiv with ballistic missiles on Tuesday evening, killing at least one person, injuring six, ⁠and striking infrastructure and ⁠residential buildings, ​officials said. The body of one person was found in the courtyard of a badly damaged apartment block, mayor Vitali Klitschko said, adding that emergency crews were trying to ‌rescue at least one family trapped in their apartment. A school was also hit, and power and water supplies ​were disrupted. An earlier drone attack on Kyiv injured two people. Six people were rescued from the top floor ⁠of an apartment building.",
-        "Russia also bombarded the south-eastern city of Zaporizhzhia on Tuesday, killing six people in a barrage that lasted nearly three hours, the emergency services said. The city is relatively close ⁠to the war’s 1,250km (775 mile) frontline. In Dnipropetrovsk region, in Ukraine’s south-east, Russian artillery ​and drone attacks ​killed three people, said regional governor ​Oleksandr Hanzha.",
-        "Thai prosecutors charged a man for allegedly enticing people to fight for Russia in the Ukraine war, police said on Tuesday, after one of his recruits was confirmed to have died. The families of two more men hired by the 50-year-old suspect, identified by police only by his first name, Nithiphong, say they have been unable to contact the recruits for months. Hundreds of Southeast Asians have been confirmed to be serving in the Russian army, thrust into a war with little understanding of what their duties would entail."
+        "A fragile Christmas truce between Russia and Ukraine took hold late on Wednesday after almost 24 hours of deadly Russian missile and drone attacks across Ukraine. The first of three 48-hour ceasefires over the next two weeks came into effect at 11.01pm Kyiv time and will run until the end of 25 December. Hours before it started, Kyiv and Moscow vowed to retaliate immediately if the other side violated the agreement. Ukrainian president Volodymyr Zelenskyy had earlier called Russia “evil” with a “desire to destroy lives” after a barrage of more than 80 missiles and 200 drones hit several cities. The Russian strikes killed at least 19 people.",
+        "In Kyiv, the strikes damaged the office of the International Committee of the Red Cross (ICRC), prompting ​the organisation to demand that international humanitarian law be upheld. “The ​ICRC strongly condemns the incident. ‌The building was clearly marked ‌and its location was duly notified,” ICRC president Mirjana Spoljaric said in ‌a statement issued at its Swiss headquarters. “Today’s incident reflects the dangerous reality that people in Ukraine, including our colleagues, have been living through for years. This cannot continue. International humanitarian law is clear: civilians and civilian objects, including humanitarian facilities, must be spared at all times.” The statement ‌said all ICRC staff were accounted for. But parts of the building “are non-operational as a result of the incident”.",
+        "Canadian prime minister Mark Carney condemned the Russian strikes. “This brutality, on the eve of a Christmas ceasefire, is reprehensible. It will weaken neither the resolve of the Ukrainian people nor the support of their allies,” he said, pledging Canadian humanitarian support and backing for Ukraine’s defence. French president Emmanuel Macron rebuked “Russia’s cynicism”. “Nothing justifies targeting civilians and those who come to their aid,” he said on X, referring to the strikes on the ICRC headquarters.",
+        "Donald Trump said on Wednesday he expected Russia and Ukraine to “fully honour” their ceasefire. “Today marks an important step forward toward PEACE, and a wonderful Christmas gift for millions of families in Russia and Ukraine,” the US president posted on Truth Social. Ukraine told the Trump administration ⁠it was willing to ⁠extend ​its ceasefire with Russia beyond 8 January, Zelenskyy said on ⁠Wednesday. “If it’s possible to continue, ​we are ‌all ready,” he told Axios, adding that he was sceptical Russia’s Vladimir Putin would agree to a further ‌halt in fighting.",
+        "The EU’s top diplomat said the “world will be watching how Russia respects” the agreement. “The Kremlin’s brutality is on full display, even on the eve of Christmas,” Kaja Kallas said on X. “There must be no impunity for Russia’s crimes.” Nato secretary general Mark Rutte told the German news agency dpa: “I welcome the planned ceasefires over the holidays because they can save lives. But what Ukraine needs is lasting peace.”",
+        "Kremlin spokesperson Dmitry Peskov said Russia and Europe needed to hold talks on security arrangements as part of a process to hammer out a peace deal. “Russia will eventually need to reach an agreement with Europe, and Europe will need to reach an agreement with Russia,” he told reporters on Wednesday. “In any case, such an agreement will become an integral part of a Ukrainian settlement.”",
+        "Elon Musk’s SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on ⁠Ukraine’s use of its Starlink ⁠in October over suspected unauthorised drone use, ​reports Nadeem Badshah. The restrictions had caused a dispute involving Zelenskyy, the White ‌House and Musk over who ordered the slowdown. SpaceX said Starlink satellite connections supplied under ⁠a US air force contract for Ukraine were being used for drone warfare, an activity it said was banned under the agreement."
       ],
-      "core_idea": "Ukraine says it has hit a Russian military target with its own locally made ballistic missile for the first time, while the IMF warns its debt is unsustainable.",
-      "summary": "President Zelenskyy said Ukraine's first strike with a home-built ballistic missile was a success, though this could not be independently verified. The IMF approved about $1.6bn in new funding but said Ukraine's debt is “unsustainable” without restructuring and that its economic outlook has worsened. Russian attacks on Tuesday killed people in Kyiv, Zaporizhzhia and the Dnipropetrovsk region. Russia and Ukraine were due to begin the first of three holiday ceasefires within 48 hours.",
+      "core_idea": "A 48-hour Christmas truce between Russia and Ukraine has begun, just hours after Russian strikes killed at least 19 people.",
+      "summary": "The truce is the first of three 48-hour ceasefires planned over the next two weeks, and it runs until the end of 25 December. In the hours before it, Russia fired more than 80 missiles and 200 drones, and the strikes damaged the Red Cross office in Kyiv. Leaders including Canada's Mark Carney and France's Emmanuel Macron condemned the attacks. Zelenskyy says Ukraine is willing to extend the ceasefire beyond 8 January, but he doubts Vladimir Putin would agree.",
       "reading_minutes": 3,
       "blue_words": [
         {
-          "word": "ballistic missile",
-          "definition": "a missile that is powered at launch, then falls onto its target at very high speed"
-        },
-        {
-          "word": "interceptors",
-          "definition": "missiles used to shoot down incoming missiles or drones"
-        },
-        {
-          "word": "munitions",
-          "definition": "military weapons and ammunition"
-        },
-        {
-          "word": "restructuring",
-          "definition": "changing the terms of a debt so it is easier to repay"
-        },
-        {
-          "word": "GDP",
-          "definition": "the total value of everything a country produces in a year"
-        },
-        {
-          "word": "financing gap",
-          "definition": "the difference between the money needed and the money available"
-        },
-        {
-          "word": "inflationary pressures",
-          "definition": "forces that push prices up"
+          "word": "truce",
+          "definition": "An agreement between two sides to stop fighting for a time."
         },
         {
           "word": "barrage",
-          "definition": "a heavy, continuous attack"
-        }
-      ],
-      "yellow_parts": [
-        "Ukraine has struck a Russian military target with a locally manufactured ballistic missile for the first time, Ukrainian president Volodymyr Zelenskyy said Tuesday.",
-        "The strike could not be independently verified, and there was no immediate comment from Russia.",
-        "The International Monetary Fund ⁠has warned that Ukraine’s debt remains “unsustainable” without restructuring, as Russia’s war continues to strain the ⁠economy.",
-        "The call on Tuesday came less than 48 hours before Russia and Ukraine were to mark the first of three ceasefires coinciding with Christmas and the New Year."
-      ]
-    },
-    {
-      "id": "guardian:world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
-      "source": "guardian",
-      "source_name": "The Guardian",
-      "section": "World news",
-      "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
-      "byline": "Andrew Roth in Washington",
-      "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
-      "image_url": "https://media.guim.co.uk/1ee4456e8cf0fb025643686a7f77cd1ca89f43b9/451_4_3780_3023/500.jpg",
-      "published_at": "2026-12-23T00:57:38Z",
-      "full_text": true,
-      "paragraphs": [
-        "Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot, to Mar-a-Lago for the first meeting since former leader Benjamin Netanyahu was ousted in an election defeat that could signal a shift on Israeli policy on Iran, Gaza and violence in the West Bank.",
-        "In remarks to the press after their meeting, Trump said there was “no immediate plan” on Iran, indicating they had not seriously discussed an escalation of combat operations against Tehran.",
-        "“There is no immediate plan, we’re not looking for anything immediate,” Trump said. “Iran is doing very poorly … We have no immediate plan at all.”",
-        "Trump also said Eisenkot would have US support if he decided to escalate operations against Hamas, saying it will be “up to the prime minister”.",
-        "“Hamas has done a lot of damage, but hopefully they’ll disarm, and that’s a real possibility,” Trump said.",
-        "Related: Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
-        "Eisenkot, who said little during the remarks to press, called Trump “the best friend of Israel”.",
-        "“I would like to say thank you on behalf of all the Israelis, with standing with us during war and peacetime,” he said.",
-        "Regarding his November announcement that he planned to cut military aid to Israel by the end of 2026, Trump said he discussed the plans with Eisenkot.",
-        "“I discussed it with Bibi [Netanyahu] and we discussed it with the prime minister, and they don’t expect to get that money any more, and they don’t need it any more,” Trump said. “It’s a very successful country. So they won’t need money from the United States anymore.”",
-        "The US president has spoken positively about Eisenkot and indicated he is not ready to back Netanyahu’s protest campaign meant to weaken the new government, while hoping to maintain pressure on Iran and reduce regional tensions.",
-        "“He looks like a nice man to me,” Trump said as he shook hands with Eisenkot on Tuesday outside his Florida resort where he is spending the holiday period. “I hear he’s plenty tough, too.”",
-        "Prior to the meeting, Eisenkot said his priority with Trump was to discuss preventing Iran from obtaining a nuclear weapon, mirroring the US president’s rhetoric nearly 10 months after the two countries launched joint strikes against Tehran that triggered a regional war and the closure of the strait of Hormuz to global oil traffic.",
-        "But Eisenkot also said he is not seeking a renewal of major combat operations against Iran and that he does not believe the goal of the US-Israeli campaign – regime change in Tehran – is feasible.",
-        "Instead he has focused on more achievable goals including disrupting Iran’s nuclear programme, including by negotiating the seizure of 440kg of uranium enriched by Iran, as well as targeting its missile programme and support for proxies in the region.",
-        "Eisenkot presented Trump with a stone sculpture in the shape of an olive tree from Jabalia in Gaza, where his son was killed in combat in 2023. The sculpture was a “symbol of the mission to bring the hostages home – Israel’s deep commitment to leaving no one behind”, he wrote before the meeting.",
-        "Related: Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
-        "“My son Gal fell during a mission to recover the bodies of hostages, and President Trump played a significant role in its completion.”",
-        "Trump has spoken positively about the new prime minister, a former military commander who broke with Netanyahu over Israel’s wars in Gaza and his approach to the conflict in Iran.",
-        "But Eisenkot sits atop a shaky coalition and Netanyahu has stoked protests in the country on the grounds that the new prime minister will not keep the country safe from terrorism.",
-        "Asked by Axios whether he believed Netanyhau was trying to sabotage the meeting, Trump said: “I don’t know if he’s trying to sabotage the meeting, but he’s definitely trying to sabotage the new government.”",
-        "In the meeting, Trump was expected to feel out the new government’s staying power and to push for a number of regional goals, including a reduction in tensions with Syria and warmer relations with the Gulf countries.",
-        "On Iran, the two sides are expected to look for common ground to increase pressure on Tehran without resuming major combat operations.",
-        "“Regime change is tough,” Trump told Axios. “You can’t even define exactly what it means. You could say that we have a different regime in Iran now, after we took out the leaders of the regime.”"
-      ],
-      "core_idea": "After his first meeting with Israel's new prime minister, Gadi Eisenkot, Trump said there is “no immediate plan” for action against Iran.",
-      "summary": "Trump hosted Eisenkot at Mar-a-Lago in the first meeting since Benjamin Netanyahu lost power in an election. Eisenkot says he wants to stop Iran getting a nuclear weapon but is not seeking to restart major combat, which could mark a shift in Israeli policy. Trump said the US would support Israel if it stepped up operations against Hamas, and that Israel no longer needs US military aid. Eisenkot leads a shaky coalition, and Netanyahu has been encouraging protests against it.",
-      "reading_minutes": 3,
-      "blue_words": [
-        {
-          "word": "ousted",
-          "definition": "removed from power"
+          "definition": "A large number of attacks fired close together."
         },
         {
-          "word": "escalation",
-          "definition": "an increase in how serious or intense something is"
+          "word": "international humanitarian law",
+          "definition": "The rules of war that protect civilians, aid workers and others who are not fighting."
         },
         {
-          "word": "disarm",
-          "definition": "give up weapons"
+          "word": "reprehensible",
+          "definition": "Very bad and deserving strong blame."
         },
         {
-          "word": "rhetoric",
-          "definition": "the way someone speaks to persuade people"
-        },
-        {
-          "word": "regime change",
-          "definition": "replacing a country's government, often by force"
-        },
-        {
-          "word": "enriched",
-          "definition": "processed so it can be used as nuclear fuel or, at high levels, in a weapon"
-        },
-        {
-          "word": "proxies",
-          "definition": "groups that fight or act on behalf of a country"
-        },
-        {
-          "word": "sabotage",
-          "definition": "deliberately damage or spoil"
-        }
-      ],
-      "yellow_parts": [
-        "In remarks to the press after their meeting, Trump said there was “no immediate plan” on Iran, indicating they had not seriously discussed an escalation of combat operations against Tehran.",
-        "But Eisenkot also said he is not seeking a renewal of major combat operations against Iran and that he does not believe the goal of the US-Israeli campaign – regime change in Tehran – is feasible.",
-        "But Eisenkot sits atop a shaky coalition and Netanyahu has stoked protests in the country on the grounds that the new prime minister will not keep the country safe from terrorism.",
-        "Trump also said Eisenkot would have US support if he decided to escalate operations against Hamas, saying it will be “up to the prime minister”."
-      ]
-    },
-    {
-      "id": "guardian:uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear",
-      "source": "guardian",
-      "source_name": "The Guardian",
-      "section": "UK news",
-      "title": "PM may moderate plan to trim police forces in England and Wales, senior chiefs fear",
-      "byline": "Vikram Dodd and Priya Bharadia",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear",
-      "image_url": "https://media.guim.co.uk/e997967725beffa62bf3aca42f471c639d630c9f/589_0_4583_3667/500.jpg",
-      "published_at": "2026-12-23T00:14:09Z",
-      "full_text": true,
-      "paragraphs": [
-        "Senior police chiefs are increasingly fearful Andy Burnham will compromise on a radical plan to slash the number of forces across England and Wales to nine, and instead reduce the total by half.",
-        "The prime minister plans to condense the existing 43 police constabularies in England and Wales to a “minimum of 20”, the Times reported on Tuesday.",
-        "Some police chiefs believe a more dramatic reduction is crucial to ensure proper crime-fighting. Their stance was backed by the home secretary, Shabana Mahmood, but the prime minister was sceptical.",
-        "A standoff has led to a compromise – termed a “landing zone”, according to sources – which will result in 20 to 27 forces, far higher than the number senior chiefs believed was necessary.",
-        "It would mean the number of forces would probably be halved but result in lower savings, which chiefs hoped would be reinvested in boosting struggling police forces.",
-        "The Met commissioner, Mark Rowley, called for “eight to 10” regional forces in a speech in November, backed by the National Police Chiefs’ Council chair, Gavin Stephens, and Stephen Watson, chief constable of Greater Manchester police, the third largest force in England.",
-        "Rowley warned that police were heading for failure unless the number of forces was slashed, that their ability to catch criminals was collapsing and public confidence was falling.",
-        "“We have 43 overstretched forces trying to do too much, with too little,” Rowley said at an event in Manchester.",
-        "Several regional leaders and police and crime commissioners criticised Rowley’s proposals as a “real threat” to devolution.",
-        "A source close to those who support a dramatic reduction in forces said a figure in the 20s would be disappointing. They said: “That is not palatable. What is the point? It is not radical enough.”",
-        "An announcement is expected early in the new year and chiefs who backed the most radical option may publicly swallow their disappointment.",
-        "The Home Office commissioned a review of the number of forces, carried out by the former Met commissioner Bernard Hogan-Howe. The report was presented to Mahmood in September but a final decision was delayed.",
-        "Hogan-Howe is understood to have backed a dramatic reduction to nine forces, but also presented a range of option with none suggesting any more than 18 forces.",
-        "In 2013, Scotland consolidated its eight police forces to create Police Scotland. The reforms have saved an estimated £2bn according to the Scottish police authority, but also resulted in the closure of about 140 police stations.",
-        "Burnham wanted the new structure for England and Wales to align with his promised radical reform of local government, which would see more mayors. Some existing mayors vehemently opposed slashing the number of forces to fewer than 10.",
-        "Cutting the number of forces in England and Wales is the centrepiece of Mahmood’s radical overhaul of policing, billed as the biggest since the 1960s.",
-        "It will also see a national police service set up as the home of counter-terrorism and the fight against serious and organised crime, and the abolition of police and crime commissioners by May 2028, when the next such elections are due. About 200 local policing units would be set up, responsible for most day-to-day policing.",
-        "Police leaders say they are under unprecedented financial strain, and many receive crisis funding from the Home Office. The Treasury is reluctant to give more funding because it is seen as inefficient.",
-        "Stephens, the chair of the NPCC, said: “Police leaders across the service provided evidence to the independent review of force structures which ran across the summer.",
-        "“Lord Hogan-Howe has submitted his report to the Home Office and we await a formal announcement of the government’s decision on future structures for policing.”",
-        "A Home Office spokesperson said: “This is purely speculative. Our reforms will ensure the right policing happens at the right level, with around 200 dedicated local police commands focused on tackling crime in local communities.",
-        "“Fewer, more resilient forces will mean every area receives expert specialist policing, while the national police service will deal with the most serious, complex and international criminals.",
-        "“We have received Lord Hogan-Howe’s report and are carefully considering its recommendations. We will set out our position on police force structures in the new year.”"
-      ],
-      "core_idea": "Police chiefs fear the prime minister will only halve the number of police forces in England and Wales, rather than cut it to about nine.",
-      "summary": "England and Wales have 43 police forces, and some senior chiefs want about nine, saying the current forces are overstretched. Sources say a compromise would leave 20 to 27, which would save less money to put back into struggling forces. Some mayors and police and crime commissioners oppose deep cuts because they see them as a threat to local power. The Home Office calls the reports speculation and says it will set out its position in the new year.",
-      "reading_minutes": 3,
-      "blue_words": [
-        {
-          "word": "constabularies",
-          "definition": "police forces that each cover a particular area"
-        },
-        {
-          "word": "home secretary",
-          "definition": "the UK minister in charge of policing, security and immigration"
+          "word": "impunity",
+          "definition": "Being able to do wrong without being punished."
         },
         {
           "word": "sceptical",
-          "definition": "doubtful that something is right or will work"
+          "definition": "Doubtful that something is true or will happen."
         },
         {
-          "word": "devolution",
-          "definition": "moving power from central government to local or regional leaders"
-        },
-        {
-          "word": "palatable",
-          "definition": "acceptable"
-        },
-        {
-          "word": "consolidated",
-          "definition": "joined together into one"
-        },
-        {
-          "word": "police and crime commissioners",
-          "definition": "elected officials who oversee local police forces"
-        },
-        {
-          "word": "speculative",
-          "definition": "based on guesses, not confirmed facts"
+          "word": "Kremlin",
+          "definition": "The Russian government, named after its headquarters in Moscow."
         }
       ],
       "yellow_parts": [
-        "Senior police chiefs are increasingly fearful Andy Burnham will compromise on a radical plan to slash the number of forces across England and Wales to nine, and instead reduce the total by half.",
-        "A standoff has led to a compromise – termed a “landing zone”, according to sources – which will result in 20 to 27 forces, far higher than the number senior chiefs believed was necessary.",
-        "It would mean the number of forces would probably be halved but result in lower savings, which chiefs hoped would be reinvested in boosting struggling police forces.",
-        "An announcement is expected early in the new year and chiefs who backed the most radical option may publicly swallow their disappointment."
+        "The first of three 48-hour ceasefires over the next two weeks came into effect at 11.01pm Kyiv time and will run until the end of 25 December.",
+        "The Russian strikes killed at least 19 people.",
+        "Hours before it started, Kyiv and Moscow vowed to retaliate immediately if the other side violated the agreement.",
+        "But what Ukraine needs is lasting peace."
       ]
     },
     {
-      "id": "bbc:cmeww1742pv7o",
-      "source": "bbc",
-      "source_name": "BBC News",
-      "section": null,
-      "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
-      "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e614/live/dc588ea0-fe86-11f1-886c-c5c2626c636f.jpg",
-      "published_at": "2026-12-23T04:51:32Z",
-      "full_text": false,
+      "id": "guardian:world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "Environment",
+      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+      "byline": "Tiago Rogero South America correspondent",
+      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+      "image_url": "https://media.guim.co.uk/6ded44e40e528db3341a7e0d8758b8754b185509/67_261_1475_1180/500.jpg",
+      "published_at": "2026-12-23T22:46:32Z",
+      "full_text": true,
       "paragraphs": [
-        "Peers remember Eastwood's prolific career spanning seven decades – and his friendship behind the scenes."
+        "Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of an unusually powerful El Niño.",
+        "In Bolivia, 36 workers are believed to have been trapped and two of them are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz.",
+        "Bolivia’s president, Rodrigo Paz, has called the rescue of the remaining miners a priority. The government said a helicopter and about 180 military personnel and rescuers had been mobilised.",
+        "Torrential rain on Monday and Tuesday caused a river to overflow, triggering a flash flood that inundated the mine’s underground tunnel and swept mud, debris and tree trunks into its only entrance, blocking it.",
+        "Access roads were blocked and bridges reportedly destroyed. With poor visibility at night and the high altitude of the Andes, an air force helicopter was dispatched early on Wednesday carrying water pumps and oxygen.",
+        "“Our priority is to save lives and rescue the 34 miners who remain trapped in a mine in the municipality of Sorata,” Paz said in a statement on Tuesday evening. “I share the anguish of their families and of those who are still waiting for news of their loved ones.”",
+        "Huayta had given an update on the condition of the workers trapped at the San Lorenzo de Luriacani mine. “We’ve been told that two are believed to have died and 34 are alive. We must save and help these brothers of ours,” he said.",
+        "With the entrance blocked, the workers reportedly climbed into ventilation shafts to reach higher points inside the mine, where they sought shelter while waiting for the water level to subside.",
+        "Related: El Niño to peak in January and remain ‘very strong’ for months, says UN agency",
+        "Two pumps were installed and began draining water from the mine, while a motor supplied oxygen through a 1in hose.",
+        "The defence minister, Ernesto Justiniano, who flew to the site by helicopter, said he had communicated with the miners through the hose, sending them “a message of encouragement, telling them to hang on”. He said he hoped they would be rescued by the end of Wednesday. He added that miners were “obviously weakened because they haven’t had any food, they haven’t had any water”.",
+        "Paz said flash floods had “hit our families hard” not only in Sorata but also in other municipalities in northern areas of La Paz department such as Tipuani and Mapiri. More than 910 families had been affected, he said. Authorities estimate that between six and eight people have died so far as a result of the rain in recent days.",
+        "The deputy civil defence minister, Roberto Rivero, attributed the torrential rain to the onset of El Niño, a naturally occurring climate phenomenon in which the eastern Pacific warms every few years, and which this year is at its strongest in decades and possibly centuries.",
+        "The phenomenon has been wreaking havoc across Latin America.",
+        "In Peru two landslides five days apart killed 25 people in Huancavelica on 16 December and at least 54 in Puno on Monday, where 60 people remain missing.",
+        "Flash floods have also killed more than 20 people on Ecuador’s coast, while flooding has displaced more than 40,000 families in Paraguay.",
+        "Paraguay’s president, Pedro Alliana, said on Wednesday that he had declared a nationwide climate disaster because of the relentless rise of the Paraguay River and the unfavourable outlook caused by El Niño. He said his goal was to mobilise all the resources needed to respond to the emergency."
       ],
-      "core_idea": "People in show business are paying tribute to Clint Eastwood, who has died at 96.",
-      "summary": "Clint Eastwood has died at the age of 96. People who worked in the film world are remembering his long career, which lasted seven decades, and his friendship away from the cameras. Only a short excerpt of this story is available, so the individual tributes are not covered here.",
-      "reading_minutes": 1,
+      "core_idea": "Flash floods have trapped dozens of miners in a Bolivian goldmine, as a very strong El Niño brings disaster to several Latin American countries.",
+      "summary": "A river overflowed after heavy rain and blocked the only entrance to a mine in Sorata, trapping 36 workers, two of whom are believed to have died. Rescuers are pumping out water and sending oxygen through a hose, and the defence minister hoped the miners would be out by the end of Wednesday. Floods and landslides have also killed many people in Peru and Ecuador. Paraguay has declared a nationwide climate disaster, with more than 40,000 families forced from their homes.",
+      "reading_minutes": 3,
       "blue_words": [
         {
-          "word": "Peers",
-          "definition": "people who do the same kind of work"
+          "word": "El Niño",
+          "definition": "A natural climate pattern in which the eastern Pacific Ocean warms every few years, changing weather in many places."
         },
         {
-          "word": "prolific",
-          "definition": "producing a large amount of work"
+          "word": "flash floods",
+          "definition": "Floods that happen very suddenly, usually after heavy rain."
         },
         {
-          "word": "spanning",
-          "definition": "lasting across a period of time"
+          "word": "inundated",
+          "definition": "Covered or filled with water."
         },
         {
-          "word": "decades",
-          "definition": "periods of ten years"
+          "word": "ventilation shafts",
+          "definition": "Narrow passages that bring fresh air into a mine."
+        },
+        {
+          "word": "municipality",
+          "definition": "A town or district with its own local government."
+        },
+        {
+          "word": "landslides",
+          "definition": "Large amounts of earth and rock sliding down a slope."
+        },
+        {
+          "word": "displaced",
+          "definition": "Forced to leave their homes."
         }
       ],
       "yellow_parts": [
-        "Peers remember Eastwood's prolific career spanning seven decades – and his friendship behind the scenes."
+        "Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of an unusually powerful El Niño.",
+        "Torrential rain on Monday and Tuesday caused a river to overflow, triggering a flash flood that inundated the mine’s underground tunnel and swept mud, debris and tree trunks into its only entrance, blocking it.",
+        "With the entrance blocked, the workers reportedly climbed into ventilation shafts to reach higher points inside the mine, where they sought shelter while waiting for the water level to subside.",
+        "Paraguay’s president, Pedro Alliana, said on Wednesday that he had declared a nationwide climate disaster because of the relentless rise of the Paraguay River and the unfavourable outlook caused by El Niño."
       ]
     },
     {
-      "id": "bbc:cle0xl2xxx7o",
-      "source": "bbc",
-      "source_name": "BBC News",
-      "section": null,
-      "title": "Clint Eastwood: The Man With No Name who became a giant of American cinema",
-      "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da9d/live/1fc74ca0-fe80-11f1-83aa-1be806eb3ef7.jpg",
-      "published_at": "2026-12-23T02:27:39Z",
-      "full_text": false,
+      "id": "guardian:world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "World news",
+      "title": "Top UAE official offloads 49% stake in Trump family’s World Liberty Financial",
+      "byline": "Ariana Baio",
+      "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
+      "image_url": "https://media.guim.co.uk/1bc7356187383a3037dfbe8488afc82fc88e632a/157_0_1720_1376/500.jpg",
+      "published_at": "2026-12-23T20:11:59Z",
+      "full_text": true,
       "paragraphs": [
-        "Eastwood led the revival of the western genre and proved himself just as successful behind the camera."
+        "A top United Arab Emirates (UAE) official has offloaded a large stake in the Trump family’s World Liberty Financial cryptocurrency venture, weeks before Democrats take control of the US Congress.",
+        "An entity backed by Sheikh Tahnoon bin Zayed al-Nahyan, the UAE national security adviser sometimes known as “spy sheikh”, donated its 49% stake in World Liberty Financial to a new charitable trust overseen by a former Democratic US senator, the Wall Street Journal first reported.",
+        "A spokesperson for the UAE government confirmed the divestment in a statement, and said the stake was donated to the US Health and Education Trust, a group created for the new arrangement and led by Tom Harkin, former senator of Iowa.",
+        "The government spokesperson said Emirati investors made the decision “at the encouragement of the UAE government”.",
+        "“The relationship between the United States and the UAE has been built over decades. It matters deeply to us,” the UAE government spokesperson said.",
+        "The divestment comes just weeks before Democrats are slated to take over Congress, where they have vowed to open investigations into the Trump family’s business dealings.",
+        "That includes the initial investment from the Tahnoon-backed entity into World Liberty Financial.",
+        "Shortly before Trump returned to office in 2025, the entity backed by Tahnoon agreed to pay World Liberty Financial $500m in exchange for a 49% stake, the Wall Street Journal reported this past January.",
+        "Tahnoon, the brother of Mohamed bin Zayed al-Nahyan, the president of the UAE, manages the Emirates’ $1.5tn wealth fund.",
+        "Two months later, in March, the Trump administration agreed to ease restrictions around Nvidia chips, allowing the UAE to import the chips that power artificial intelligence, despite concerns that those chips could be diverted to China.",
+        "While there is no evidence the World Liberty Financial deal was made in exchange for the AI chip deal, the sequence of events raised questions about potential conflicts of interest.",
+        "A White House official said at the time that the US president denied any connection between the two deals and stated that Trump was not involved in any business endeavors.",
+        "But Democrats have already sent letters to the individuals and groups involved in the deal, seeking more information to understand whether the UAE received favorable treatment as a result of the World Liberty Financial deal.",
+        "“World Liberty has never promised, offered, or implied that investors would receive access to government officials, nor has the company participated in any such policy discussions,” a spokesperson for World Liberty Financial told the Wall Street Journal. “We look forward to creating value for a new group of stakeholders.”",
+        "In confirming the divestment, a spokesperson for the UAE said the US Health and Education Trust would distribute proceeds to four institutions: Beacon College; the Buck Institute for Research on Ageing in California; the Harkin Institute for Public Policy and Citizen Engagement at Drake University; and the Battleship Iowa museum.",
+        "In a statement provided to the Wall Street Journal, Harkin said he was asked to be the trustee by a friend in Iowa and that he would not be paid for his role.",
+        "The Guardian has asked World Liberty Financial for comment."
       ],
-      "core_idea": "Clint Eastwood helped bring western films back to life and was just as successful as a filmmaker behind the camera.",
-      "summary": "This piece looks back at Clint Eastwood's career in American cinema. It says he led the revival of the western and then proved equally successful working behind the camera. Only a short excerpt of this story is available, so details of his films and life are not covered here.",
-      "reading_minutes": 1,
+      "core_idea": "An entity backed by a top UAE official has given away its 49% stake in the Trump family's cryptocurrency company, weeks before Democrats take control of Congress.",
+      "summary": "The entity backed by Sheikh Tahnoon bin Zayed al-Nahyan donated its share of World Liberty Financial to a new charitable trust led by former Democratic senator Tom Harkin. It had agreed to pay $500m for the stake shortly before Trump returned to office in 2025, and two months later the US eased limits on the UAE importing AI chips. There is no evidence the two deals were linked, but the timing raised questions about conflicts of interest. Democrats have vowed to investigate the Trump family's business dealings.",
+      "reading_minutes": 2,
       "blue_words": [
         {
-          "word": "revival",
-          "definition": "a return to popularity"
+          "word": "stake",
+          "definition": "A share of the ownership of a company."
         },
         {
-          "word": "western genre",
-          "definition": "films set in the American West, often about cowboys and outlaws"
+          "word": "cryptocurrency",
+          "definition": "Digital money that is not issued by a government or a central bank."
         },
         {
-          "word": "behind the camera",
-          "definition": "making films, for example as a director, rather than acting in them"
+          "word": "divestment",
+          "definition": "Selling or giving away a share in a business."
+        },
+        {
+          "word": "charitable trust",
+          "definition": "A legal arrangement that holds money or property to be used for good causes."
+        },
+        {
+          "word": "trustee",
+          "definition": "A person responsible for managing a trust."
+        },
+        {
+          "word": "wealth fund",
+          "definition": "A large pool of money that a country invests."
+        },
+        {
+          "word": "conflicts of interest",
+          "definition": "Situations where someone's private gain could affect their public duties."
+        },
+        {
+          "word": "proceeds",
+          "definition": "The money that comes from selling or owning something."
         }
       ],
       "yellow_parts": [
-        "Eastwood led the revival of the western genre and proved himself just as successful behind the camera."
+        "An entity backed by Sheikh Tahnoon bin Zayed al-Nahyan, the UAE national security adviser sometimes known as “spy sheikh”, donated its 49% stake in World Liberty Financial to a new charitable trust overseen by a former Democratic US senator, the Wall Street Journal first reported.",
+        "The divestment comes just weeks before Democrats are slated to take over Congress, where they have vowed to open investigations into the Trump family’s business dealings.",
+        "Shortly before Trump returned to office in 2025, the entity backed by Tahnoon agreed to pay World Liberty Financial $500m in exchange for a 49% stake, the Wall Street Journal reported this past January.",
+        "While there is no evidence the World Liberty Financial deal was made in exchange for the AI chip deal, the sequence of events raised questions about potential conflicts of interest."
       ]
     },
     {
-      "id": "bbc:ck5yy3p0py7qo",
-      "source": "bbc",
-      "source_name": "BBC News",
-      "section": null,
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
-      "published_at": "2026-12-23T01:08:35Z",
-      "full_text": false,
+      "id": "guardian:uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset",
+      "source": "guardian",
+      "source_name": "The Guardian",
+      "section": "UK news",
+      "title": "Labour MP Al Carns says thieves stole all his army medals in Dorset burglary",
+      "byline": "Harry Cockburn",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset",
+      "image_url": "https://media.guim.co.uk/fabad740b465768cfbe11c0c6f31620356c832fb/553_0_4878_3903/500.jpg",
+      "published_at": "2026-12-23T19:08:16Z",
+      "full_text": true,
       "paragraphs": [
-        "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+        "Thieves have stolen all the military medals and commemorative watches from Al Carns’s 24 years in the armed forces during a burglary at his partner’s house in Dorset, the Labour MP has said.",
+        "Carns, a veteran who served with the Royal Marines commandos and the Special Boat Service (SBS), posted images of the medals on social media and called on the thieves to return the items.",
+        "Writing on X, he said the medals and watches were “a recognition of 24 years of service and are worth more to me than their value”.",
+        "He added: “To whoever took them: those medals and watches are engraved and on record and by tonight every dealer, pawn shop, auction house and veterans’ group in the country will know what they look like.",
+        "“You can’t sell them, wear them or move them. So hand them back.”",
+        "Carns was armed forces minister in Keir Starmer’s government but resigned earlier this year in protest at underspending on defence and said the government was wasting money on outdated technology.",
+        "He has been MP for Birmingham Selly Oak since 2024.",
+        "Dorset police said: “We received a report at 10.18am on Wednesday 23 December 2026 of a burglary where war medals were stolen from an address in the surrounding area of Poole.",
+        "“The incident occurred sometime between 4pm on Tuesday 22 December and 10.15am on Wednesday 23 December 2026. Officers attended and an examination of the scene has been carried out. An investigation is under way into the incident and no arrests have been made at this time.”",
+        "The chair of Crimestoppers, Lord Ashcroft, personally offered a £50,000 reward in the hunt for the stolen medals.",
+        "The Conservative leader, Kemi Badenoch, said she was “very very sorry” to hear about the thefts.",
+        "In a post on X, she added: “This is appalling on so many levels. Stealing medals from veterans is a grotesque act from the morally bankrupt. What a vile thing to do at Christmas. Please share widely so these medals make their way back to their rightful owner.”",
+        "The Labour MPs Jacob Collier, Alex Ballinger and David Smith, the Lib Dems’ Al Pinkerton and the former Tory MP Steve Baker were among those who also posted messages of sympathy and support.",
+        "In his social media post, Carns said: “If you’re offered military medals or an SBS-marked Omega or Bremont, call 101 quoting crime ref: DOR-20261223-0165 or if you have information call Crimestoppers anonymously on 0800 555 111.",
+        "“Please share this. Make it impossible for them to get rid of these. Merry Christmas.”",
+        "Carns first enlisted in the Royal Marines in 1999 and his military career lasted until 2024, when he successfully stood as a Labour MP. During his military service, he took part in five operational tours of Afghanistan.",
+        "Carns was mentioned in dispatches “in recognition of gallant and distinguished services in Afghanistan during the period 1 October 2006 to 31 March 2007”. In September 2011, he was awarded the Military Cross “in recognition of gallant and distinguished services in Afghanistan”.",
+        "In the 2022 Queen’s birthday honours, he was appointed officer of the Order of the British Empire.",
+        "Before his election, he had served as a military adviser to three Conservative foreign secretaries: Michael Fallon, Gavin Williamson and Penny Mordaunt."
       ],
-      "core_idea": "Trump has confirmed a deal to sell the historic Red Cross headquarters near the White House to his library foundation, and critics say the price is far too low.",
-      "summary": "Trump has confirmed that a historic property near the White House will be sold to his library foundation for $25m. Critics say that is only a fraction of what the Red Cross headquarters is worth. The Trump administration says it followed the law. Only a short excerpt of this story is available, so further details of the deal are not covered here.",
-      "reading_minutes": 1,
+      "core_idea": "Labour MP Al Carns says burglars stole all the medals and commemorative watches from his 24 years in the armed forces.",
+      "summary": "The items were taken from his partner's house in Dorset between Tuesday afternoon and Wednesday morning. Carns, a former Royal Marines commando who was awarded the Military Cross, says the items are engraved and on record, so they cannot be sold. Police are investigating and have made no arrests. The chair of Crimestoppers, Lord Ashcroft, has offered a £50,000 reward.",
+      "reading_minutes": 2,
       "blue_words": [
         {
-          "word": "price tag",
-          "definition": "the cost of something"
+          "word": "commemorative",
+          "definition": "Made to mark or remember an important event or achievement."
         },
         {
-          "word": "fraction",
-          "definition": "a small part of the whole"
+          "word": "veteran",
+          "definition": "A person who used to serve in the armed forces."
         },
         {
-          "word": "headquarters",
-          "definition": "the main offices of an organisation"
+          "word": "Special Boat Service",
+          "definition": "An elite British military unit that Carns served with."
         },
         {
-          "word": "administration",
-          "definition": "the president and the officials who run the government"
+          "word": "pawn shop",
+          "definition": "A shop that lends money in exchange for valuable items and sells those that are not reclaimed."
+        },
+        {
+          "word": "mentioned in dispatches",
+          "definition": "Named in an official military report for brave or outstanding service."
+        },
+        {
+          "word": "Military Cross",
+          "definition": "A British medal given for bravery in action."
+        },
+        {
+          "word": "morally bankrupt",
+          "definition": "Having no sense of right and wrong."
         }
       ],
       "yellow_parts": [
-        "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+        "Thieves have stolen all the military medals and commemorative watches from Al Carns’s 24 years in the armed forces during a burglary at his partner’s house in Dorset, the Labour MP has said.",
+        "Writing on X, he said the medals and watches were “a recognition of 24 years of service and are worth more to me than their value”.",
+        "An investigation is under way into the incident and no arrests have been made at this time.”",
+        "The chair of Crimestoppers, Lord Ashcroft, personally offered a £50,000 reward in the hunt for the stolen medals."
       ]
     },
     {
-      "id": "bbc:cq1kk74exxmdo",
+      "id": "bbc:c9m228j70d4go",
       "source": "bbc",
       "source_name": "BBC News",
       "section": null,
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
       "byline": null,
-      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2d5/live/450d3510-fdfe-11f1-b462-6bbda1ac84cb.jpg",
-      "published_at": "2026-12-23T00:36:26Z",
+      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
+      "published_at": "2026-12-24T01:04:46Z",
       "full_text": false,
       "paragraphs": [
-        "The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy"
+        "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war."
       ],
-      "core_idea": "An uncontacted tribe has emerged from the Amazon in Brazil, raising questions about how the country should respond.",
-      "summary": "One of Brazil's uncontacted tribes has emerged from the Amazon. This has raised questions about Brazil's national policy and what should happen now. Only a short excerpt of this story is available, so the tribe's situation and the policy options are not covered here.",
+      "core_idea": "A two-day Christmas ceasefire between Ukraine and Russia has begun.",
+      "summary": "It is the first nationwide truce since the spring. Ukrainians hope it will bring some relief at the end of another year of war.",
       "reading_minutes": 1,
       "blue_words": [
         {
-          "word": "emergence",
-          "definition": "coming out into view"
+          "word": "truce",
+          "definition": "An agreement between two sides to stop fighting for a time."
         },
         {
-          "word": "uncontacted tribes",
-          "definition": "groups of people who live without regular contact with the outside world"
+          "word": "nationwide",
+          "definition": "Covering the whole country."
         },
         {
-          "word": "national policy",
-          "definition": "a government's official plan for dealing with an issue"
+          "word": "relief",
+          "definition": "A break from something painful or difficult."
         }
       ],
       "yellow_parts": [
-        "The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy"
+        "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war."
+      ]
+    },
+    {
+      "id": "bbc:c39wwrknqlg8o",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "Drone restrictions introduced at over 150 UK defence sites",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/266f/live/cae860f0-ff1c-11f1-83c0-314a3fe5de18.jpg",
+      "published_at": "2026-12-24T00:00:08Z",
+      "full_text": false,
+      "paragraphs": [
+        "The airspace restrictions follow a string of high-profile incidents at military bases in recent months."
+      ],
+      "core_idea": "The UK has brought in drone restrictions at more than 150 defence sites.",
+      "summary": "The new limits cover the airspace at these sites. They follow a string of high-profile incidents at military bases in recent months.",
+      "reading_minutes": 1,
+      "blue_words": [
+        {
+          "word": "airspace",
+          "definition": "The sky above a particular area, where flying can be controlled by law."
+        },
+        {
+          "word": "restrictions",
+          "definition": "Rules that limit what people are allowed to do."
+        },
+        {
+          "word": "high-profile",
+          "definition": "Getting a lot of public attention."
+        }
+      ],
+      "yellow_parts": [
+        "The airspace restrictions follow a string of high-profile incidents at military bases in recent months."
+      ]
+    },
+    {
+      "id": "bbc:cm1j6e1w00pko",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "Who died in 2026? Notable deaths of the year",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00a4/live/313e4f70-f326-11f1-a094-5fdc692f3e33.png",
+      "published_at": "2026-12-24T00:09:06Z",
+      "full_text": false,
+      "paragraphs": [
+        "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026."
+      ],
+      "core_idea": "The BBC looks back at notable people who died in 2026.",
+      "summary": "Those remembered include a country music superstar, a British cinema icon and a US civil rights pioneer. The short excerpt does not give their names.",
+      "reading_minutes": 1,
+      "blue_words": [
+        {
+          "word": "icon",
+          "definition": "A very famous person who is widely admired."
+        },
+        {
+          "word": "civil rights",
+          "definition": "The basic rights to equal and fair treatment that every citizen should have."
+        },
+        {
+          "word": "pioneer",
+          "definition": "One of the first people to do something important, opening the way for others."
+        }
+      ],
+      "yellow_parts": [
+        "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026."
+      ]
+    },
+    {
+      "id": "bbc:cwr55m6j35r9o",
+      "source": "bbc",
+      "source_name": "BBC News",
+      "section": null,
+      "title": "US and China agree to extend trade truce by six months",
+      "byline": null,
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+      "published_at": "2026-12-24T04:50:47Z",
+      "full_text": false,
+      "paragraphs": [
+        "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+      ],
+      "core_idea": "The US and China have agreed to extend their trade truce by six months.",
+      "summary": "The extension comes while Trump is considering tighter US restrictions on chips. Beijing has criticised that idea.",
+      "reading_minutes": 1,
+      "blue_words": [
+        {
+          "word": "chip restrictions",
+          "definition": "Limits on selling or sharing computer chips, the tiny parts that power electronics."
+        },
+        {
+          "word": "tighter",
+          "definition": "More strict."
+        },
+        {
+          "word": "Beijing",
+          "definition": "China's capital, used here to mean the Chinese government."
+        }
+      ],
+      "yellow_parts": [
+        "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
       ]
     }
   ]
