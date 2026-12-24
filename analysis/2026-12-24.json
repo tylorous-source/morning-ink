@@ -1,0 +1,330 @@
+{
+  "guardian:science/2026/dec/23/spacex-starlink-ukraine-drone-use": {
+    "core_idea": "SpaceX says it slowed Starlink internet across Ukraine in October because it suspected the service was being used for drones without permission.",
+    "summary": "SpaceX said Starlink connections supplied under a US air force contract were being used for drone warfare, which it says the contract does not allow. It set a default speed limit of 80mph on Starlink communications in Ukraine, then later lifted it for the contracted connections in Ukrainian-controlled areas. Ukraine says its drones are covered by SpaceX contracts and that it was never warned about misuse. The limit remains in Russian-controlled parts of Ukraine.",
+    "blue_words": [
+      {
+        "word": "Starshield",
+        "definition": "SpaceX's satellite systems made for military and intelligence use, separate from its ordinary Starlink internet."
+      },
+      {
+        "word": "satellite internet",
+        "definition": "An internet connection sent through satellites in space instead of cables on the ground."
+      },
+      {
+        "word": "terminals",
+        "definition": "The devices on the ground that connect to the satellites."
+      },
+      {
+        "word": "chargé d’affaires",
+        "definition": "A diplomat who runs an embassy when there is no ambassador in place."
+      },
+      {
+        "word": "contractual obligation",
+        "definition": "Something a company must do because a contract says so."
+      },
+      {
+        "word": "jamming",
+        "definition": "Blocking radio or satellite signals so that equipment cannot communicate."
+      }
+    ],
+    "yellow_parts": [
+      "SpaceX said Starlink satellite connections supplied under ⁠a US air force contract for Ukraine were being used for drone warfare, an activity it said was not authorised under the agreement.",
+      "“Following these changes, SpaceX discovered that unauthorised drone use ⁠on the lines had been extensive,” the company said.",
+      "Sienik added: “Prior to SpaceX introducing speed-related restrictions, the Ukrainian side had never received any communication indicating that Starlink-based communications were being misused in Ukraine.”",
+      "The restriction remains in Russian-controlled Ukraine to prevent offensive drone operations, it continued."
+    ]
+  },
+  "guardian:technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked": {
+    "core_idea": "Hackers have taken jobseekers' personal data, including medical information, from the Australian employment services provider Matchworks.",
+    "summary": "Matchworks, which provides job services under government programs, says a number of files were accessed and it is still working out what they contained. It has not said how many clients are affected, but a post on a dark web site claims 7,085 files were taken. A welfare advocate says people had no choice about handing over this information if they wanted their payments. More than 60 businesses and several government agencies have reported cyber-attacks since late November.",
+    "blue_words": [
+      {
+        "word": "data breach",
+        "definition": "When private information is seen or taken by someone who should not have it."
+      },
+      {
+        "word": "dark web",
+        "definition": "A hidden part of the internet that needs special software to reach and is often used by criminals."
+      },
+      {
+        "word": "ransomware",
+        "definition": "Harmful software or attacks used to demand money, often by locking files or threatening to publish them."
+      },
+      {
+        "word": "outsourced",
+        "definition": "Handed to an outside company instead of being done by the government itself."
+      },
+      {
+        "word": "stigma",
+        "definition": "Unfair shame or disapproval that people face because of their situation."
+      },
+      {
+        "word": "cyber resilience",
+        "definition": "How well a country or organisation can withstand cyber-attacks and recover from them."
+      },
+      {
+        "word": "class exemption",
+        "definition": "Official permission that lets a whole group of businesses do something competition law might otherwise forbid."
+      },
+      {
+        "word": "price fixing",
+        "definition": "When competing companies secretly agree on what to charge, which is illegal."
+      }
+    ],
+    "yellow_parts": [
+      "Federal employment services provider Matchworks is the latest in the deluge of Australian organisations to report a data breach, with hackers obtaining the personal data of jobseekers including their medical information.",
+      "The company has not disclosed the type of information or the number of clients affected.",
+      "“You cannot get your survival payment if you do not allow these organisations to hold incredibly personal information about you,” she said.",
+      "There have been more than 60 businesses and a number of government agencies that have reported being hit with cyber-attacks since the attacks commenced in late November."
+    ]
+  },
+  "guardian:world/2026/dec/24/ukraine-war-briefing-russian-strikes-condemned-as-christmas-truce-takes-effect": {
+    "core_idea": "A 48-hour Christmas truce between Russia and Ukraine has begun, just hours after Russian strikes killed at least 19 people.",
+    "summary": "The truce is the first of three 48-hour ceasefires planned over the next two weeks, and it runs until the end of 25 December. In the hours before it, Russia fired more than 80 missiles and 200 drones, and the strikes damaged the Red Cross office in Kyiv. Leaders including Canada's Mark Carney and France's Emmanuel Macron condemned the attacks. Zelenskyy says Ukraine is willing to extend the ceasefire beyond 8 January, but he doubts Vladimir Putin would agree.",
+    "blue_words": [
+      {
+        "word": "truce",
+        "definition": "An agreement between two sides to stop fighting for a time."
+      },
+      {
+        "word": "barrage",
+        "definition": "A large number of attacks fired close together."
+      },
+      {
+        "word": "international humanitarian law",
+        "definition": "The rules of war that protect civilians, aid workers and others who are not fighting."
+      },
+      {
+        "word": "reprehensible",
+        "definition": "Very bad and deserving strong blame."
+      },
+      {
+        "word": "impunity",
+        "definition": "Being able to do wrong without being punished."
+      },
+      {
+        "word": "sceptical",
+        "definition": "Doubtful that something is true or will happen."
+      },
+      {
+        "word": "Kremlin",
+        "definition": "The Russian government, named after its headquarters in Moscow."
+      }
+    ],
+    "yellow_parts": [
+      "The first of three 48-hour ceasefires over the next two weeks came into effect at 11.01pm Kyiv time and will run until the end of 25 December.",
+      "The Russian strikes killed at least 19 people.",
+      "Hours before it started, Kyiv and Moscow vowed to retaliate immediately if the other side violated the agreement.",
+      "But what Ukraine needs is lasting peace."
+    ]
+  },
+  "guardian:world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods": {
+    "core_idea": "Flash floods have trapped dozens of miners in a Bolivian goldmine, as a very strong El Niño brings disaster to several Latin American countries.",
+    "summary": "A river overflowed after heavy rain and blocked the only entrance to a mine in Sorata, trapping 36 workers, two of whom are believed to have died. Rescuers are pumping out water and sending oxygen through a hose, and the defence minister hoped the miners would be out by the end of Wednesday. Floods and landslides have also killed many people in Peru and Ecuador. Paraguay has declared a nationwide climate disaster, with more than 40,000 families forced from their homes.",
+    "blue_words": [
+      {
+        "word": "El Niño",
+        "definition": "A natural climate pattern in which the eastern Pacific Ocean warms every few years, changing weather in many places."
+      },
+      {
+        "word": "flash floods",
+        "definition": "Floods that happen very suddenly, usually after heavy rain."
+      },
+      {
+        "word": "inundated",
+        "definition": "Covered or filled with water."
+      },
+      {
+        "word": "ventilation shafts",
+        "definition": "Narrow passages that bring fresh air into a mine."
+      },
+      {
+        "word": "municipality",
+        "definition": "A town or district with its own local government."
+      },
+      {
+        "word": "landslides",
+        "definition": "Large amounts of earth and rock sliding down a slope."
+      },
+      {
+        "word": "displaced",
+        "definition": "Forced to leave their homes."
+      }
+    ],
+    "yellow_parts": [
+      "Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of an unusually powerful El Niño.",
+      "Torrential rain on Monday and Tuesday caused a river to overflow, triggering a flash flood that inundated the mine’s underground tunnel and swept mud, debris and tree trunks into its only entrance, blocking it.",
+      "With the entrance blocked, the workers reportedly climbed into ventilation shafts to reach higher points inside the mine, where they sought shelter while waiting for the water level to subside.",
+      "Paraguay’s president, Pedro Alliana, said on Wednesday that he had declared a nationwide climate disaster because of the relentless rise of the Paraguay River and the unfavourable outlook caused by El Niño."
+    ]
+  },
+  "guardian:world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial": {
+    "core_idea": "An entity backed by a top UAE official has given away its 49% stake in the Trump family's cryptocurrency company, weeks before Democrats take control of Congress.",
+    "summary": "The entity backed by Sheikh Tahnoon bin Zayed al-Nahyan donated its share of World Liberty Financial to a new charitable trust led by former Democratic senator Tom Harkin. It had agreed to pay $500m for the stake shortly before Trump returned to office in 2025, and two months later the US eased limits on the UAE importing AI chips. There is no evidence the two deals were linked, but the timing raised questions about conflicts of interest. Democrats have vowed to investigate the Trump family's business dealings.",
+    "blue_words": [
+      {
+        "word": "stake",
+        "definition": "A share of the ownership of a company."
+      },
+      {
+        "word": "cryptocurrency",
+        "definition": "Digital money that is not issued by a government or a central bank."
+      },
+      {
+        "word": "divestment",
+        "definition": "Selling or giving away a share in a business."
+      },
+      {
+        "word": "charitable trust",
+        "definition": "A legal arrangement that holds money or property to be used for good causes."
+      },
+      {
+        "word": "trustee",
+        "definition": "A person responsible for managing a trust."
+      },
+      {
+        "word": "wealth fund",
+        "definition": "A large pool of money that a country invests."
+      },
+      {
+        "word": "conflicts of interest",
+        "definition": "Situations where someone's private gain could affect their public duties."
+      },
+      {
+        "word": "proceeds",
+        "definition": "The money that comes from selling or owning something."
+      }
+    ],
+    "yellow_parts": [
+      "An entity backed by Sheikh Tahnoon bin Zayed al-Nahyan, the UAE national security adviser sometimes known as “spy sheikh”, donated its 49% stake in World Liberty Financial to a new charitable trust overseen by a former Democratic US senator, the Wall Street Journal first reported.",
+      "The divestment comes just weeks before Democrats are slated to take over Congress, where they have vowed to open investigations into the Trump family’s business dealings.",
+      "Shortly before Trump returned to office in 2025, the entity backed by Tahnoon agreed to pay World Liberty Financial $500m in exchange for a 49% stake, the Wall Street Journal reported this past January.",
+      "While there is no evidence the World Liberty Financial deal was made in exchange for the AI chip deal, the sequence of events raised questions about potential conflicts of interest."
+    ]
+  },
+  "guardian:uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset": {
+    "core_idea": "Labour MP Al Carns says burglars stole all the medals and commemorative watches from his 24 years in the armed forces.",
+    "summary": "The items were taken from his partner's house in Dorset between Tuesday afternoon and Wednesday morning. Carns, a former Royal Marines commando who was awarded the Military Cross, says the items are engraved and on record, so they cannot be sold. Police are investigating and have made no arrests. The chair of Crimestoppers, Lord Ashcroft, has offered a £50,000 reward.",
+    "blue_words": [
+      {
+        "word": "commemorative",
+        "definition": "Made to mark or remember an important event or achievement."
+      },
+      {
+        "word": "veteran",
+        "definition": "A person who used to serve in the armed forces."
+      },
+      {
+        "word": "Special Boat Service",
+        "definition": "An elite British military unit that Carns served with."
+      },
+      {
+        "word": "pawn shop",
+        "definition": "A shop that lends money in exchange for valuable items and sells those that are not reclaimed."
+      },
+      {
+        "word": "mentioned in dispatches",
+        "definition": "Named in an official military report for brave or outstanding service."
+      },
+      {
+        "word": "Military Cross",
+        "definition": "A British medal given for bravery in action."
+      },
+      {
+        "word": "morally bankrupt",
+        "definition": "Having no sense of right and wrong."
+      }
+    ],
+    "yellow_parts": [
+      "Thieves have stolen all the military medals and commemorative watches from Al Carns’s 24 years in the armed forces during a burglary at his partner’s house in Dorset, the Labour MP has said.",
+      "Writing on X, he said the medals and watches were “a recognition of 24 years of service and are worth more to me than their value”.",
+      "An investigation is under way into the incident and no arrests have been made at this time.”",
+      "The chair of Crimestoppers, Lord Ashcroft, personally offered a £50,000 reward in the hunt for the stolen medals."
+    ]
+  },
+  "bbc:c9m228j70d4go": {
+    "core_idea": "A two-day Christmas ceasefire between Ukraine and Russia has begun.",
+    "summary": "It is the first nationwide truce since the spring. Ukrainians hope it will bring some relief at the end of another year of war.",
+    "blue_words": [
+      {
+        "word": "truce",
+        "definition": "An agreement between two sides to stop fighting for a time."
+      },
+      {
+        "word": "nationwide",
+        "definition": "Covering the whole country."
+      },
+      {
+        "word": "relief",
+        "definition": "A break from something painful or difficult."
+      }
+    ],
+    "yellow_parts": [
+      "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war."
+    ]
+  },
+  "bbc:c39wwrknqlg8o": {
+    "core_idea": "The UK has brought in drone restrictions at more than 150 defence sites.",
+    "summary": "The new limits cover the airspace at these sites. They follow a string of high-profile incidents at military bases in recent months.",
+    "blue_words": [
+      {
+        "word": "airspace",
+        "definition": "The sky above a particular area, where flying can be controlled by law."
+      },
+      {
+        "word": "restrictions",
+        "definition": "Rules that limit what people are allowed to do."
+      },
+      {
+        "word": "high-profile",
+        "definition": "Getting a lot of public attention."
+      }
+    ],
+    "yellow_parts": [
+      "The airspace restrictions follow a string of high-profile incidents at military bases in recent months."
+    ]
+  },
+  "bbc:cm1j6e1w00pko": {
+    "core_idea": "The BBC looks back at notable people who died in 2026.",
+    "summary": "Those remembered include a country music superstar, a British cinema icon and a US civil rights pioneer. The short excerpt does not give their names.",
+    "blue_words": [
+      {
+        "word": "icon",
+        "definition": "A very famous person who is widely admired."
+      },
+      {
+        "word": "civil rights",
+        "definition": "The basic rights to equal and fair treatment that every citizen should have."
+      },
+      {
+        "word": "pioneer",
+        "definition": "One of the first people to do something important, opening the way for others."
+      }
+    ],
+    "yellow_parts": [
+      "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026."
+    ]
+  },
+  "bbc:cwr55m6j35r9o": {
+    "core_idea": "The US and China have agreed to extend their trade truce by six months.",
+    "summary": "The extension comes while Trump is considering tighter US restrictions on chips. Beijing has criticised that idea.",
+    "blue_words": [
+      {
+        "word": "chip restrictions",
+        "definition": "Limits on selling or sharing computer chips, the tiny parts that power electronics."
+      },
+      {
+        "word": "tighter",
+        "definition": "More strict."
+      },
+      {
+        "word": "Beijing",
+        "definition": "China's capital, used here to mean the Chinese government."
+      }
+    ],
+    "yellow_parts": [
+      "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+    ]
+  }
+}
